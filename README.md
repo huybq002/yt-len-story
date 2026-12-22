@@ -1,6 +1,6 @@
 # yt-len-story
 
-Nhập một ý tưởng → AI viết kịch bản, phân cảnh, góc máy, nhân vật, lời thoại → dựng ra phim hoạt hình **len chọc stop-motion** có giọng đọc, nhạc, tiếng động và phụ đề.
+Nhập một ý tưởng → AI viết kịch bản, phân cảnh, góc máy, nhân vật, lời kể → dựng ra phim hoạt hình **len chọc stop-motion** có giọng đọc, nhạc, tiếng động và phụ đề.
 
 ## Dùng
 
@@ -10,7 +10,7 @@ Nhập một ý tưởng → AI viết kịch bản, phân cảnh, góc máy, nh
 /lam-phim Chú bé chăn trâu nhặt được chiếc lồng đèn biết nói đêm Trung thu
 ```
 
-hoặc chỉ cần nói "làm phim về …". Muốn khác mặc định thì ghi kèm: "16:9", "90 giây", "giọng nam", "không người kể".
+hoặc chỉ cần nói "làm phim về …". Muốn khác mặc định thì ghi kèm: "16:9", "90 giây", "giọng nam", "có thoại nhân vật".
 
 **Từ terminal** (đã cài và đăng nhập Claude Code):
 
@@ -28,7 +28,7 @@ bash tools/xem-thu.sh <tên>         # mỗi cú máy 1 ảnh, vài phút
 bash tools/dung-phim.sh <tên>       # phim 1080p; thêm 540 để ra bản nháp nhanh
 ```
 
-Đổi một câu thoại hay một góc máy trong `phim.json` thì chỉ những cảnh bị ảnh hưởng được dựng lại. Cú pháp: [docs/ngon-ngu-phim.md](docs/ngon-ngu-phim.md).
+Đổi một câu kể hay một góc máy trong `phim.json` thì chỉ những cảnh bị ảnh hưởng được dựng lại. Cú pháp: [docs/ngon-ngu-phim.md](docs/ngon-ngu-phim.md).
 
 ## Có sẵn
 

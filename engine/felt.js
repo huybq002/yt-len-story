@@ -15,13 +15,13 @@ export const hash = n => { const s = Math.sin(n * 127.1) * 43758.5453; return s 
 const lumpN = p => Math.sin(p.x * 7.1 + p.y * 3.3) * Math.sin(p.y * 6.3 + p.z * 4.7) * .6 + Math.sin(p.z * 13.1 + p.x * 11.7) * Math.sin(p.y * 14.9) * .4;
 
 // ---------- texture sợi ----------
-function fiberTex(bump) {
+function fiberTex(bump, soft) {
   const c = document.createElement('canvas'); c.width = c.height = 512; const g = c.getContext('2d');
   g.fillStyle = bump ? '#777' : '#d4d4d4'; g.fillRect(0, 0, 512, 512);
   reseed(11);
   for (let i = 0; i < 5200; i++) {
-    const x = rnd(0, 512), y = rnd(0, 512), a = rnd(0, 6.28), l = rnd(12, 46), k = rnd(-.9, .9), v = rnd() < .5 ? rnd(110, 175) : rnd(215, 255);
-    g.strokeStyle = `rgba(${v},${v},${v},${bump ? .5 : .32})`; g.lineWidth = rnd(.7, 1.9);
+    const x = rnd(0, 512), y = rnd(0, 512), a = rnd(0, 6.28), l = rnd(12, 46), k = rnd(-.9, .9), v = rnd() < .5 ? soft ? rnd(165, 200) : rnd(110, 175) : rnd(215, 255);
+    g.strokeStyle = `rgba(${v},${v},${v},${(bump ? .5 : .32) * (soft ? .5 : 1)})`; g.lineWidth = rnd(.7, soft ? 1.3 : 1.9);
     for (const ox of [-512, 0, 512]) for (const oy of [-512, 0, 512]) {
       if (x + ox < -50 || x + ox > 562 || y + oy < -50 || y + oy > 562) continue;
       g.beginPath(); g.moveTo(x + ox, y + oy);
@@ -31,7 +31,7 @@ function fiberTex(bump) {
   const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4;
   if (!bump) t.colorSpace = THREE.SRGBColorSpace; return t;
 }
-export const texA = fiberTex(false), texB = fiberTex(true);
+export const texA = fiberTex(false), texB = fiberTex(true), sofA = fiberTex(false, 1), sofB = fiberTex(true, 1);   // sof*: da mặt mịn
 export const uRim = { value: new THREE.Color(.5, .6, .9) };
 const cache = {};
 function rimmed(m, fz) {
@@ -45,7 +45,7 @@ function rimmed(m, fz) {
 }
 export function mat(color, o = {}) {
   const k = color + JSON.stringify(o);
-  return cache[k] ??= rimmed(new THREE.MeshStandardMaterial({ color, map: texA, bumpMap: texB, bumpScale: o.bump ?? 2.2, roughness: 1, side: o.side ?? THREE.FrontSide, vertexColors: !!o.vc }));
+  return cache[k] ??= rimmed(new THREE.MeshStandardMaterial({ color, map: o.soft ? sofA : texA, bumpMap: o.soft ? sofB : texB, bumpScale: o.bump ?? 1.7, roughness: 1, side: o.side ?? THREE.FrontSide, vertexColors: !!o.vc }));
 }
 const fuzzMat = rimmed(new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }), true);
 
@@ -57,7 +57,7 @@ function fuzz(mesh, color, n, len, wid, vc) {
     t.set(rnd(-1, 1), rnd(-1, 1), rnd(-1, 1)).cross(nn).normalize(); b.crossVectors(nn, t);
     const L = len * rnd(.4, 1.5), lean = rnd(.8, 2.6), w = wid * rnd(.7, 1.3), v = rnd(.72, 1.02), o = pos.length / 3;
     const c = vc ? cc : base;
-    const fly = rnd() < .07 ? 1.7 : 1, cu = rnd(-1.3, 1.3), LL = L * fly;
+    const fly = rnd() < .03 ? 1.4 : 1, cu = rnd(-1.3, 1.3), LL = L * fly;
     for (let k = 0; k < 4; k++) {
       const u = k / 3; q.copy(p).addScaledVector(nn, LL * (u * .95 - .42 * u * u)).addScaledVector(t, LL * lean * (u * .35 + u * u * .4)).addScaledVector(b, LL * cu * u * u * .8);
       for (const s of k == 3 ? [0] : [-1, 1]) {
@@ -80,8 +80,8 @@ export function felt(geo, color, o = {}) {
   }
   geo.computeBoundingBox(); const s = geo.boundingBox.getSize(V()), r = o.rep ?? [Math.max(s.x, s.z) * 3.2, s.y * 1.4];
   const U = geo.attributes.uv; if (U) for (let i = 0; i < U.count; i++) U.setXY(i, U.getX(i) * r[0], U.getY(i) * r[1]);
-  const m = new THREE.Mesh(geo, mat(color, { side: o.side, vc: o.vc, bump: o.bump })); m.castShadow = m.receiveShadow = true;
-  if (o.fuzz !== 0) m.add(fuzz(m, color, (o.fuzz ?? 1500) * 2.6, o.len ?? .035, (o.wid ?? .0022) * .68, o.vc));
+  const m = new THREE.Mesh(geo, mat(color, { side: o.side, vc: o.vc, bump: o.bump, soft: o.soft })); m.castShadow = m.receiveShadow = true;
+  if (o.fuzz !== 0) m.add(fuzz(m, color, (o.fuzz ?? 1500) * 3.3, (o.len ?? .035) * .7, (o.wid ?? .0022) * .55, o.vc));
   return m;
 }
 export const at = (m, x, y, z, rx = 0, ry = 0, rz = 0) => { m.position.set(x, y, z); m.rotation.set(rx, ry, rz); return m; };
@@ -101,11 +101,11 @@ export function coils(list, c, o = {}) {
   const L = [], n = V(), T = V(), B = V(), ce = o.c ?? [0, 0, 0];
   for (const [x, y, z, r] of list) {
     n.set(x - ce[0], y - ce[1], z - ce[2]).normalize(); T.set(rnd(-1, 1), rnd(-1, 1), rnd(-1, 1)).cross(n).normalize(); B.crossVectors(n, T);
-    const pts = [], turns = rnd(1.5, 2.3), a0 = rnd(0, 6.28), R = r * rnd(.6, .85), h = r * rnd(.5, .95);
+    const pts = [], turns = rnd(1.7, 2.4), a0 = rnd(0, 6.28), R = r * rnd(.66, .86), h = r * rnd(.35, .7);
     for (let i = 0; i <= 13; i++) { const u = i / 13, a = a0 + u * turns * 6.2832, q = R * (1 - u * .62); pts.push(V(x, y, z).addScaledVector(T, Math.cos(a) * q).addScaledVector(B, Math.sin(a) * q).addScaledVector(n, u * h)); }
-    L.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 20, r * (o.th ?? .27), 6));
+    const tr = r * (o.th ?? .25); L.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 20, tr, 6)); for (const e of [pts[0], pts[13]]) L.push(new THREE.SphereGeometry(tr * 1.02, 6, 5).translate(e.x, e.y, e.z));
   }
-  const d = new THREE.Color(c).multiplyScalar(.6).getStyle(), g = G(felt(mergeGeometries(L), c, { rep: [2.2, .35], lump: 0, fuzz: 2600, len: .03, bump: 1.4, ...o }));
+  const d = new THREE.Color(c).multiplyScalar(.6).getStyle(), g = G(felt(mergeGeometries(L), c, { rep: [2.2, .35], lump: 0, fuzz: 4200, len: .034, bump: 1.4, ...o }));
   g.add(felt(mergeGeometries(list.map(([x, y, z, r]) => new THREE.SphereGeometry(r * 1.05, 9, 7).translate(x - (x - ce[0]) * .05, y - (y - ce[1]) * .05, z - (z - ce[2]) * .05))), d, { fuzz: 0, rep: [1, .7] })); return g;
 }
 // đường thêu ziczac

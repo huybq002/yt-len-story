@@ -3,6 +3,7 @@
 Engine làm phim hoạt hình len (three.js + giọng đọc + nhạc tự phối). Người dùng nói tiếng Việt.
 
 - Người dùng đưa một ý tưởng truyện/video → dùng skill `lam-phim`, làm trọn đến MP4, không hỏi lại những gì tự quyết được.
+- Mặc định: một người kể chuyện, nhân vật không nói; diễn bằng nét mặt và cử chỉ.
 - `engine/` máy dựng hình · `tools/` lệnh · `phim/<slug>/` từng phim (kịch bản, `phim.json`, MP4) · `build/` tạm, không commit · `docs/ngon-ngu-phim.md` cú pháp `phim.json`.
 - Lệnh: `bash tools/setup.sh`, `python3 tools/check.py <slug>`, `bash tools/xem-thu.sh <slug>`, `bash tools/dung-phim.sh <slug> [rộng]`.
 - Mọi ngẫu nhiên phải đi qua `rnd()`/`hash()` (nhiều tiến trình cùng dựng một cảnh, hình phải giống hệt nhau). Hình là hàm thuần của thời gian `t`, không tích lũy trạng thái.

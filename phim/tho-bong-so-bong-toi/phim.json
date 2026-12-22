@@ -3,45 +3,742 @@
  "y-tuong": "Chú thỏ sợ bóng tối phải vào rừng đêm cứu một chú chim non đi lạc",
  "moral": "Can đảm không phải là không sợ, mà là vẫn bước đi dù đang sợ",
  "ending": "Can đảm là\nvẫn bước đi dù sợ",
- "format": "9:16", "narrator": "ke-chuyen-nu", "music": "ru-ngu", "tag": false,
+ "format": "9:16",
+ "narrator": "ke-chuyen-nu",
+ "music": "ru-ngu",
+ "tag": false,
  "cast": {
-  "tho": {"name": "Thỏ Bông", "type": "rabbit", "robe": "#6f9fc4", "scarf": "#e0a63c", "height": 0.8, "voice": "be-trai"},
-  "cu": {"name": "Bác Cú", "type": "owl", "robe": "#7a4a5e", "glasses": "#d9b25a", "height": 1.05, "voice": "ong-cu"},
-  "chim": {"name": "Chim Non", "type": "bird", "color": "#f0c04a", "height": 1.0, "voice": "thu-nho"}
+  "tho": {
+   "name": "Thỏ Bông",
+   "type": "rabbit",
+   "robe": "#6f9fc4",
+   "scarf": "#e0a63c",
+   "height": 0.8,
+   "shape": "nho"
+  },
+  "cu": {
+   "name": "Bác Cú",
+   "type": "owl",
+   "robe": "#7a4a5e",
+   "height": 1.05,
+   "shape": "beo"
+  },
+  "chim": {
+   "name": "Chim Non",
+   "type": "chick",
+   "shape": "nho",
+   "height": 0.5,
+   "fur": "#f2c550",
+   "robe": "#e8d8b8",
+   "scarf": "#c4584a"
+  }
  },
  "scenes": [
-  {"id": "phong-ngu", "set": "room", "time": "night", "seed": 2, "wall": "#8fa3b8", "curtain": "#d9a24e",
-   "actors": [{"who": "tho", "at": [0.15, 0.1], "do": "shiver", "mood": "worried"}],
-   "props": [{"type": "bed", "at": [-1.55, -1.0], "rot": 12, "color": "#4f7a96"}, {"type": "candle", "at": [1.35, -1.2], "y": 0.77}, {"type": "table", "at": [1.35, -1.3], "scale": 0.95}],
+  {
+   "id": "phong-ngu",
+   "set": "room",
+   "time": "night",
+   "seed": 2,
+   "wall": "#8fa3b8",
+   "curtain": "#d9a24e",
+   "musicGain": 0.7,
+   "vo": "Thỏ Bông sợ nhất | là bóng tối. | Nhưng đêm nay, ngoài rừng | có tiếng ai đang khóc.",
+   "actors": [
+    {
+     "who": "tho",
+     "at": [
+      0.15,
+      0.1
+     ],
+     "do": "shiver",
+     "mood": "worried"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "at": [
+      -1.55,
+      -1.0
+     ],
+     "rot": 12,
+     "color": "#4f7a96"
+    },
+    {
+     "type": "table",
+     "at": [
+      1.35,
+      -1.3
+     ],
+     "scale": 0.95
+    },
+    {
+     "type": "candle",
+     "at": [
+      1.35,
+      -1.2
+     ],
+     "y": 0.77
+    },
+    {
+     "type": "light",
+     "at": [
+      0.6,
+      1.3
+     ],
+     "y": 1.5,
+     "i": 2.5,
+     "color": "#ffcf98"
+    }
+   ],
    "shots": [
-    {"camera": {"size": "wide", "on": "tho", "move": "push"}, "say": [{"who": "narrator", "text": "Thỏ Bông sợ nhất là bóng tối."}]},
-    {"camera": {"size": "close", "on": "tho", "move": "push"}, "sfx": [{"name": "chirp", "at": 0.05}], "act": [{"who": "tho", "do": "surprised", "mood": "surprised"}], "say": [{"who": "tho", "text": "Ơ, ai đang khóc ngoài rừng thế?", "wait": 0.7}]}
-   ]},
-  {"id": "vao-rung", "set": "forest", "time": "night", "weather": "fireflies", "seed": 3, "music": "bi-an",
-   "actors": [{"who": "tho", "at": [-1.5, -1.6], "hold": "lantern", "mood": "scared"}],
+    {
+     "camera": {
+      "size": "full",
+      "on": "tho",
+      "move": "push",
+      "side": 10
+     }
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "tho",
+      "move": "push",
+      "side": -8
+     },
+     "act": [
+      {
+       "who": "tho",
+       "do": "exhale",
+       "mood": "scared"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "tho",
+      "move": "handheld",
+      "side": 14
+     },
+     "act": [
+      {
+       "who": "tho",
+       "do": "idle",
+       "mood": "surprised",
+       "look": [
+        2.4,
+        1.6,
+        1.5
+       ],
+       "at": 0.15
+      }
+     ],
+     "sfx": [
+      {
+       "name": "chirp",
+       "at": 0.1,
+       "gain": 0.7
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "tho",
+      "move": "push",
+      "side": 4
+     },
+     "post": 0.8,
+     "act": [
+      {
+       "who": "tho",
+       "mood": "worried",
+       "look": "camera"
+      },
+      {
+       "who": "tho",
+       "mood": "determined",
+       "at": 0.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "chirp",
+       "at": 0.5,
+       "gain": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vao-rung",
+   "set": "forest",
+   "time": "night",
+   "weather": "fireflies",
+   "seed": 3,
+   "music": "bi-an",
+   "musicGain": 0.8,
+   "vo": "Cậu run lắm. | Vậy mà cậu vẫn cầm đèn, | bước từng bước nhỏ vào rừng.",
+   "actors": [
+    {
+     "who": "tho",
+     "at": [
+      -1.3,
+      -1.6
+     ],
+     "hold": {
+      "type": "lantern",
+      "i": 1.6
+     },
+     "mood": "scared"
+    }
+   ],
    "shots": [
-    {"camera": {"size": "epic", "on": "tho", "angle": "high", "move": "fall"}, "act": [{"who": "tho", "do": "walk", "to": [0.1, 0.4], "in": 4.6}], "say": [{"who": "narrator", "text": "Cậu run lắm. Nhưng tiếng khóc nghe buồn quá, nên cậu vẫn cầm đèn bước đi."}]},
-    {"camera": {"size": "close", "on": "tho", "move": "handheld"}, "sfx": [{"name": "hoot", "at": 0.02}], "act": [{"who": "tho", "do": "scared", "face": "right-front"}], "say": [{"who": "tho", "text": "Ai... ai đó?", "wait": 0.8}]}
-   ]},
-  {"id": "bac-cu", "set": "forest", "time": "night", "weather": "fireflies", "seed": 8, "transition": "cut",
-   "actors": [{"who": "tho", "at": [-0.75, 0.25], "face": "cu", "hold": "lantern", "mood": "scared"}, {"who": "cu", "at": [0.75, -0.1], "face": "tho", "mood": "calm"}],
+    {
+     "camera": {
+      "size": "close",
+      "on": "tho",
+      "move": "follow",
+      "side": 12
+     },
+     "act": [
+      {
+       "who": "tho",
+       "do": "walk",
+       "to": [
+        0.2,
+        0.6
+       ],
+       "in": 7.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "hoot",
+       "at": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "epic",
+      "on": "tho",
+      "angle": "high",
+      "move": "fall",
+      "side": -6
+     }
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "tho",
+      "angle": "low",
+      "move": "follow",
+      "side": 10
+     },
+     "post": 0.7,
+     "act": [
+      {
+       "who": "tho",
+       "mood": "worried",
+       "look": [
+        2,
+        2.4,
+        1.5
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "name": "straw",
+       "at": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bac-cu",
+   "set": "forest",
+   "time": "night",
+   "weather": "fireflies",
+   "seed": 8,
+   "transition": "cut",
+   "musicGain": 0.6,
+   "vo": "| Bác Cú già khẽ mỉm cười: | bóng tối chỉ là lúc khu rừng | nhắm mắt ngủ thôi.",
+   "actors": [
+    {
+     "who": "tho",
+     "at": [
+      -0.72,
+      0.35
+     ],
+     "face": 16,
+     "hold": {
+      "type": "lantern",
+      "i": 1.6
+     },
+     "mood": "scared"
+    },
+    {
+     "who": "cu",
+     "at": [
+      0.72,
+      -0.05
+     ],
+     "face": -14,
+     "mood": "calm",
+     "look": "tho"
+    }
+   ],
+   "props": [
+    {
+     "type": "light",
+     "at": [
+      0,
+      1.4
+     ],
+     "y": 1.6,
+     "i": 3,
+     "color": "#ffd9a0"
+    }
+   ],
    "shots": [
-    {"camera": {"size": "medium", "on": "cu", "angle": "low", "move": "push"}, "sfx": ["suspense"], "say": [{"who": "cu", "text": "Đừng sợ, cháu bé. Bóng tối chỉ là lúc khu rừng nhắm mắt ngủ thôi.", "wait": 0.7}]},
-    {"camera": {"size": "full", "on": ["tho", "cu"], "side": 4, "move": "push"}, "act": [{"who": "tho", "mood": "happy", "at": 0.1}, {"who": "cu", "do": "point", "at": 0.35, "face": "right-front"}], "say": [{"who": "tho", "text": "Bác ơi, ai đang khóc vậy ạ?"}, {"who": "cu", "text": "Chim Non lạc mẹ đấy. Ngay gốc cây kia."}]}
-   ]},
-  {"id": "chim-non", "set": "forest", "time": "night", "weather": "fireflies", "seed": 14, "music": "am-ap",
-   "actors": [{"who": "tho", "at": [-1.7, 0.1], "hold": "lantern", "mood": "worried", "face": "chim"}, {"who": "chim", "at": [0.65, 0.35], "mood": "cry", "do": "sad", "face": "left-front"}],
-   "props": [{"type": "mushroom", "at": [1.35, 0.1], "scale": 1.5}, {"type": "stump", "at": [1.3, -0.9], "scale": 1.2}],
+    {
+     "hush": true,
+     "dur": 1.4,
+     "camera": {
+      "size": "close",
+      "on": "tho",
+      "move": "handheld",
+      "side": 10
+     },
+     "act": [
+      {
+       "who": "tho",
+       "do": "scared",
+       "mood": "scared",
+       "look": "cu",
+       "at": 0.15
+      }
+     ],
+     "sfx": [
+      {
+       "name": "hoot",
+       "at": 0.05
+      },
+      {
+       "name": "boing",
+       "at": 0.2,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "cu",
+      "move": "push",
+      "side": -6
+     },
+     "act": [
+      {
+       "who": "cu",
+       "mood": "tender",
+       "at": 0.3
+      },
+      {
+       "who": "cu",
+       "do": "hand-heart",
+       "at": 0.35
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "tho",
+       "cu"
+      ],
+      "move": "push",
+      "side": 4
+     },
+     "act": [
+      {
+       "who": "cu",
+       "do": "point-up",
+       "at": 0.1,
+       "mood": "happy"
+      },
+      {
+       "who": "tho",
+       "do": "look-up",
+       "mood": "awe",
+       "at": 0.35
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "tho",
+      "move": "push",
+      "side": 6
+     },
+     "post": 0.8,
+     "act": [
+      {
+       "who": "tho",
+       "do": "idle",
+       "mood": "peaceful"
+      },
+      {
+       "who": "tho",
+       "mood": "happy",
+       "look": "cu",
+       "at": 0.55
+      }
+     ],
+     "sfx": [
+      {
+       "name": "sigh",
+       "at": 0.1,
+       "gain": 0.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chim-non",
+   "set": "forest",
+   "time": "night",
+   "weather": "fireflies",
+   "seed": 14,
+   "music": "am-ap",
+   "musicGain": 0.8,
+   "vo": "Dưới gốc cây, một chú chim non lạc mẹ | đang khóc nức nở. | Thỏ Bông ngồi xuống bên em, | và quên mất rằng mình đang sợ.",
+   "actors": [
+    {
+     "who": "tho",
+     "at": [
+      -1.9,
+      0.1
+     ],
+     "hold": {
+      "type": "lantern",
+      "i": 1.6
+     },
+     "mood": "worried",
+     "look": "chim"
+    },
+    {
+     "who": "chim",
+     "at": [
+      0.6,
+      0.35
+     ],
+     "mood": "cry",
+     "do": "cry",
+     "face": -16
+    }
+   ],
+   "props": [
+    {
+     "type": "mushroom",
+     "at": [
+      1.35,
+      -0.35
+     ],
+     "scale": 1.3
+    },
+    {
+     "type": "stump",
+     "at": [
+      0.75,
+      -0.95
+     ],
+     "scale": 1.3
+    },
+    {
+     "type": "light",
+     "at": [
+      0.2,
+      1.3
+     ],
+     "y": 1.3,
+     "i": 3.5,
+     "color": "#ffd9a0"
+    }
+   ],
    "shots": [
-    {"camera": {"size": "close", "on": "chim", "angle": "high", "move": "push"}, "say": [{"who": "chim", "text": "Hu hu, tối quá, em không thấy đường về!"}]},
-    {"camera": {"size": "full", "on": ["tho", "chim"], "move": "push"}, "act": [{"who": "tho", "do": "walk", "to": [-0.35, 0.3], "in": 1.6}, {"who": "chim", "mood": "happy", "do": "look-up", "at": 0.55}], "say": [{"who": "tho", "text": "Anh cũng sợ tối. Mình đi cùng nhau nhé?", "wait": 1.2, "mood": "happy"}]}
-   ]},
-  {"id": "ngoi-sao", "set": "hill", "time": "night", "weather": "sparkle", "seed": 5, "music": "phep-thuat",
-   "actors": [{"who": "tho", "at": [-0.45, 0.2], "mood": "calm", "face": "camera", "hold": "lantern"}, {"who": "chim", "at": [0.5, 0.3], "face": "camera", "mood": "happy"}],
-   "props": [{"type": "moon", "at": [1.3, -14], "y": 7.4, "scale": 1.5}],
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "chim",
+       "tho"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "tho",
+       "do": "walk",
+       "to": [
+        -0.42,
+        0.3
+       ],
+       "in": 3.2,
+       "at": 0.15
+      }
+     ],
+     "sfx": [
+      {
+       "name": "chirp",
+       "at": 0.3,
+       "gain": 0.7
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "chim",
+      "move": "push",
+      "side": -10
+     },
+     "sfx": [
+      {
+       "name": "chirp",
+       "at": 0.2,
+       "gain": 0.7
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "tho",
+       "chim"
+      ],
+      "move": "push",
+      "side": 3
+     },
+     "act": [
+      {
+       "who": "tho",
+       "do": "sit",
+       "mood": "tender",
+       "face": 14
+      },
+      {
+       "who": "chim",
+       "do": "look-up",
+       "mood": "surprised",
+       "look": "tho",
+       "at": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "tho",
+      "move": "push",
+      "side": 20
+     },
+     "post": 0.9,
+     "act": [
+      {
+       "who": "tho",
+       "mood": "happy",
+       "look": "chim"
+      },
+      {
+       "who": "chim",
+       "mood": "happy",
+       "do": "idle"
+      },
+      {
+       "who": "tho",
+       "mood": "joy",
+       "at": 0.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "chirp",
+       "at": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ngoi-sao",
+   "set": "hill",
+   "time": "night",
+   "weather": "sparkle",
+   "seed": 5,
+   "music": "phep-thuat",
+   "musicGain": 1.1,
+   "vo": "Và khi ngước lên, cậu chợt hiểu: | phải có bóng tối, | ta mới thấy được những vì sao.",
+   "actors": [
+    {
+     "who": "tho",
+     "at": [
+      -0.42,
+      0.2
+     ],
+     "mood": "calm",
+     "face": 12,
+     "hold": {
+      "type": "lantern",
+      "i": 1.6
+     }
+    },
+    {
+     "who": "chim",
+     "at": [
+      0.5,
+      0.3
+     ],
+     "face": -12,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "moon",
+     "at": [
+      -1.6,
+      -14
+     ],
+     "y": 8.0,
+     "scale": 1.3
+    }
+   ],
    "shots": [
-    {"camera": {"size": "medium", "on": ["tho", "chim"], "move": "push"}, "act": [{"who": "tho", "do": "look-up", "mood": "surprised", "at": 0.15}, {"who": "chim", "do": "look-up", "at": 0.25}], "sfx": ["shimmer"], "say": [{"who": "chim", "text": "Anh ơi, nhìn kìa!"}]},
-    {"camera": {"size": "epic", "on": ["tho", "chim"], "angle": "low", "move": "pull"}, "act": [{"who": "chim", "do": "cheer", "at": 0.45}, {"who": "tho", "do": "cheer", "mood": "joy", "at": 0.5, "hold": "none"}], "say": [{"who": "narrator", "text": "Và Thỏ Bông chợt hiểu: phải có bóng tối, ta mới thấy được những vì sao."}]}
-   ]}
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "tho",
+       "chim"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "tho",
+       "do": "look-up",
+       "mood": "awe",
+       "at": 0.3
+      },
+      {
+       "who": "chim",
+       "do": "look-up",
+       "mood": "surprised",
+       "at": 0.4
+      }
+     ],
+     "sfx": [
+      {
+       "name": "shimmer",
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "epic",
+      "on": [
+       "tho",
+       "chim"
+      ],
+      "angle": "low",
+      "move": "rise",
+      "side": 4
+     },
+     "act": [
+      {
+       "who": "tho",
+       "face": 172,
+       "snap": true,
+       "do": "look-up"
+      },
+      {
+       "who": "chim",
+       "face": 188,
+       "snap": true,
+       "do": "look-up"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "tho",
+       "chim"
+      ],
+      "move": "push",
+      "side": -4
+     },
+     "post": 1.0,
+     "act": [
+      {
+       "who": "tho",
+       "face": 14,
+       "snap": true,
+       "do": "idle",
+       "mood": "tender",
+       "look": "chim"
+      },
+      {
+       "who": "chim",
+       "face": -14,
+       "snap": true,
+       "do": "idle",
+       "mood": "happy",
+       "look": "tho"
+      },
+      {
+       "who": "tho",
+       "do": "cheer",
+       "mood": "joy",
+       "at": 0.6,
+       "hold": "none"
+      },
+      {
+       "who": "chim",
+       "do": "cheer",
+       "mood": "joy",
+       "at": 0.65
+      }
+     ]
+    }
+   ]
+  }
  ]
 }

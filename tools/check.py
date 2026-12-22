@@ -7,8 +7,8 @@ def has(v, L, at):
 def keys(d, ok, at):
     for k in d:
         if k not in ok: has(k, ok, at + ' khóa')
-SPEC = 'type stand name desc height voice subColor skin robe outfit pants coat belt sash scarf apron buttons cape sleeve gloves shoe trim hair hairStyle beard longBeard brow cheek nose noseSize eyes eyeSize glasses veil open band hat hatColor hatTrim halo wings fur color face'.split()
-MOOD = 'happy joy calm neutral sad cry angry scared surprised sleepy peaceful worried sly'.split(); HAT = 'non-la santa gnome beanie crown turban straw wide witch bow flowers'.split(); HAIR = 'curly short long bun pigtails bald part'.split(); VOICE = 'ke-chuyen-nu ke-chuyen-nam nu nam be-gai be-trai ba-cu ong-cu thu-nho thu-lon tien quai-vat thanh-nien'.split()
+SPEC = 'type stand shape belly name desc height voice subColor skin robe outfit pants coat belt sash scarf apron buttons cape sleeve gloves shoe trim hair hairStyle beard longBeard brow cheek nose noseSize eyes eyeSize glasses veil open band hat hatColor hatTrim halo wings fur color face'.split()
+MOOD = 'happy joy calm neutral sad cry angry scared surprised sleepy peaceful worried sly awe tender tired determined laugh'.split(); HAT = 'non-la santa gnome beanie crown turban straw wide witch bow flowers'.split(); HAIR = 'curly short long bun pigtails bald part'.split(); VOICE = 'ke-chuyen-nu ke-chuyen-nam nu nam be-gai be-trai ba-cu ong-cu thu-nho thu-lon tien quai-vat thanh-nien'.split()
 keys(F, 'title ending format narrator music musicSeed mix cast scenes outro tag logline y-tuong moral'.split(), 'phim')
 for k in ('title', 'cast', 'scenes'):
     if k not in F: sys.exit(f'Thiếu "{k}"')
@@ -26,18 +26,18 @@ for w, d in F['cast'].items():
     if 'hat' in d: has(d['hat'], HAT, a + '.hat')
     if 'hairStyle' in d: has(d['hairStyle'], HAIR, a + '.hairStyle')
 def prop(p, at):
-    t = p if isinstance(p, str) else p.get('type'); has(t, C['props'], at)
+    t = p if isinstance(p, str) else p.get('type'); has(t, C['props'] + ['baby'], at)
     if t == 'build' and not (isinstance(p, dict) and p.get('parts')): E.append(at + ': build cần "parts"')
 ids = set(); used = set()
 for i, s in enumerate(F['scenes']):
-    a = f'cảnh {s.get("id", i + 1)}'; keys(s, 'id set time weather seed music ambient transition sky light wall floor curtain colors bare actors props shots note'.split(), a)
+    a = f'cảnh {s.get("id", i + 1)}'; keys(s, 'id vo open town musicGain set time weather seed music ambient transition sky light wall floor curtain colors bare actors props shots note'.split(), a)
     if not re.match(r'^[a-z0-9-]+$', s.get('id', '')): E.append(f'{a}: id chỉ gồm chữ thường không dấu, số, gạch nối')
     if s.get('id') in ids: E.append(f'{a}: trùng id')
     ids.add(s.get('id')); has(s.get('set'), C['sets'], a + '.set'); has(s.get('time', 'day'), C['times'], a + '.time'); 'weather' in s and has(s['weather'], C['weather'], a + '.weather'); 'music' in s and mus(s['music'], a + '.music')
     for x in s.get('ambient', []): has(x, list(sfx.AMB), a + '.ambient')
     on = {x['who'] for x in s.get('actors', [])}; pid = {p['id'] for p in s.get('props', []) if isinstance(p, dict) and 'id' in p}; used |= on; tgt = on | pid; pos = {}
     for x in s.get('actors', []):
-        b = f'{a}.{x["who"]}'; has(x['who'], list(F['cast']), a + '.actors'); keys(x, 'who at y do mood face hold to ride on scale'.split(), b); has(x.get('do', 'idle'), C['actions'] + ['walk', 'run'], b + '.do'); has(x.get('mood', 'calm'), MOOD, b + '.mood'); x.get('hold') not in (None, 'none') and prop(x['hold'], b + '.hold')
+        b = f'{a}.{x["who"]}'; has(x['who'], list(F['cast']), a + '.actors'); keys(x, 'who at y look do mood face hold to ride on scale'.split(), b); has(x.get('do', 'idle'), C['actions'] + ['walk', 'run'], b + '.do'); has(x.get('mood', 'calm'), MOOD, b + '.mood'); x.get('hold') not in (None, 'none') and prop(x['hold'], b + '.hold')
         if isinstance(x.get('face'), str): has(x['face'], ['camera', 'left', 'right', 'away', 'left-front', 'right-front', *tgt], b + '.face')
         if x.get('do') in ('walk', 'run') and not x.get('to'): E.append(f'{b}: {x["do"]} cần "to": [x,z]')
         if 'ride' in x: has(x['ride'], list(on), b + '.ride')
@@ -50,21 +50,28 @@ for i, s in enumerate(F['scenes']):
         if isinstance(p, str) or 'at' not in p: W.append(f'{a}: đạo cụ {p} chưa có "at"')
     if not s.get('shots'): E.append(a + ': chưa có shots'); continue
     for j, h in enumerate(s['shots']):
-        b = f'{a} cú máy {j + 1}'; keys(h, 'camera say act sfx dur pre post steps note'.split(), b); c = h.get('camera', {}); keys(c, 'size angle move on over side tilt shift fov dist blur'.split(), b + '.camera'); has(c.get('size', 'medium'), C['sizes'], b + '.size'); has(c.get('angle', 'eye'), C['angles'], b + '.angle'); has(c.get('move', 'push'), C['moves'], b + '.move')
-        for o in ([c['on']] if isinstance(c.get('on'), str) else [q for q in c.get('on', []) if isinstance(q, str)]): o == 'all' or has(o, list(tgt), b + '.on')
+        b = f'{a} cú máy {j + 1}'; keys(h, 'break hush musicGain camera say act sfx dur pre post steps note'.split(), b); c = h.get('camera', {}); keys(c, 'fg size angle move on over side tilt shift fov dist blur'.split(), b + '.camera'); has(c.get('size', 'medium'), C['sizes'], b + '.size'); has(c.get('angle', 'eye'), C['angles'], b + '.angle'); has(c.get('move', 'push'), C['moves'], b + '.move')
+        for o in ([c['on']] if isinstance(c.get('on'), str) else [q for q in c.get('on', []) if isinstance(q, str)]): o == 'all' or has(o.split('.')[0], list(tgt), b + '.on')
         if c.get('angle') == 'over': has(c.get('over'), list(on), b + '.over')
         for l in h.get('say', []): keys(l, 'who text mood wait gap gain'.split(), b + '.say'); has(l.get('who'), ['narrator', *on], b + '.say.who'); 'mood' in l and has(l['mood'], MOOD, b + '.mood'); len(l['text'].split()) > 32 and W.append(f'{b}: câu dài {len(l["text"].split())} từ, nên tách'); re.search(r'\w', l['text']) or E.append(b + ': câu rỗng')
         for x in h.get('act', []):
-            keys(x, 'who do mood face hold to y at in'.split(), b + '.act'); has(x.get('who'), list(on), b + '.act.who'); 'do' in x and has(x['do'], C['actions'] + ['walk', 'run'], b + '.do'); 'mood' in x and has(x['mood'], MOOD, b + '.mood'); x.get('hold') not in (None, 'none') and prop(x['hold'], b + '.hold')
+            keys(x, 'snap place who look do mood face hold to y at in'.split(), b + '.act'); has(x.get('who'), list(on), b + '.act.who'); 'do' in x and has(x['do'], C['actions'] + ['walk', 'run'], b + '.do'); 'mood' in x and has(x['mood'], MOOD, b + '.mood'); x.get('hold') not in (None, 'none') and prop(x['hold'], b + '.hold')
             if x.get('do') in ('walk', 'run') and not x.get('to'): E.append(f'{b}: {x["do"]} cần "to"')
             if isinstance(x.get('to'), str): has(x['to'], list(tgt), b + '.to')
             if isinstance(x.get('face'), str): has(x['face'], ['camera', 'left', 'right', 'away', 'left-front', 'right-front', *tgt], b + '.face')
         for x in h.get('sfx', []): has(x if isinstance(x, str) else x['name'], list(sfx.ONE), b + '.sfx')
-        if not h.get('say') and 'dur' not in h: W.append(f'{b}: không có lời và không có "dur" → chỉ dài 1,2 giây')
+        if not h.get('say') and 'dur' not in h and 'vo' not in s: W.append(f'{b}: không có lời và không có "dur" → chỉ dài 1,2 giây')
         n = sum(len(l['text'].split()) for l in h.get('say', [])); n > 36 and W.append(f'{b}: {n} từ trong một cú máy (~{n * .33:.0f} giây), nên cắt thêm cú máy')
+    if 'vo' in s:
+        V = s['vo'].split('|')
+        if len(V) != len(s['shots']): E.append(f'{a}: vo có {len(V)} phần (ngăn bằng |) nhưng có {len(s["shots"])} cú máy')
+        else:
+            for j, q in enumerate(V):
+                k = len(q.split()); 0 < k < 3 and W.append(f'{a} cú máy {j + 1}: chỉ {k} từ, cắt sẽ quá nhanh'); k > 17 and W.append(f'{a} cú máy {j + 1}: {k} từ, nên chia thêm cú máy'); not k and 'dur' not in s['shots'][j] and W.append(f'{a} cú máy {j + 1}: im lặng mà chưa có dur')
+        any(h.get('say') for h in s['shots']) and E.append(f'{a}: dùng "vo" hoặc "say", không dùng cả hai')
     z = [h.get('camera', {}).get('size', 'medium') for h in s['shots']]; any(z[k] == z[k + 1] and s['shots'][k].get('camera', {}).get('on') == s['shots'][k + 1].get('camera', {}).get('on') for k in range(len(z) - 1)) and W.append(f'{a}: hai cú máy liền nhau cùng cỡ, cùng chủ thể (dễ giật hình)')
 for w in F['cast']: w in used or W.append(f'nhân vật {w} không xuất hiện')
-n = sum(len(l['text'].split()) for s in F['scenes'] for h in s.get('shots', []) for l in h.get('say', []))
+n = sum(len(l['text'].split()) for s in F['scenes'] for h in s.get('shots', []) for l in h.get('say', [])) + sum(len(s.get('vo', '').replace('|', ' ').split()) for s in F['scenes'])
 for x in W: print('⚠️ ', x)
 for x in E: print('❌', x)
 print(f'{"KHÔNG ĐẠT" if E else "ĐẠT"}: {len(F["scenes"])} cảnh, {sum(len(s.get("shots", [])) for s in F["scenes"])} cú máy, {n} từ, ước chừng {n * .33 + 1.2 * len(F["scenes"]) + 3:.0f} giây'); sys.exit(bool(E))

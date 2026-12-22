@@ -24,7 +24,7 @@ def compose(mood, dur, seed, out, SR):
     # mô-típ 2 ô nhịp, phát triển kiểu A A' B A
     rh = {3: [[2, 1], [1.5, .5, 1], [3], [1, 1, 1]], 4: [[1, 1, 2], [1.5, .5, 1, 1], [2, 1, 1], [1, .5, .5, 2], [3, 1]]}[bar]; mot = {k: [(x := rh[r.integers(len(rh))], [int(r.integers(-1, 3)) for _ in x]) for _ in range(2)] for k in 'AB'}; pos = L if L == 7 else 5
     for b in range(nb):
-        d = prog[b % len(prog)] if b < nb - 1 else 0; C = chord(d); s = b * bar; grow = min(1, b / max(1, nb - 1)); h = lambda: r.uniform(-4, 4); lo = [c - 12 for c in C]
+        d = (0 if silent and (b < 2 or (b - 2) % 26 > 23) else prog[(b - 2) % 26] if silent else prog[b % len(prog)]) if b < nb - 1 else 0; C = chord(d); s = b * bar; grow = min(1, b / max(1, nb - 1)); h = lambda: r.uniform(-4, 4); lo = [c - 12 for c in C]
         if style == 'arp':
             for k, n in enumerate([lo[0], lo[2], C[0], C[1], C[2], C[1], C[0], lo[2]]): note(0, n, s + k * .5 + r.uniform(0, .02), 1.3, 46 + 8 * (k == 0) + 8 * grow + h())
         elif style == 'waltz':
@@ -36,9 +36,9 @@ def compose(mood, dur, seed, out, SR):
         else:
             for k in range(8): note(0, [lo[0], lo[0], lo[-1], lo[0], C[0], lo[0], lo[-1], lo[0]][k], s + k * .5, .42, 50 + 14 * (k % 4 == 0) + 10 * grow + h())
         for n in C + [lo[0] - (12 if lo[0] > 43 else 0)]: note(1, n, s, bar * 1.02, 34 + 14 * grow)
-        if silent and b >= 2 and b - 2 < len(SILENT):
-            q = SILENT[b - 2].split(); k = 0
-            for n, dd in zip(q[::2], q[1::2]): note(2, root + {'C': 0, 'D': 2, 'E': 4, 'F': 5, 'G': 7, 'A': 9, 'B': 11}[n[0]] + 12 * (int(n[1]) - 4) + 12, s + k, float(dd), 58 + h()); k += float(dd)
+        if silent and b >= 2 and b < nb - 1 and (b - 2) % 26 < len(SILENT):
+            q = SILENT[(b - 2) % 26].split(); k = 0
+            for n, dd in zip(q[::2], q[1::2]): note(2, root + {'C': 0, 'D': 2, 'E': 4, 'F': 5, 'G': 7, 'A': 9, 'B': 11}[n[0]] + 12 * (int(n[1]) - 4) + 12, s + k, float(dd), 58 + h()), (note(3, root + {'C': 0, 'D': 2, 'E': 4, 'F': 5, 'G': 7, 'A': 9, 'B': 11}[n[0]] + 12 * (int(n[1]) - 4), s + k, float(dd) * 1.02, 30 + 40 * grow) if b > nb * .4 else 0); k += float(dd)
         elif not silent and (b >= 2 or nb < 6):
             ph = (b // 2) % 4; X = mot['B' if ph == 2 else 'A'][b % 2]; k = 0; base = d + (L if d < 4 else 0); end = b == nb - 1 or b % 8 == 7
             if end: note(2, deg(prog[b % len(prog)] if b < nb - 1 else L), s, bar * .9, 60)

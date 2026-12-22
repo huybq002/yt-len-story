@@ -22,6 +22,20 @@ ONE = {
  'wind-gust': (lambda: noise(2.4, 200, 900) * np.sin(np.pi * T(2.4) / 2.4) ** 2, .35), 'coins': (lambda: seq([(k * .06 + rng.uniform(0, .03), bellt(rng.uniform(2800, 5200), .35, 14), .7) for k in range(12)]), .16), 'drum': (lambda: seq([(x, np.sin(2 * np.pi * np.cumsum(120 - 50 * T(.4) / .4) / SR) * dec(T(.4), 9), g) for x, g in ((0, 1), (.4, .7), (.6, .7), (.8, 1))]), .7), 'fireworks': (lambda: seq([(x, noise(1.2, 80, 3000) * dec(T(1.2), 5), g) for x, g in ((0, 1), (.7, .7), (1.2, .9))]), .5), 'slide-whistle': (lambda: fade(sweep(T(.8), 1500, 420), .03, .1), .14), 'ding': (lambda: bellt(1568, 1.4, 4), .2), 'suspense': (lambda: fade(sum(np.sin(2 * np.pi * f * T(1.8)) for f in (73, 110, 116)) * dec(T(1.8), 1.6), .01, .5), .3), 'laugh': (lambda: seq([(k * .17, fade(buzz(420 - k * 16, 330 - k * 14, .11), .01, .03), 1 - k * .1) for k in range(6)]), .18),
 }
 def buzz(f0, f1, d, k=1): q = T(d); ph = np.cumsum(f0 + (f1 - f0) * (q / d) ** k) / SR; x = sum(np.sin(2 * np.pi * ph * h) / h ** 1.1 for h in range(1, 12)); return x * np.sin(np.pi * np.clip(q / d, 0, 1)) ** .5 * .5
+def soft(d, lo, hi, n=5):   # sột soạt: nhiều nhịp nhiễu ngắn
+    o = np.zeros(int(d * SR))
+    for _ in range(n): l = rng.uniform(.06, .2); a = noise(l, lo, hi) * np.sin(np.pi * np.linspace(0, 1, int(l * SR))) ** 2; i = int(rng.uniform(0, max(.01, d - l)) * SR); a = a[:len(o) - i]; o[i:i + len(a)] += a * rng.uniform(.4, 1)
+    return o
+def choir(d=5.5, notes=(58, 62, 65, 70, 74, 77)):   # hợp xướng "a": răng cưa lệch tông + formant
+    q = T(d); x = np.zeros(len(q))
+    for n in notes:
+        for dt in (-.11, 0, .09): f = mid(n + dt) * (1 + .004 * np.sin(2 * np.pi * 5.1 * q + n + dt * 40)); ph = np.cumsum(f) / SR; x += sum(np.sin(2 * np.pi * ph * h) / h ** 1.3 for h in range(1, 9))
+    y = sum(sosfilt(butter(1, [f * .85, f * 1.18], 'band', fs=SR, output='sos'), x) * g for f, g in ((760, 1), (1180, .7), (2800, .35))) + x * .06; return y / np.abs(y).max() * np.minimum(1, q / 1.1) * np.minimum(1, (d - q) / 2.2)
+def harp(up=1): N = [58, 62, 65, 67, 70, 74, 77, 79, 82, 86, 89, 94]; return seq([(k * .06, bellt(mid(n), 1.9, 2.8), .6) for k, n in enumerate(N[::up])])
+ONE.update({
+ 'cloth': (lambda: soft(.55, 1500, 7000, 5), .22), 'straw': (lambda: soft(.9, 2500, 11000, 14), .3), 'breath': (lambda: noise(1.0, 700, 4200) * np.sin(np.pi * T(1.0)) ** 2, .1), 'sigh': (lambda: noise(1.3, 400, 2600) * np.minimum(1, T(1.3) * 9) * dec(T(1.3), 2.6), .16), 'coo': (lambda: seq([(0, fade(buzz(560, 720, .32, .5), .05, .1), .8), (.42, fade(buzz(700, 520, .5), .05, .2), 1)]), .1),
+ 'bray': (lambda: seq([(x, fade(buzz(a, b, .34), .03, .08), 1) for x, a, b in ((0, 520, 610), (.36, 260, 210), (.78, 500, 580), (1.12, 240, 190))]), .15), 'choir': (choir, .3), 'harp': (harp, .1), 'harp-down': (lambda: harp(-1), .09), 'swell': (lambda: (noise(2.0, 500, 9000) * .5 + choir(2.0, (58, 65, 70)) * .8) * (T(2.0) / 2.0) ** 2.6, .3), 'boom': (lambda: np.sin(2 * np.pi * np.cumsum(62 - 26 * T(2.2) / 2.2) / SR) * dec(T(2.2), 2) + noise(2.2, 300, 6000) * dec(T(2.2), 4) * .25, .5), 'camel': (lambda: fade(buzz(170, 120, 1.1) * (1 + .5 * np.sin(2 * np.pi * 17 * T(1.1))), .1, .4), .16), 'door-open': (lambda: seq([(0, ONE['creak'][0](), 1), (.95, kn(), .35)]), .3), 'latch': (lambda: seq([(0, kn(), .7), (.12, bellt(1900, .2, 26), .25)]), .4), 'footstep': (lambda: noise(.09, 180, 1400) * dec(T(.09), 50), .3),
+})
 def wind(d): return fade(noise(d, 200, 700) * (1 + .5 * np.sin(T(d) * 1.3)))
 def crackle(d): n = int(d * SR); return fade(lfilter([1], [1, -.93], (rng.random(n) < 9 / SR) * rng.uniform(.3, 1, n)))
 def scatter(d, f, rate):
@@ -40,15 +54,17 @@ def ambient(s):
     if st == 'cave': out.append('drips')
     if st in ('meadow', 'forest', 'garden', 'countryside', 'hill', 'river', 'village') and w not in ('rain', 'snow') and s.get('time') != 'storm': out.append('crickets' if n else 'birds')
     if any((p if isinstance(p, str) else p['type']) in ('campfire', 'fireplace') for p in s.get('props', [])): out.append('fire')
-    return out or ['town'] if st == 'village' else out
+    return out or ['town'] if st in ('village', 'bethlehem', 'doorway') else out
 def track(F, scenes, total, sr):
     N = int(total * SR); fx = np.zeros((N, 2))
     def put(a, s, g=1, pan=0): i = max(0, int(s * SR)); a = a[:max(0, N - i)]; fx[i:i + len(a), 0] += a * g * (1 - max(0, pan)); fx[i:i + len(a), 1] += a * g * (1 + min(0, pan))
     for s, t in zip(F['scenes'], scenes):
         for n in ambient(s): f, g = AMB[n]; put(f(t['dur']), t['start'], g)
-        soft = s['set'] not in ('village', 'room', 'cave')
+        soft = s['set'] not in ('village', 'room', 'cave', 'bethlehem', 'doorway')
         for h, q in zip(s['shots'], t['shots']):
             for x in h.get('sfx', []): x = {'name': x} if isinstance(x, str) else x; f, g = ONE[x['name']]; put(f(), t['start'] + q['t0'] + x.get('at', 0) * (q['t1'] - q['t0']), g * x.get('gain', 1))
+            for c in h.get('act', []):   # tiếng vải khi nhân vật cử động
+                if c.get('do') and not c.get('to') and c['do'] not in ('idle', 'sleep', 'look-up', 'look-down'): put(ONE['cloth'][0](), t['start'] + q['t0'] + c.get('at', 0) * (q['t1'] - q['t0']), .16, rng.uniform(-.3, .3))
             if 'steps' in h and not h['steps']: continue
             mv = [c for c in h.get('act', []) if c.get('to') and c.get('do', 'walk') in ('walk', 'run', 'sneak')] + ([a for a in s.get('actors', []) if a.get('to')] if h is s['shots'][0] else [])
             for c in mv[:2]:

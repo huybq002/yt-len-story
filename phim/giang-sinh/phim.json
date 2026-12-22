@@ -1,0 +1,2121 @@
+{
+ "title": "Câu chuyện\nGiáng sinh",
+ "ending": "Giáng sinh\nan lành",
+ "format": "9:16",
+ "narrator": "ke-chuyen-nu",
+ "music": "giang-sinh",
+ "outro": 3.4,
+ "y-tuong": "Đêm Chúa giáng sinh, kể bằng búp bê len, một người dẫn chuyện",
+ "cast": {
+  "maria0": {
+   "type": "human",
+   "shape": "nho",
+   "height": 0.94,
+   "robe": "#5f93ac",
+   "belly": true,
+   "hair": "#7a4428",
+   "veil": "#efe2cc",
+   "open": 1.0
+  },
+  "maria": {
+   "type": "human",
+   "shape": "nho",
+   "height": 0.94,
+   "robe": "#5f93ac",
+   "hair": "#7a4428",
+   "veil": "#efe2cc",
+   "open": 1.0
+  },
+  "giuse": {
+   "type": "human",
+   "shape": "cao",
+   "skin": "#c98d64",
+   "robe": "#d8c4a4",
+   "coat": "#66683c",
+   "belt": "#7a3428",
+   "hair": "#3a2218",
+   "beard": "#3a2218",
+   "nose": "#bd7850"
+  },
+  "chuquan": {
+   "type": "human",
+   "shape": "beo",
+   "skin": "#dda27c",
+   "robe": "#a8443a",
+   "apron": "#e6d6b8",
+   "beard": "#9a948c",
+   "hair": "#9a948c",
+   "hairStyle": "bald",
+   "hat": "turban",
+   "nose": "#d08a68",
+   "noseSize": 0.066
+  },
+  "muc1": {
+   "type": "human",
+   "shape": "cao",
+   "skin": "#b87a54",
+   "robe": "#76533a",
+   "veil": "#b8483a",
+   "band": "#2e2220",
+   "open": 0.95,
+   "hair": "#2e1c14",
+   "beard": "#2e1c14",
+   "nose": "#a8683f"
+  },
+  "muc2": {
+   "type": "human",
+   "shape": "lun",
+   "skin": "#cf9670",
+   "robe": "#b0703a",
+   "veil": "#3f6480",
+   "band": "#e0cc9c",
+   "open": 0.95,
+   "hair": "#b8b2aa",
+   "beard": "#c9c4bc",
+   "longBeard": true,
+   "nose": "#c07c58",
+   "noseSize": 0.062
+  },
+  "muc3": {
+   "type": "human",
+   "shape": "gay",
+   "height": 0.76,
+   "skin": "#c88c60",
+   "robe": "#4f7a54",
+   "belt": "#d8b25a",
+   "scarf": "#d8a040",
+   "hair": "#4a2a1a",
+   "nose": "#b87850",
+   "eyeSize": 1.12
+  },
+  "vua1": {
+   "type": "human",
+   "shape": "beo",
+   "skin": "#e4ae88",
+   "robe": "#7a2438",
+   "coat": "#c9922e",
+   "hair": "#cfcac2",
+   "beard": "#dcd7cf",
+   "longBeard": true,
+   "hat": "crown",
+   "noseSize": 0.06
+  },
+  "vua2": {
+   "type": "human",
+   "shape": "cao",
+   "skin": "#b9784e",
+   "robe": "#c4602e",
+   "coat": "#2f6a4a",
+   "hair": "#4a281a",
+   "beard": "#4a281a",
+   "hat": "crown",
+   "hatColor": "#d9a53a",
+   "nose": "#a56840"
+  },
+  "vua3": {
+   "type": "human",
+   "shape": "gay",
+   "skin": "#6a4030",
+   "robe": "#2e6a78",
+   "coat": "#5a3a84",
+   "sash": "#e0b04a",
+   "hair": "#1c1210",
+   "hat": "turban",
+   "hatColor": "#8a5ab0",
+   "nose": "#5a3224",
+   "brow": "#1c1210",
+   "cheek": "#a8504a"
+  },
+  "thiensu": {
+   "type": "human",
+   "shape": "gay",
+   "skin": "#efc09a",
+   "robe": "#fbf4e4",
+   "belt": "#e3b04a",
+   "hair": "#d9a648",
+   "halo": true,
+   "wings": true,
+   "trim": "#e3b04a"
+  },
+  "ts2": {
+   "type": "human",
+   "shape": "nho",
+   "height": 0.8,
+   "skin": "#a8704e",
+   "robe": "#e4eef4",
+   "belt": "#e3b04a",
+   "hair": "#3a2218",
+   "halo": true,
+   "wings": true,
+   "nose": "#98603e"
+  },
+  "ts3": {
+   "type": "human",
+   "shape": "nho",
+   "height": 0.8,
+   "skin": "#f0c4a2",
+   "robe": "#f6dcd6",
+   "belt": "#e3b04a",
+   "hair": "#a84a2a",
+   "hairStyle": "pigtails",
+   "halo": true,
+   "wings": true
+  },
+  "be": {
+   "type": "baby"
+  },
+  "lua": {
+   "type": "donkey"
+  },
+  "cuu1": {
+   "type": "sheep"
+  },
+  "cuu2": {
+   "type": "sheep",
+   "height": 0.85
+  },
+  "lacda": {
+   "type": "camel"
+  }
+ },
+ "scenes": [
+  {
+   "id": "go-cua",
+   "set": "doorway",
+   "time": "night",
+   "seed": 2,
+   "musicGain": 0.55,
+   "vo": "| Đêm ấy, không một cánh cửa nào | mở ra cho họ.",
+   "actors": [
+    {
+     "who": "giuse",
+     "at": [
+      0.05,
+      -0.5
+     ],
+     "face": 135,
+     "do": "knock",
+     "mood": "worried"
+    },
+    {
+     "who": "maria0",
+     "at": [
+      -0.95,
+      0.0
+     ],
+     "face": 25,
+     "do": "belly",
+     "mood": "tired",
+     "look": "giuse"
+    }
+   ],
+   "shots": [
+    {
+     "dur": 1.7,
+     "camera": {
+      "size": "close",
+      "on": [
+       [
+        0.42,
+        1.1,
+        -0.95
+       ]
+      ],
+      "side": 40,
+      "move": "push",
+      "fg": false,
+      "dist": 1.35
+     },
+     "sfx": [
+      {
+       "name": "knock",
+       "at": 0.12
+      },
+      {
+       "name": "cloth",
+       "at": 0.0
+      }
+     ]
+    },
+    {
+     "pre": 0.3,
+     "camera": {
+      "size": "full",
+      "on": [
+       "giuse",
+       "maria0"
+      ],
+      "side": 14,
+      "move": "push",
+      "dist": 1.1
+     },
+     "sfx": [
+      {
+       "name": "knock",
+       "at": 0.45
+      }
+     ]
+    },
+    {
+     "post": 0.7,
+     "camera": {
+      "size": "close",
+      "on": "maria0",
+      "side": 26,
+      "move": "push"
+     },
+     "act": [
+      {
+       "who": "maria0",
+       "do": "exhale",
+       "mood": "sad",
+       "look": "down",
+       "at": 0.45
+      }
+     ],
+     "sfx": [
+      {
+       "name": "sigh",
+       "at": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "het-cho",
+   "set": "doorway",
+   "open": true,
+   "time": "night",
+   "seed": 2,
+   "transition": "cut",
+   "musicGain": 0.6,
+   "vo": "Chủ quán trọ nào cũng lắc đầu: | hết chỗ rồi.",
+   "actors": [
+    {
+     "who": "chuquan",
+     "at": [
+      0.0,
+      -1.0
+     ],
+     "face": "camera",
+     "mood": "worried",
+     "look": "giuse"
+    },
+    {
+     "who": "giuse",
+     "at": [
+      0.95,
+      0.2
+     ],
+     "face": 205,
+     "mood": "worried"
+    },
+    {
+     "who": "maria0",
+     "at": [
+      -1.1,
+      0.1
+     ],
+     "face": 150,
+     "do": "belly",
+     "mood": "tired"
+    }
+   ],
+   "shots": [
+    {
+     "pre": 0.9,
+     "camera": {
+      "size": "medium",
+      "on": "chuquan",
+      "side": 0,
+      "move": "push",
+      "dist": 1.15
+     },
+     "sfx": [
+      {
+       "name": "door-open",
+       "at": 0.0
+      }
+     ],
+     "act": [
+      {
+       "who": "chuquan",
+       "do": "refuse",
+       "mood": "sad",
+       "at": 0.35
+      }
+     ]
+    },
+    {
+     "post": 1.1,
+     "camera": {
+      "size": "close",
+      "on": [
+       "giuse",
+       "maria0"
+      ],
+      "side": 0,
+      "move": "push"
+     },
+     "act": [
+      {
+       "who": "chuquan",
+       "place": [
+        3.6,
+        -3.2
+       ],
+       "snap": true
+      },
+      {
+       "who": "giuse",
+       "place": [
+        0.58,
+        0.25
+       ],
+       "face": -18,
+       "snap": true,
+       "mood": "sad",
+       "look": "maria0"
+      },
+      {
+       "who": "maria0",
+       "place": [
+        -0.52,
+        0.42
+       ],
+       "face": 16,
+       "snap": true,
+       "mood": "sad",
+       "look": "down"
+      },
+      {
+       "who": "maria0",
+       "look": "giuse",
+       "mood": "tender",
+       "at": 0.5
+      },
+      {
+       "who": "giuse",
+       "do": "hand-heart",
+       "mood": "tender",
+       "at": 0.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "door-slam",
+       "at": 0.0,
+       "gain": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pho-dem",
+   "set": "bethlehem",
+   "time": "night",
+   "seed": 4,
+   "musicGain": 0.75,
+   "vo": "Giô-sép dìu Ma-ri-a đi tiếp, | mỗi bước một chậm hơn, | qua những con phố đã ngủ say.",
+   "actors": [
+    {
+     "who": "maria0",
+     "at": [
+      -0.5,
+      -2.4
+     ],
+     "do": "belly",
+     "mood": "tired"
+    },
+    {
+     "who": "giuse",
+     "at": [
+      0.62,
+      -2.5
+     ],
+     "do": "comfort",
+     "mood": "worried",
+     "look": "maria0"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "maria0",
+       "giuse"
+      ],
+      "move": "follow",
+      "angle": "low",
+      "side": 6
+     },
+     "act": [
+      {
+       "who": "maria0",
+       "do": "walk",
+       "to": [
+        -0.5,
+        0.4
+       ],
+       "in": 5.2
+      },
+      {
+       "who": "giuse",
+       "do": "walk",
+       "to": [
+        0.62,
+        0.25
+       ],
+       "in": 5.2
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "maria0",
+      "move": "follow",
+      "side": 16
+     },
+     "act": [
+      {
+       "who": "maria0",
+       "mood": "sad",
+       "look": "down",
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "post": 0.8,
+     "camera": {
+      "size": "epic",
+      "on": [
+       "maria0",
+       "giuse"
+      ],
+      "angle": "high",
+      "move": "rise",
+      "side": -5
+     },
+     "act": [
+      {
+       "who": "maria0",
+       "place": [
+        -0.46,
+        -0.6
+       ],
+       "face": "away",
+       "snap": true,
+       "do": "idle"
+      },
+      {
+       "who": "giuse",
+       "place": [
+        0.46,
+        -0.6
+       ],
+       "face": "away",
+       "snap": true
+      },
+      {
+       "who": "maria0",
+       "do": "walk",
+       "to": [
+        -0.46,
+        -4.2
+       ],
+       "in": 5.5,
+       "at": 0.01
+      },
+      {
+       "who": "giuse",
+       "do": "walk",
+       "to": [
+        0.46,
+        -4.2
+       ],
+       "in": 5.5,
+       "at": 0.01
+      }
+     ],
+     "sfx": [
+      {
+       "name": "wind-gust",
+       "at": 0.1,
+       "gain": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chuong-chien",
+   "set": "stable",
+   "time": "night",
+   "seed": 6,
+   "musicGain": 0.85,
+   "vo": "Rồi một chuồng chiên nhỏ hiện ra, | ấm mùi rơm khô.",
+   "actors": [
+    {
+     "who": "lua",
+     "at": [
+      -1.2,
+      -0.45
+     ],
+     "face": 35
+    },
+    {
+     "who": "cuu1",
+     "at": [
+      -0.5,
+      0.75
+     ],
+     "face": 40
+    },
+    {
+     "who": "maria0",
+     "at": [
+      1.7,
+      -0.95
+     ],
+     "do": "belly",
+     "mood": "tired"
+    },
+    {
+     "who": "giuse",
+     "at": [
+      2.35,
+      -1.0
+     ],
+     "do": "comfort",
+     "mood": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "lua",
+       "maria0",
+       "giuse"
+      ],
+      "move": "push",
+      "side": -14
+     },
+     "act": [
+      {
+       "who": "maria0",
+       "do": "walk",
+       "to": [
+        0.25,
+        0.25
+       ],
+       "in": 3.4
+      },
+      {
+       "who": "giuse",
+       "do": "walk",
+       "to": [
+        1.05,
+        -0.2
+       ],
+       "in": 3.4
+      },
+      {
+       "who": "maria0",
+       "mood": "surprised",
+       "look": "lua",
+       "at": 0.6
+      },
+      {
+       "who": "maria0",
+       "face": -12,
+       "at": 0.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "straw",
+       "at": 0.3
+      },
+      {
+       "name": "straw",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "post": 1.0,
+     "camera": {
+      "size": "medium",
+      "on": [
+       "maria0",
+       "lua"
+      ],
+      "move": "push",
+      "side": 4
+     },
+     "act": [
+      {
+       "who": "maria0",
+       "mood": "happy",
+       "look": "lua"
+      },
+      {
+       "who": "lua",
+       "look": "maria0"
+      },
+      {
+       "who": "maria0",
+       "do": "hand-heart",
+       "mood": "tender",
+       "at": 0.35
+      },
+      {
+       "who": "maria0",
+       "face": -24,
+       "at": 0.0
+      }
+     ],
+     "sfx": [
+      {
+       "name": "bray",
+       "at": 0.25,
+       "gain": 0.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ra-doi",
+   "set": "stable",
+   "time": "night",
+   "seed": 6,
+   "weather": "sparkle",
+   "vo": "| Và ở đó, giữa đêm lạnh, | Chúa Giê-xu ra đời.",
+   "actors": [
+    {
+     "who": "maria",
+     "at": [
+      -0.3,
+      0.1
+     ],
+     "face": 8,
+     "mood": "peaceful",
+     "do": "pray"
+    },
+    {
+     "who": "giuse",
+     "at": [
+      0.62,
+      -0.35
+     ],
+     "face": "left-front",
+     "mood": "worried",
+     "do": "pray",
+     "look": "maria"
+    },
+    {
+     "who": "lua",
+     "at": [
+      -1.5,
+      -1.0
+     ],
+     "face": 45
+    },
+    {
+     "who": "cuu1",
+     "at": [
+      1.15,
+      0.65
+     ],
+     "face": -40
+    }
+   ],
+   "props": [
+    {
+     "type": "light",
+     "at": [
+      -0.2,
+      1.2
+     ],
+     "y": 1.2,
+     "i": 1.5,
+     "color": "#ffd9a0",
+     "only": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "light",
+     "at": [
+      0.3,
+      1.6
+     ],
+     "y": 1.5,
+     "i": 2.5,
+     "color": "#ffc890",
+     "only": [
+      1
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "hush": true,
+     "dur": 2.2,
+     "camera": {
+      "size": "close",
+      "on": "maria",
+      "move": "push",
+      "side": 5
+     },
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.1
+      },
+      {
+       "name": "swell",
+       "at": 0.12
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "maria",
+      "move": "pull",
+      "side": 6
+     },
+     "act": [
+      {
+       "who": "maria",
+       "hold": "baby",
+       "do": "cradle",
+       "mood": "tender",
+       "look": "down"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "choir",
+       "at": 0.0,
+       "gain": 0.6
+      },
+      {
+       "name": "harp",
+       "at": 0.05
+      }
+     ]
+    },
+    {
+     "post": 1.5,
+     "camera": {
+      "size": "full",
+      "on": [
+       "maria",
+       "giuse"
+      ],
+      "move": "push",
+      "side": -4
+     },
+     "act": [
+      {
+       "who": "giuse",
+       "mood": "awe"
+      },
+      {
+       "who": "giuse",
+       "mood": "tender",
+       "do": "hand-heart",
+       "at": 0.45
+      },
+      {
+       "who": "maria",
+       "look": "giuse",
+       "mood": "happy",
+       "at": 0.55
+      }
+     ],
+     "sfx": [
+      {
+       "name": "coo",
+       "at": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "canh-dong",
+   "set": "hill",
+   "town": true,
+   "time": "night",
+   "seed": 9,
+   "musicGain": 0.6,
+   "vo": "Ngoài đồng xa, | mấy người chăn chiên đang thức canh bầy.",
+   "actors": [
+    {
+     "who": "muc1",
+     "at": [
+      -0.95,
+      -0.25
+     ],
+     "face": 38,
+     "hold": "crook",
+     "mood": "calm",
+     "look": "camp"
+    },
+    {
+     "who": "muc2",
+     "at": [
+      0.98,
+      -0.3
+     ],
+     "face": -42,
+     "do": "sit",
+     "mood": "sleepy"
+    },
+    {
+     "who": "muc3",
+     "at": [
+      0.12,
+      -0.75
+     ],
+     "face": 5,
+     "do": "sit",
+     "mood": "tired",
+     "look": "camp"
+    },
+    {
+     "who": "cuu1",
+     "at": [
+      -1.35,
+      0.75
+     ],
+     "face": 60,
+     "do": "sleep"
+    },
+    {
+     "who": "cuu2",
+     "at": [
+      1.45,
+      0.7
+     ],
+     "face": -50
+    }
+   ],
+   "props": [
+    {
+     "type": "campfire",
+     "id": "camp",
+     "at": [
+      0.0,
+      0.35
+     ],
+     "scale": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "epic",
+      "on": [
+       "muc1",
+       "muc2"
+      ],
+      "angle": "eye",
+      "move": "push"
+     },
+     "sfx": [
+      {
+       "name": "baa",
+       "at": 0.6,
+       "gain": 0.7
+      }
+     ]
+    },
+    {
+     "post": 0.8,
+     "camera": {
+      "size": "full",
+      "on": [
+       "muc1",
+       "muc2",
+       "muc3"
+      ],
+      "move": "push",
+      "side": 5
+     },
+     "act": [
+      {
+       "who": "muc3",
+       "do": "stretch",
+       "mood": "sleepy",
+       "at": 0.12
+      },
+      {
+       "who": "muc3",
+       "do": "sit",
+       "mood": "tired",
+       "at": 0.5
+      },
+      {
+       "who": "muc2",
+       "do": "sleep",
+       "at": 0.3
+      },
+      {
+       "who": "muc1",
+       "look": "muc2",
+       "mood": "sly",
+       "at": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thien-su",
+   "set": "hill",
+   "town": true,
+   "time": "night",
+   "seed": 9,
+   "weather": "sparkle",
+   "transition": "cut",
+   "musicGain": 1.25,
+   "vo": "| Bỗng trời bừng sáng. | Thiên sứ nói: Đừng sợ, | ta báo cho các ngươi | một tin mừng lớn.",
+   "actors": [
+    {
+     "who": "muc3",
+     "at": [
+      0.0,
+      0.5
+     ],
+     "face": "camera",
+     "mood": "tired"
+    },
+    {
+     "who": "muc1",
+     "at": [
+      -0.95,
+      0.0
+     ],
+     "face": 10,
+     "mood": "calm",
+     "hold": "crook"
+    },
+    {
+     "who": "muc2",
+     "at": [
+      0.95,
+      0.0
+     ],
+     "face": -10,
+     "mood": "sleepy"
+    },
+    {
+     "who": "thiensu",
+     "at": [
+      0.0,
+      -2.2
+     ],
+     "y": 9.5,
+     "do": "bless",
+     "mood": "peaceful"
+    },
+    {
+     "who": "cuu1",
+     "at": [
+      -1.5,
+      0.9
+     ],
+     "face": 160
+    }
+   ],
+   "props": [
+    {
+     "type": "light",
+     "at": [
+      0.4,
+      3.4
+     ],
+     "y": 3.6,
+     "i": 26,
+     "d": 14,
+     "color": "#ffe6b8",
+     "only": [
+      2,
+      4
+     ]
+    },
+    {
+     "type": "glory",
+     "at": [
+      0,
+      -2.7
+     ],
+     "y": 3.5,
+     "only": [
+      3,
+      5
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "hush": true,
+     "dur": 1.5,
+     "camera": {
+      "size": "close",
+      "on": "muc3",
+      "move": "push",
+      "side": -6
+     },
+     "act": [
+      {
+       "who": "muc3",
+       "mood": "surprised",
+       "look": "up",
+       "at": 0.45
+      }
+     ],
+     "sfx": [
+      {
+       "name": "swell",
+       "at": 0.0
+      }
+     ]
+    },
+    {
+     "pre": 0.25,
+     "camera": {
+      "size": "full",
+      "on": [
+       "muc1",
+       "muc2",
+       "muc3"
+      ],
+      "move": "handheld",
+      "side": 0,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "muc3",
+       "do": "shield",
+       "mood": "scared",
+       "look": "up"
+      },
+      {
+       "who": "muc1",
+       "do": "shield",
+       "mood": "scared",
+       "look": "up",
+       "hold": "none",
+       "at": 0.05
+      },
+      {
+       "who": "muc2",
+       "do": "surprised",
+       "mood": "scared",
+       "look": "up",
+       "at": 0.12
+      }
+     ],
+     "sfx": [
+      {
+       "name": "boom",
+       "at": 0.0
+      },
+      {
+       "name": "choir",
+       "at": 0.05
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "thiensu",
+      "angle": "low",
+      "move": "push",
+      "side": 0,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "muc3",
+       "place": [
+        0.0,
+        3.0
+       ],
+       "snap": true,
+       "face": "away"
+      },
+      {
+       "who": "thiensu",
+       "place": [
+        0.0,
+        -2.2
+       ],
+       "y": 4.0,
+       "snap": true
+      },
+      {
+       "who": "thiensu",
+       "do": "fly",
+       "to": [
+        0.0,
+        -2.2
+       ],
+       "y": 2.5,
+       "in": 2.4
+      },
+      {
+       "who": "thiensu",
+       "do": "bless",
+       "mood": "happy",
+       "at": 0.5,
+       "look": "camera"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "muc3",
+      "move": "push",
+      "side": 5
+     },
+     "act": [
+      {
+       "who": "muc3",
+       "place": [
+        0.0,
+        0.5
+       ],
+       "face": "camera",
+       "snap": true,
+       "mood": "awe",
+       "look": "up",
+       "do": "idle"
+      },
+      {
+       "who": "muc1",
+       "do": "idle",
+       "mood": "awe"
+      },
+      {
+       "who": "muc2",
+       "do": "idle",
+       "mood": "awe"
+      },
+      {
+       "who": "muc3",
+       "mood": "joy",
+       "at": 0.6,
+       "do": "clap"
+      }
+     ]
+    },
+    {
+     "post": 1.0,
+     "camera": {
+      "size": "wide",
+      "on": [
+       "muc1",
+       "muc2",
+       "thiensu"
+      ],
+      "move": "pull",
+      "side": 3,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "muc1",
+       "face": 165,
+       "snap": true,
+       "do": "kneel",
+       "look": "thiensu"
+      },
+      {
+       "who": "muc2",
+       "face": 195,
+       "snap": true,
+       "do": "kneel",
+       "look": "thiensu"
+      },
+      {
+       "who": "muc3",
+       "face": "away",
+       "snap": true,
+       "do": "cheer",
+       "look": "thiensu"
+      },
+      {
+       "who": "thiensu",
+       "look": "muc3"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "choir",
+       "at": 0.1,
+       "gain": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "len-duong",
+   "set": "hill",
+   "town": true,
+   "time": "night",
+   "seed": 12,
+   "musicGain": 1.0,
+   "vo": "Họ vội vã băng qua đồi, | tìm đến Bết-lê-hem.",
+   "actors": [
+    {
+     "who": "muc3",
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "mood": "joy"
+    },
+    {
+     "who": "muc1",
+     "at": [
+      -2.6,
+      0.0
+     ],
+     "mood": "happy",
+     "hold": "crook"
+    },
+    {
+     "who": "muc2",
+     "at": [
+      -3.7,
+      0.3
+     ],
+     "mood": "determined"
+    },
+    {
+     "who": "cuu1",
+     "at": [
+      -2.2,
+      0.95
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "star",
+     "at": [
+      1.2,
+      -20
+     ],
+     "y": 9.6,
+     "scale": 1.1
+    },
+    {
+     "type": "light",
+     "at": [
+      0.3,
+      2.2
+     ],
+     "y": 2.2,
+     "i": 7,
+     "d": 9,
+     "color": "#ffd9b0"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "muc3",
+       "muc1"
+      ],
+      "move": "follow",
+      "side": 38,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "muc3",
+       "do": "run",
+       "to": [
+        1.9,
+        0.4
+       ],
+       "in": 3.6
+      },
+      {
+       "who": "muc1",
+       "do": "run",
+       "to": [
+        0.7,
+        0.0
+       ],
+       "in": 3.6
+      },
+      {
+       "who": "muc2",
+       "do": "run",
+       "to": [
+        -0.5,
+        0.3
+       ],
+       "in": 3.8
+      },
+      {
+       "who": "cuu1",
+       "do": "run",
+       "to": [
+        1.1,
+        0.95
+       ],
+       "in": 3.6
+      }
+     ]
+    },
+    {
+     "post": 0.7,
+     "camera": {
+      "size": "medium",
+      "on": "muc3",
+      "move": "follow",
+      "side": 6
+     },
+     "act": [
+      {
+       "who": "muc3",
+       "place": [
+        0.0,
+        -2.0
+       ],
+       "snap": true,
+       "face": "camera"
+      },
+      {
+       "who": "muc1",
+       "place": [
+        -0.9,
+        -2.8
+       ],
+       "snap": true,
+       "face": "camera"
+      },
+      {
+       "who": "muc2",
+       "place": [
+        0.95,
+        -3.0
+       ],
+       "snap": true,
+       "face": "camera"
+      },
+      {
+       "who": "cuu1",
+       "place": [
+        3.5,
+        -3
+       ],
+       "snap": true
+      },
+      {
+       "who": "muc3",
+       "do": "run",
+       "to": [
+        0.0,
+        0.6
+       ],
+       "in": 3,
+       "at": 0.01
+      },
+      {
+       "who": "muc1",
+       "do": "run",
+       "to": [
+        -0.9,
+        -0.3
+       ],
+       "in": 3,
+       "at": 0.01
+      },
+      {
+       "who": "muc2",
+       "do": "run",
+       "to": [
+        0.95,
+        -0.5
+       ],
+       "in": 3,
+       "at": 0.01
+      }
+     ],
+     "sfx": [
+      {
+       "name": "baa",
+       "at": 0.7,
+       "gain": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mang-co",
+   "set": "stable",
+   "time": "night",
+   "seed": 6,
+   "musicGain": 0.7,
+   "vo": "Không ngai vàng, không cung điện. | Chỉ một máng cỏ, | và một em bé ngủ yên.",
+   "actors": [
+    {
+     "who": "be",
+     "at": [
+      0.0,
+      0.25
+     ],
+     "y": 0.62
+    },
+    {
+     "who": "maria",
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "face": 45,
+     "do": "kneel",
+     "mood": "tender",
+     "look": "be"
+    },
+    {
+     "who": "giuse",
+     "at": [
+      0.85,
+      -0.75
+     ],
+     "face": -35,
+     "mood": "tender",
+     "do": "hand-heart",
+     "look": "be"
+    },
+    {
+     "who": "muc3",
+     "at": [
+      1.35,
+      0.9
+     ],
+     "face": 215,
+     "do": "kneel",
+     "mood": "awe",
+     "look": "be"
+    },
+    {
+     "who": "lua",
+     "at": [
+      -1.75,
+      -1.15
+     ],
+     "face": 50
+    },
+    {
+     "who": "cuu1",
+     "at": [
+      -1.25,
+      1.0
+     ],
+     "face": 60
+    }
+   ],
+   "props": [
+    {
+     "type": "manger",
+     "id": "mang",
+     "at": [
+      0,
+      0.2
+     ]
+    },
+    {
+     "type": "light",
+     "at": [
+      0,
+      0.9
+     ],
+     "y": 1.35,
+     "i": 3,
+     "color": "#ffe0a8"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "maria",
+       "giuse",
+       "be"
+      ],
+      "angle": "high",
+      "move": "fall",
+      "side": 4
+     },
+     "sfx": [
+      {
+       "name": "straw",
+       "at": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "mang",
+      "move": "push",
+      "side": -10,
+      "fg": false,
+      "dist": 1.12
+     },
+     "act": [
+      {
+       "who": "muc3",
+       "place": [
+        3.4,
+        1.2
+       ],
+       "snap": true
+      },
+      {
+       "who": "cuu1",
+       "place": [
+        -3.4,
+        1.2
+       ],
+       "snap": true
+      }
+     ]
+    },
+    {
+     "post": 1.4,
+     "musicGain": 0.45,
+     "camera": {
+      "size": "close",
+      "on": "be",
+      "move": "push",
+      "side": -14,
+      "tilt": 8,
+      "dist": 1.0,
+      "angle": "high"
+     },
+     "sfx": [
+      {
+       "name": "coo",
+       "at": 0.55
+      }
+     ],
+     "act": [
+      {
+       "who": "giuse",
+       "place": [
+        2.3,
+        -1.0
+       ],
+       "snap": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ba-vua",
+   "set": "desert",
+   "time": "dusk",
+   "seed": 3,
+   "musicGain": 1.0,
+   "vo": "Từ phương xa, | các nhà thông thái cũng lên đường, | theo một vì sao.",
+   "actors": [
+    {
+     "who": "vua2",
+     "at": [
+      -0.2,
+      -1.6
+     ],
+     "hold": "incense",
+     "mood": "determined"
+    },
+    {
+     "who": "vua1",
+     "at": [
+      -1.25,
+      -2.0
+     ],
+     "hold": "gold",
+     "mood": "happy"
+    },
+    {
+     "who": "vua3",
+     "at": [
+      0.95,
+      -2.2
+     ],
+     "hold": "myrrh",
+     "mood": "calm"
+    },
+    {
+     "who": "lacda",
+     "at": [
+      2.1,
+      -3.4
+     ],
+     "face": 5
+    }
+   ],
+   "props": [
+    {
+     "type": "star",
+     "at": [
+      -1.0,
+      -20
+     ],
+     "y": 8.0,
+     "scale": 1.3
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "vua1",
+       "vua2",
+       "vua3"
+      ],
+      "move": "rise",
+      "angle": "eye"
+     },
+     "act": [
+      {
+       "who": "vua1",
+       "do": "walk",
+       "to": [
+        -1.15,
+        0.2
+       ],
+       "in": 5.5
+      },
+      {
+       "who": "vua2",
+       "do": "walk",
+       "to": [
+        0.0,
+        0.7
+       ],
+       "in": 5.5
+      },
+      {
+       "who": "vua3",
+       "do": "walk",
+       "to": [
+        1.1,
+        0.0
+       ],
+       "in": 5.5
+      },
+      {
+       "who": "lacda",
+       "do": "walk",
+       "to": [
+        2.0,
+        -1.2
+       ],
+       "in": 5.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "camel",
+       "at": 0.5
+      },
+      {
+       "name": "wind-gust",
+       "at": 0.0,
+       "gain": 0.7
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "vua1",
+       "vua2"
+      ],
+      "move": "follow",
+      "side": 14
+     },
+     "act": [
+      {
+       "who": "vua1",
+       "look": "vua2",
+       "at": 0.3,
+       "mood": "happy"
+      },
+      {
+       "who": "vua2",
+       "look": "up",
+       "at": 0.45,
+       "mood": "awe"
+      }
+     ]
+    },
+    {
+     "post": 0.9,
+     "camera": {
+      "size": "close",
+      "on": "vua3",
+      "move": "push",
+      "side": -8
+     },
+     "act": [
+      {
+       "who": "vua3",
+       "mood": "awe",
+       "look": "up",
+       "at": 0.15
+      },
+      {
+       "who": "vua3",
+       "mood": "happy",
+       "at": 0.65
+      }
+     ],
+     "sfx": [
+      {
+       "name": "shimmer",
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mon-qua",
+   "set": "stable",
+   "time": "night",
+   "seed": 6,
+   "musicGain": 0.9,
+   "weather": "sparkle",
+   "vo": "Nhưng món quà lớn nhất | đêm ấy lại nằm gọn | trong vòng tay mẹ.",
+   "actors": [
+    {
+     "who": "maria",
+     "at": [
+      -0.15,
+      -0.3
+     ],
+     "face": 5,
+     "hold": "baby",
+     "do": "cradle",
+     "mood": "tender",
+     "look": "vua1"
+    },
+    {
+     "who": "giuse",
+     "at": [
+      -0.95,
+      -0.95
+     ],
+     "face": 25,
+     "mood": "happy",
+     "look": "vua1"
+    },
+    {
+     "who": "vua1",
+     "at": [
+      0.95,
+      0.4
+     ],
+     "face": -62,
+     "hold": "gold",
+     "do": "kneel",
+     "mood": "awe",
+     "look": "maria"
+    },
+    {
+     "who": "vua2",
+     "at": [
+      1.6,
+      -0.75
+     ],
+     "face": -45,
+     "hold": "incense",
+     "mood": "tender",
+     "look": "maria"
+    },
+    {
+     "who": "vua3",
+     "at": [
+      -1.25,
+      0.5
+     ],
+     "face": 60,
+     "hold": "myrrh",
+     "do": "kneel",
+     "mood": "tender",
+     "look": "maria"
+    }
+   ],
+   "props": [
+    {
+     "type": "light",
+     "at": [
+      -0.1,
+      0.9
+     ],
+     "y": 1.4,
+     "i": 1.6,
+     "color": "#ffdca8"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "maria",
+       "vua1",
+       "vua3"
+      ],
+      "move": "push",
+      "side": -6,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "vua1",
+       "do": "give",
+       "at": 0.3
+      },
+      {
+       "who": "maria",
+       "mood": "happy",
+       "at": 0.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "straw",
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "vua1",
+      "side": -14,
+      "move": "push",
+      "dist": 1.3
+     },
+     "act": [
+      {
+       "who": "vua1",
+       "face": -28,
+       "snap": true,
+       "mood": "tender"
+      },
+      {
+       "who": "vua1",
+       "mood": "happy",
+       "at": 0.5
+      }
+     ]
+    },
+    {
+     "post": 1.3,
+     "camera": {
+      "size": "medium",
+      "on": "maria",
+      "move": "push",
+      "side": 4,
+      "dist": 1.05
+     },
+     "act": [
+      {
+       "who": "maria",
+       "look": "down",
+       "mood": "tender"
+      },
+      {
+       "who": "maria",
+       "mood": "peaceful",
+       "at": 0.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "coo",
+       "at": 0.4,
+       "gain": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "binh-an",
+   "set": "clouds",
+   "time": "dusk",
+   "seed": 2,
+   "weather": "sparkle",
+   "musicGain": 1.2,
+   "vo": "Bình an dưới thế. | Chúc bạn một mùa Giáng sinh an lành.",
+   "actors": [
+    {
+     "who": "thiensu",
+     "at": [
+      0.0,
+      -0.5
+     ],
+     "y": 0.45,
+     "do": "bless",
+     "mood": "peaceful"
+    },
+    {
+     "who": "ts2",
+     "at": [
+      -0.95,
+      0.15
+     ],
+     "y": 0.1,
+     "face": 20,
+     "do": "sing",
+     "mood": "joy"
+    },
+    {
+     "who": "ts3",
+     "at": [
+      0.95,
+      0.2
+     ],
+     "y": 0.15,
+     "face": -20,
+     "do": "pray",
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "star",
+     "at": [
+      -3.2,
+      -16
+     ],
+     "y": 9.6,
+     "scale": 1.2
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "thiensu",
+       "ts2",
+       "ts3"
+      ],
+      "move": "push",
+      "angle": "low",
+      "side": 3
+     },
+     "act": [
+      {
+       "who": "thiensu",
+       "mood": "happy",
+       "at": 0.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "choir",
+       "at": 0.0,
+       "gain": 0.8
+      },
+      {
+       "name": "big-bell",
+       "at": 0.1,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "post": 0.6,
+     "camera": {
+      "size": "full",
+      "on": [
+       "thiensu",
+       "ts2",
+       "ts3"
+      ],
+      "move": "pull",
+      "side": -3
+     },
+     "act": [
+      {
+       "who": "thiensu",
+       "do": "wave",
+       "mood": "joy",
+       "look": "camera",
+       "at": 0.35
+      },
+      {
+       "who": "ts2",
+       "do": "wave",
+       "look": "camera",
+       "at": 0.45
+      },
+      {
+       "who": "ts3",
+       "do": "clap",
+       "mood": "joy",
+       "look": "camera",
+       "at": 0.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.1
+      },
+      {
+       "name": "bell",
+       "at": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

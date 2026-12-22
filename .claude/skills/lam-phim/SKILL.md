@@ -1,23 +1,23 @@
 ---
 name: lam-phim
-description: Làm phim hoạt hình len chọc (needle-felt stop-motion) hoàn chỉnh chỉ từ một ý tưởng. Dùng khi người dùng đưa ý tưởng truyện/video, hoặc nói "làm phim", "tạo video", "kể chuyện", "/lam-phim ...". Tự viết ý tưởng chi tiết, kịch bản, phân cảnh, góc máy, nhân vật, lời thoại, rồi dựng ra MP4, commit và push.
+description: Làm phim hoạt hình len chọc (needle-felt stop-motion) hoàn chỉnh chỉ từ một ý tưởng. Dùng khi người dùng đưa ý tưởng truyện/video, hoặc nói "làm phim", "tạo video", "kể chuyện", "/lam-phim ...". Tự viết ý tưởng chi tiết, kịch bản, phân cảnh, góc máy, nhân vật, lời kể, rồi dựng ra MP4, commit và push.
 ---
 
 # Từ ý tưởng đến phim
 
 Đầu vào: `$ARGUMENTS` (một câu ý tưởng, có thể kèm độ dài, tỉ lệ khung, giọng). Đầu ra: `phim/<slug>/<slug>.mp4` + `phim.json` + `kich-ban.md`, đã commit và push.
-Người dùng chỉ đưa ý tưởng: **tự quyết mọi thứ còn lại, không hỏi lại**. Thiếu thông tin thì chọn mặc định: 9:16, 45–75 giây, tiếng Việt, người kể nữ. Chỉ hỏi khi ý tưởng không thể hiểu được.
+Người dùng chỉ đưa ý tưởng: **tự quyết mọi thứ còn lại, không hỏi lại**. Thiếu thông tin thì chọn mặc định: 9:16, 45–75 giây, tiếng Việt, **một người kể chuyện duy nhất (nữ), nhân vật không nói**. Chỉ hỏi khi ý tưởng không thể hiểu được.
 
 ## Các bước
 
-1. **Chuẩn bị**: `bash tools/setup.sh`. Đọc `docs/ngon-ngu-phim.md` (toàn bộ khóa của `phim.json`) và `phim/tho-bong-so-bong-toi/phim.json` (mẫu).
+1. **Chuẩn bị**: `bash tools/setup.sh`. Đọc `docs/ngon-ngu-phim.md` (toàn bộ khóa của `phim.json`) và `phim/giang-sinh/phim.json` (mẫu).
 2. **Viết `phim/<slug>/kich-ban.md`** (slug không dấu, gạch nối), gồm:
    - Ý tưởng một câu; nhân vật chính *muốn gì*, *vướng gì*, *thay đổi thế nào*; thông điệp.
-   - Hồ sơ nhân vật: ngoại hình (màu áo riêng, 1 món nhận diện), tính cách, kiểu nói, giọng.
-   - Bảng phân cảnh: cảnh · bối cảnh/giờ/thời tiết · chuyện xảy ra · từng cú máy (cỡ, góc, chuyển động, lý do) · lời thoại · âm thanh.
+   - Hồ sơ nhân vật: ngoại hình (màu áo riêng, 1 món nhận diện), tính cách, dáng người (`shape`) khác hẳn nhau.
+   - Bảng phân cảnh: cảnh · bối cảnh/giờ/thời tiết · chuyện xảy ra · từng cú máy (cỡ, góc, chuyển động, lý do) · lời kể · nét mặt đổi thế nào · âm thanh.
 3. **Viết `phim/<slug>/phim.json`** từ kịch bản đó.
 4. **Kiểm tra**: `python3 tools/check.py <slug>`. Sửa hết ❌; đọc từng ⚠️ và sửa nếu đúng là lỗi.
-5. **Xem thử**: `bash tools/xem-thu.sh <slug>` rồi **mở `build/<slug>/bang-xem.jpg` ra xem bằng mắt** (nếu công cụ đọc ảnh chặn thư mục `build/`, chép ảnh ra chỗ khác). Tự soi từng ô: thấy rõ mặt người nói? ai bị che, bị cắt đầu, đứng chồng nhau, lơ lửng, lún đất? hành động có kể được chuyện nếu tắt tiếng? Sửa JSON, xem lại đúng cảnh đó: `bash tools/xem-thu.sh <slug> 360 <id-cảnh>`. Xem động tác theo thời gian: `U=.1,.5,.9 SHOT=2 node tools/render.mjs still <slug> 360 <id-cảnh>`.
+5. **Xem thử**: `bash tools/xem-thu.sh <slug>` rồi **mở `build/<slug>/bang-xem.jpg` ra xem bằng mắt** (nếu công cụ đọc ảnh chặn thư mục `build/`, chép ảnh ra chỗ khác). Tự soi từng ô: thấy rõ mặt nhân vật chính? cảm xúc đọc được không? ánh mắt nhìn đúng chỗ? ai bị che, bị cắt đầu, đứng chồng nhau, lơ lửng, lún đất? hành động có kể được chuyện nếu tắt tiếng? Sửa JSON, xem lại đúng cảnh đó: `bash tools/xem-thu.sh <slug> 360 <id-cảnh>`. Xem động tác theo thời gian: `U=.1,.5,.9 SHOT=2 node tools/render.mjs still <slug> 360 <id-cảnh>`.
 6. **Dựng**: `bash tools/dung-phim.sh <slug>` — chạy nền. Không có GPU: khoảng 1,2–1,5 giây mỗi khung ở 1080p, tức chừng 30–45 phút cho phim 1 phút. Bị ngắt thì chạy lại đúng lệnh đó, khung đã có được giữ. Bản nháp nhanh: thêm `540`.
 7. **Kiểm tra bản cuối**: đọc báo cáo của `mux.py` (thời lượng, −14 LUFS, không đen/đứng hình, < 100 MB) và xem `build/<slug>/bang-phim.jpg`. Nói thật với người dùng phần nào chưa kiểm tra được (ví dụ không nghe được âm thanh).
 8. **Giao**: gửi MP4 cho người dùng; `git add phim/<slug>`, commit, push lên nhánh đang làm việc. Kèm 1 tiêu đề, mô tả ngắn và hashtag để đăng.
@@ -25,16 +25,19 @@ Người dùng chỉ đưa ý tưởng: **tự quyết mọi thứ còn lại, k
 ## Luật kể chuyện
 
 - **3 giây đầu phải có móc**: một nỗi sợ, một câu hỏi, một chuyện lạ. Không mở bằng "Ngày xửa ngày xưa" rồi tả cảnh.
-- Cấu trúc 45–75 giây: móc (1 cảnh) → rắc rối (1) → thử/thất bại hoặc gặp người giúp (1–2) → cao trào (1) → kết có dư vị (1). 5–8 cảnh, mỗi cảnh 1–3 cú máy, mỗi cú máy 3–6 giây.
-- **Để nhân vật nói**. Người kể chỉ nối chuyện và chốt ý; đừng kể lại điều hình đã cho thấy. Khoảng 2/3 số câu nên là thoại.
-- Câu ngắn dưới 14 từ, đúng cách nói của nhân vật (bé gọi "cháu", cụ xưng "ta/bác"). Khoảng 2,2 từ mỗi giây: phim 60 giây ≈ 110–130 từ.
+- Cấu trúc 45–75 giây: móc (1 cảnh) → rắc rối (1) → thử/thất bại hoặc gặp người giúp (1–2) → cao trào (1) → kết có dư vị (1). 5–12 cảnh, mỗi cảnh 2–4 cú máy, mỗi cú máy 1,5–4 giây.
+- **Chỉ một người kể**, dùng khóa `vo` của cảnh; không dùng `say` cho nhân vật trừ khi người dùng đòi có thoại. Nhân vật diễn bằng nét mặt, ánh mắt, cử chỉ. Lời kể nói điều hình không cho thấy; chừa khoảng lặng cho hình.
+- Câu ngắn dưới 14 từ, giọng như kể bên giường ngủ. Khoảng 2,2 từ mỗi giây: phim 60 giây ≈ 110–130 từ.
 - Thông điệp nằm trong hành động; nếu nói ra thì đúng một câu ở cuối.
 - Truyện dân gian, lịch sử, tôn giáo: giữ đúng chi tiết gốc; không chắc thì tra cứu. Không dùng nhân vật, bài hát có bản quyền hay giọng/hình người thật.
 
 ## Luật quay
 
 - Mở cảnh bằng `wide`/`epic` để biết đang ở đâu, rồi vào `medium`/`close` khi có cảm xúc. Hai cú máy liền nhau phải khác cỡ ít nhất một bậc.
-- Ai nói thì máy ở người đó; hai người đối đáp nhanh thì `full` cả hai. Phản ứng của người nghe thường đắt hơn người nói.
+- Chuyện xảy ra ở một cú, **phản ứng trên mặt ở cú kế tiếp**. Mỗi cảnh có ít nhất một cú cận mặt đổi `mood` giữa chừng (`at` 0.3–0.6) và một hướng nhìn (`look`) rõ ràng.
+- Khoảnh khắc lớn nhất phim: trước đó đặt một cú `"hush": true`, `dur` 1.5–2.2, phần `vo` để trống, rồi mới bùng nhạc.
+- Không xếp nhân vật hàng ngang nhìn máy: so le chiều sâu, xoay 20–45° vào nhau. Người đội khăn trùm xoay quá 45° là mất mặt.
+- Đổi vị trí giữa hai cú máy bằng `place` + `snap` để mỗi cú có bố cục riêng.
 - Góc máy có lý do: `low` = oai vệ/kỳ vĩ, `high` = nhỏ bé/cô đơn, `dutch` = bất an, `over` = đối thoại, `top` = bố cục.
 - `push` khi cảm xúc dâng, `pull` khi kết, `follow` khi đi, `handheld` khi sợ/gấp, `orbit` cho khoảnh khắc trọng đại. Mỗi phim dùng 3–5 kiểu.
 - Khung dọc rất hẹp: hai người cách nhau 1.2–1.5, ba người thì so le chiều sâu. Đồ trang trí đặt `x` ngoài ±1.4 hoặc `z` dưới −1.

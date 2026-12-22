@@ -30,7 +30,14 @@ async def tts(text, who, sem):
                 if k == 3: raise SystemExit(f'Không tạo được giọng cho: {text!r}: {e}')
                 await asyncio.sleep(2 ** k)
 def load(f): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ar', str(SR), '-ac', '1', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32).copy()
-says = [(l['who'], l['text'], l) for s in F['scenes'] for h in s['shots'] for l in h.get('say', [])]
+# "vo" của cảnh: một mạch lời kể, dấu | là chỗ cắt sang cú máy kế tiếp; phần rỗng = cú máy im lặng (dài theo "dur")
+def groups(s):
+    P = [x.strip() for x in s['vo'].split('|')]; assert len(P) == len(s['shots']), f"cảnh {s['id']}: vo có {len(P)} phần nhưng có {len(s['shots'])} cú máy"; g = []
+    for k, p in enumerate(P):
+        if p and g and g[-1][-1][0] == k - 1 and not s['shots'][k].get('break'): g[-1].append((k, p))
+        elif p: g.append([(k, p)])
+    return g
+says = [x for s in F['scenes'] for x in ([('narrator', ' '.join(p for _, p in g), {}) for g in groups(s)] if 'vo' in s else [(l['who'], l['text'], l) for h in s['shots'] for l in h.get('say', [])])]
 async def every(): sem = asyncio.Semaphore(6); return await asyncio.gather(*[tts(t, w, sem) for w, t, _ in says])
 ids = ['im'] * len(says) if MUTE else asyncio.run(every())
 nw = lambda s: len([w for w in re.split(r'[\s\-–—/]+', s) if re.search(r'\w', w)])
@@ -43,23 +50,41 @@ def pieces(text, lim):   # cắt phụ đề theo dấu câu rồi theo độ d�
         out += q
     return [x for x in out if x]
 R24 = lambda x: round(x * 12) / 12
+def clip(text, i):
+    if MUTE: n = nw(text); a = None; W = [[k * .3, .28, w] for k, w in enumerate(re.findall(r'[\w]+', text))]; env = [round(abs(np.sin(k * .9)), 2) for k in range(int(n * .3 * 24) + 1)]
+    else:
+        a = load(f'{B}/vo/{ids[i]}.mp3'); W = json.load(open(f'{B}/vo/{ids[i]}.json')); a = a / (np.sqrt((a[np.abs(a) > .02] ** 2).mean()) + 1e-6) * .12
+        e = np.sqrt(np.maximum(0, uniform_filter1d(a ** 2, int(.05 * SR)))); env = [round(float(min(1, x / .2)), 2) for x in e[::SR // 24]]
+    return a, W, env
+def subtitle(text, W, at, who):   # canh từng mảnh phụ đề theo mốc từ
+    k = 0; cum = np.cumsum([0] + [max(1, nw(w[2])) for w in W])
+    for p in pieces(text, 25 if port else 42):
+        n = nw(p); a0 = min(len(W) - 1, int(np.searchsorted(cum, k, 'right')) - 1); a1 = min(len(W) - 1, max(a0, int(np.searchsorted(cum, k + n, 'left')) - 1)); subs.append([at + W[a0][0] - .06, at + W[a1][0] + W[a1][1] + .3, p, who]); k += n
 t = 0; scenes = []; voices = []; subs = []; i = 0; port = F.get('format', '9:16') != '16:9'
 for si, s in enumerate(F['scenes']):
     c = 0; shots = []; lines = []
-    for hi, h in enumerate(s['shots']):
+    if 'vo' in s:
+        S = s['shots']; T0 = [None] * len(S); T1 = [None] * len(S); gs = {g[0][0]: g for g in groups(s)}; k = 0
+        while k < len(S):
+            T0[k] = c
+            if k not in gs: c = R24(c + S[k].get('dur', 1.6)); T1[k] = c; k += 1; continue
+            g = gs[k]; c += S[k].get('pre', .5 if k == 0 else .3); text = ' '.join(p for _, p in g); a, W, env = clip(text, i); i += 1
+            if a is not None: voices.append((t + c, a))
+            end = W[-1][0] + W[-1][1]; lines.append({'who': 'narrator', 't0': c, 't1': c + end, 'env': []}); subtitle(text, W, t + c, 'narrator'); cum = np.cumsum([0] + [max(1, nw(w[2])) for w in W]); q = 0
+            for j, (m, p) in enumerate(g):   # cắt hình ngay trước từ đầu tiên của phần kế
+                q += nw(p)
+                if j < len(g) - 1: x = W[min(len(W) - 1, int(np.searchsorted(cum, q, 'right')) - 1)][0]; T1[m] = R24(c + x - .1); T0[m + 1] = T1[m]
+            m = g[-1][0]; c = R24(max(c + end + S[m].get('post', .5), T0[m] + S[m].get('dur', 1.2))); T1[m] = c; k = m + 1
+        shots = [{'t0': a, 't1': b} for a, b in zip(T0, T1)]
+    for hi, h in enumerate(s['shots'] if 'vo' not in s else []):
         t0 = c; c += h.get('pre', .55 if hi == 0 else .2)
         for l in h.get('say', []):
             who = l['who']; c += l.get('wait', 0)
-            if MUTE: n = nw(l['text']); a = None; W = [[k * .3, .28, w] for k, w in enumerate(re.findall(r'[\w]+', l['text']))]; env = [round(abs(np.sin(k * .9)), 2) for k in range(int(n * .3 * 24) + 1)]
-            else:
-                a = load(f'{B}/vo/{ids[i]}.mp3'); W = json.load(open(f'{B}/vo/{ids[i]}.json')); a = a / (np.sqrt((a[np.abs(a) > .02] ** 2).mean()) + 1e-6) * .12
-                e = np.sqrt(np.maximum(0, uniform_filter1d(a ** 2, int(.05 * SR)))); env = [round(float(min(1, x / .2)), 2) for x in e[::SR // 24]]
+            a, W, env = clip(l['text'], i)
             end = W[-1][0] + W[-1][1]; i += 1
             if a is not None: voices.append((t + c, a * l.get('gain', 1)))
             lines.append({'who': who, 't0': c, 't1': c + end, 'env': env, **({'mood': l['mood']} if 'mood' in l else {})})
-            P = pieces(l['text'], 25 if port else 42); k = 0; cum = np.cumsum([0] + [max(1, nw(w[2])) for w in W])
-            for p in P:   # canh từng mảnh phụ đề theo mốc từ
-                n = nw(p); a0 = min(len(W) - 1, int(np.searchsorted(cum, k, 'right')) - 1); a1 = min(len(W) - 1, max(a0, int(np.searchsorted(cum, k + n, 'left')) - 1)); subs.append([t + c + W[a0][0] - .06, t + c + W[a1][0] + W[a1][1] + .3, p, who]); k += n
+            subtitle(l['text'], W, t + c, who)
             c += end + l.get('gap', .32)
         c = max(c + h.get('post', .3), t0 + h.get('dur', 1.2)); c = R24(c); shots.append({'t0': t0, 't1': c})
     last = si == len(F['scenes']) - 1
@@ -87,8 +112,14 @@ if MUTE: raise SystemExit
 # ---------- trộn âm
 mu = music.score(F, scenes, total, SR, B); fx = sfx.track(F, scenes, total, SR); v = np.zeros(N)
 for s, a in voices: k = int(s * SR); a = a[:max(0, N - k)]; v[k:k + len(a)] += a
-v = sosfilt(butter(2, 85, 'high', fs=SR, output='sos'), v); pk = np.abs(v).max() or 1; v /= pk
-duck = 1 - .5 * np.clip(uniform_filter1d(np.abs(v), int(.35 * SR)) / .06, 0, 1); ir = np.random.default_rng(1).normal(size=int(1.1 * SR)) * np.exp(-np.arange(int(1.1 * SR)) / SR * 5); wet = fftconvolve(sosfilt(butter(2, [300, 5000], 'band', fs=SR, output='sos'), v), ir)[:N]; wet /= np.abs(wet).max() or 1
-g = F.get('mix', {}); mix = (v * .92 + wet * .045)[:, None] + mu * .1 * g.get('music', 1) * duck[:, None] + fx * .5 * g.get('sfx', 1); k = int(1.5 * SR); mix[-k:] *= np.linspace(1, 0, k)[:, None] ** 1.3
+hp = lambda x, f, k=2: sosfilt(butter(k, f, 'high', fs=SR, output='sos'), x, axis=0); bp = lambda x, a, b: sosfilt(butter(1, [a, b], 'band', fs=SR, output='sos'), x, axis=0)
+v = hp(v, 95); v = v - .35 * bp(v, 180, 420) + .55 * bp(v, 2200, 5200) + 1.0 * hp(v, 5500); pk = np.abs(v).max() or 1; v /= pk; v = np.tanh(v * 1.5) / np.tanh(1.5)   # bớt ù, thêm độ rõ và hơi
+mu = mu + 1.1 * hp(mu, 2500) + .8 * hp(mu, 6000)
+gn = np.ones(N)   # musicGain theo cảnh/cú máy; hush = nhạc nín hẳn
+for s, x in zip(F['scenes'], scenes):
+    for h, q in zip(s['shots'], x['shots']): gn[int((x['start'] + q['t0']) * SR):int((x['start'] + q['t1']) * SR)] = 0 if h.get('hush') else h.get('musicGain', s.get('musicGain', 1))
+gn = uniform_filter1d(uniform_filter1d(gn, int(.5 * SR)), int(.35 * SR))
+duck = 1 - .45 * np.clip(uniform_filter1d(np.abs(v), int(.35 * SR)) / .06, 0, 1); ir = np.random.default_rng(1).normal(size=int(.9 * SR)) * np.exp(-np.arange(int(.9 * SR)) / SR * 6); wet = fftconvolve(bp(v, 500, 7000), ir)[:N]; wet /= np.abs(wet).max() or 1
+g = F.get('mix', {}); mix = (v * .9 + wet * .035)[:, None] + mu * .1 * g.get('music', 1) * (duck * gn)[:, None] + fx * .55 * g.get('sfx', 1); k = int(1.5 * SR); mix[-k:] *= np.linspace(1, 0, k)[:, None] ** 1.3
 import soundfile as sf
 sf.write(B + '/mix.wav', mix / np.abs(mix).max() * .9, SR); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', B + '/mix.wav', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', B + '/audio.wav'], check=True)
