@@ -10,7 +10,7 @@ for i, s in enumerate(S):
 p = 'v0'
 for i in range(1, len(S)):
     f.append(f"[{p}][v{i}]xfade=transition=fade:duration={S[i-1]['xf']}:offset={S[i]['start']:.4f}[x{i}]" if S[i - 1]['xf'] else f'[{p}][v{i}]concat=n=2:v=1,settb=1/24,setpts=N[x{i}]'); p = f'x{i}'
-f.append(f"[{p}]scale={W}:{H}:flags=lanczos,hqdn3d=2:2:4:4,fade=in:0:8,fade=out:st={T['total'] - .8:.2f}:d=.8" + (f",subtitles={B}/sub.ass:fontsdir=node_modules/@expo-google-fonts/eb-garamond" if F.get('chu') else '') + '[o]')   # mặc định không in chữ lên hình; "chu": true để có tên phim + phụ đề
+f.append(f"[{p}]scale={W}:{H}:flags=lanczos,hqdn3d=2:2:4:4,fade=in:0:8,fade=out:st={T['total'] - .8:.2f}:d=0.8" + (f",subtitles={B}/sub.ass:fontsdir=node_modules/@expo-google-fonts/eb-garamond" if F.get('chu') else '') + '[o]')   # mặc định không in chữ lên hình; "chu": true để có tên phim + phụ đề
 subprocess.run(a + ['-i', B + '/audio.wav', '-filter_complex', ';'.join(f), '-map', '[o]', '-map', f'{len(S)}:a', '-c:v', 'libx264', '-crf', '21', '-maxrate', os.environ.get('MAXRATE', '8M'), '-bufsize', '16M', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-t', str(T['total']), out], check=True)
 r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', out, '-vf', 'scale=270:-2,blackdetect=d=.4:pix_th=.06,freezedetect=n=-60dB:d=1', '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
 d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout); mb = os.path.getsize(out) / 1e6; L = re.findall(r'I:\s+(-?[\d.]+) LUFS', r); P = re.findall(r'Peak:\s+(-?[\d.]+) dBFS', r)
