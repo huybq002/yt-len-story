@@ -171,6 +171,6 @@ for s, x in zip(F['scenes'], scenes):
     for h, q in zip(s['shots'], x['shots']): gn[int((x['start'] + q['t0']) * SR):int((x['start'] + q['t1']) * SR)] = 0 if h.get('hush') else h.get('musicGain', s.get('musicGain', 1))
 gn = uniform_filter1d(uniform_filter1d(gn, int(.5 * SR)), int(.35 * SR))
 duck = 1 - .45 * np.clip(uniform_filter1d(np.abs(v), int(.35 * SR)) / .06, 0, 1); ir = np.random.default_rng(1).normal(size=int(.9 * SR)) * np.exp(-np.arange(int(.9 * SR)) / SR * 6); wet = fftconvolve(bp(v, 500, 7000), ir)[:N]; wet /= np.abs(wet).max() or 1
-g = F.get('mix', {}); mix = (v * .9 + wet * .035)[:, None] + mu * .1 * g.get('music', 1) * (duck * gn)[:, None] + fx * .55 * g.get('sfx', 1); k = int(1.5 * SR); mix[-k:] *= np.linspace(1, 0, k)[:, None] ** 1.3
+g = F.get('mix', {}); mix = (v * .9 + wet * .035)[:, None] + mu * .05 * g.get('music', 1) * (duck * gn)[:, None] + fx * .55 * g.get('sfx', 1); k = int(1.5 * SR); mix[-k:] *= np.linspace(1, 0, k)[:, None] ** 1.3
 import soundfile as sf
 sf.write(B + '/mix.wav', mix / np.abs(mix).max() * .9, SR); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', B + '/mix.wav', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', B + '/audio.wav'], check=True)
