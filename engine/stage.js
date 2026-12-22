@@ -69,7 +69,7 @@ export function build(sc, film, scene, tl, aspect) {
       const li = cur(A.LK, t), py = { ...p, yaw }, l1 = aim(A.LK[li].v, t, py, A), l0 = li ? aim(A.LK[li - 1].v, t, py, A) : l1, lk = sm((t - A.LK[li].t) / .4), le = sm((t - A.LK[li].t) / .16), mx = (i, k) => l0[i] + (l1[i] - l0[i]) * k; P.look += mx(0, lk); P.nod += mx(1, lk);   // mắt đi trước, đầu theo sau
       const dn = Math.floor((t + k * .7) / 1.15), idle = !A.LK[li].v; A.r.gaze(mx(2, le) + (hash(dn * 7 + k) - .5) * (idle ? .9 : .3), mx(3, le) + (hash(dn * 13 + k) - .5) * (idle ? .5 : .2));
       const R = A.r.root; R.rotation.set(0, yaw, 0); R.position.set(p.x + P.dx, p.y + P.y * A.h, p.z); if (P.roll) { if (A.r.kind == 'doll') { R.rotation.set(-PI / 2 * P.roll, yaw, 0, 'YXZ'); R.position.y += .36 * A.h * P.roll; } else R.position.y -= 0; }
-      const mi = cur(A.M, t); A.r.mood(A.M[mi].v, A.M[mi - 1]?.v, sm((t - A.M[mi].t) / .3)); A.r.face(t, talk, P.close, k); A.r.apply(P, t, k); if (h && !h.two && A.r.kind == 'doll') { const H = A.r.arms[0]; H.userData.hand.quaternion.copy(H.quaternion).invert(); }
+      const mi = cur(A.M, t); A.r.mood(A.M[mi].v, A.M[mi - 1]?.v, sm((t - A.M[mi].t) / .3)); A.r.face(t, talk, P.close, k, P.nod + P.lean); A.r.apply(P, t, k); if (h && !h.two && A.r.kind == 'doll') { const H = A.r.arms[0]; H.userData.hand.quaternion.copy(H.quaternion).invert(); }
     }
     const si = shotAt(t); FG.forEach(f => f.g.visible = f.only ? f.only.includes(si + 1) : f.i == si); S.tick(t); ticks.forEach(f => f(t));
   }

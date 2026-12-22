@@ -1,6 +1,20 @@
 // Dàn nhân vật len: búp bê người / thú đứng hai chân, thú bốn chân, chim, em bé.
 import { THREE, PI, V, G, at, rnd, hash, mergeGeometries, felt, ball, box, lathe, cap, tube, cone, ring, curls, coils, stitch, glow, glowMat, mat, shiny } from './felt.js';
 
+// Mắt có mí: chính con mắt khép lại theo đường mí cong, viền mi mảnh chạy sát mép cắt (không gắn mảnh da rời nên không lồi, không hở).
+// set(h, n): h = 1 mở hết … 0 nửa mắt; dưới .4 nhìn từ trên xuống thành lườm; n = mí nghiêng (theo mày).
+function cutEye(k, color) {
+  const rx = .053 * k, ry = .061 * k, rz = .032 * k, N = 14, Q = 7, edge = (u, h, n) => (h + n * u) * ry * Math.sqrt(Math.max(0, 1 - u * u));
+  const orb = (r, m, s, z = 0) => new THREE.Mesh(new THREE.SphereGeometry(r * k, 36, 30).scale(...s).translate(0, 0, z), m), orbs = color ? [orb(.04, shiny, [1, 1.15, .6], .014), orb(.056, new THREE.MeshStandardMaterial({ color, roughness: .2 }), [1, 1.12, .55])] : [orb(.053, shiny, [1, 1.15, .6])];
+  const base = orbs.map(o => o.geometry.attributes.position.array.slice()), lash = new THREE.Mesh(new THREE.TubeGeometry(new THREE.LineCurve3(V(-rx, 0, rz), V(rx, 0, rz)), N, .006 * k, Q), mat('#2a160e')); let was = '';
+  return { parts: [...orbs, lash], set(h, n) {
+    const key = h.toFixed(3) + n.toFixed(3); if (key == was) return; was = key; const open = h > .96; lash.visible = !open;
+    orbs.forEach((o, j) => { const b = base[j], a = o.geometry.attributes.position; for (let i = 0; i < b.length; i += 3) a.array[i + 1] = open ? b[i + 1] : Math.min(b[i + 1], edge(b[i] / rx, h, n)); a.needsUpdate = true; });
+    if (open) return; const a = lash.geometry.attributes.position, th = Math.min(1, (1 - h) / .25) * .0085 * k; for (let i = 0; i <= N; i++) { const u = -1 + 2 * i / N, y = edge(u, h, n), z = rz * Math.sqrt(Math.max(0, 1 - u * u - (y / ry) ** 2)) + (color ? .004 * k : 0), r = th * (1 - .6 * u ** 4); for (let q = 0; q <= Q; q++) { const w = q / Q * 2 * PI; a.setXYZ(i * (Q + 1) + q, u * rx * 1.05, y + Math.cos(w) * r, z + Math.sin(w) * r); } } a.needsUpdate = true; lash.geometry.computeVertexNormals();
+  } };
+}
+
+
 const R = .5;
 const onFace = (x, y, k = 1) => { const yy = y / .93; return [x, y, Math.sqrt(Math.max(.0001, R * R - x * x - yy * yy)) * .95 * k]; };
 // loài thú dùng cho búp bê đứng hai chân
@@ -75,9 +89,9 @@ export function doll(o = {}) {
   const ey = sp?.ear == 'frog' ? .42 : -.02, ex = sp?.ear == 'frog' ? .24 : .185, fz = p => sp?.ear == 'frog' ? [p[0], p[1], .29 + (p[2] - .4) * .2] : sp?.disc ? [p[0], p[1], p[2] + .045] : p, eyes = G(), lids = G(), brows = [], tears = G(), happy = G(), gaze = [], cheeks = [], eyeC = o.eyes; H.add(eyes, lids, happy, tears);
   for (const s of [-1, 1]) {
     const [x, y, z0] = fz([s * ex, ey, onFace(s * .185, -.02)[2]]), k = (o.eyeSize ?? 1) * 1.1, z = z0 + fr * .014, E = at(G(), x, y, z), ball3 = (r, m, sc) => { const q = new THREE.Mesh(new THREE.SphereGeometry(r * k, 22, 16), m); q.scale.set(...sc); return q; };
-    const white = ball3(.066, new THREE.MeshStandardMaterial({ color: '#e4dccf', roughness: .6 }), [1, 1.15, .5]), pup = G(ball3(eyeC ? .04 : .053, shiny, [1, 1.15, .6])); if (eyeC) { const ir = ball3(.056, new THREE.MeshStandardMaterial({ color: eyeC, roughness: .2 }), [1, 1.12, .55]); pup.add(ir); pup.children[0].position.z = .014; }
+    const white = ball3(.066, new THREE.MeshStandardMaterial({ color: '#e4dccf', roughness: .6 }), [1, 1.15, .5]), pup = G(), cut = cutEye(k, eyeC); pup.add(...cut.parts);
     const hl = ball3(.0135, glowMat('#ffffff'), [1, 1, 1]), h2 = ball3(.0065, glowMat('#dfe8ff'), [1, 1, 1]); hl.position.set(.017 * k, .023 * k, .033 * k + (eyeC ? .01 : 0)); h2.position.set(-.016 * k, -.02 * k, .034 * k + (eyeC ? .01 : 0)); pup.add(hl, h2); E.add(white, pup); eyes.add(E);
-    const lid = G(), dome = new THREE.Mesh(new THREE.SphereGeometry(.0565 * k, 22, 12, 0, 2 * PI, 0, PI / 2), mat('#' + new THREE.Color(sp?.disc ?? skin).multiplyScalar(.86).getHexString(), { bump: .5, soft: 1 })); lid.add(dome, at(new THREE.Mesh(new THREE.TorusGeometry(.0565 * k, .006, 6, 26), mat('#2a160e')), 0, 0, 0, PI / 2)); lid.scale.set(1.03, 1.16, .64); const LG = at(G(lid), 0, 0, .002); E.add(LG); gaze.push({ E, white, pup, lid });
+    gaze.push({ E, white, pup, cut, hl, s, k });
     const arc = sg => tube([-1, -.5, 0, .5, 1].map(u => { const p = onFace(s * .185 + u * .072, -.02 + sg * (1 - u * u) * .042 - (sg > 0 ? .012 : 0), 1.015); return sp?.ear == 'frog' ? [s * ex + u * .072, ey + sg * (1 - u * u) * .04, .3] : fz([p[0], p[1], p[2] + fr * .012]); }), .0125, '#2a160e', { fuzz: 40, len: .01 }); lids.add(arc(-1)); happy.add(arc(1));
     if (sp?.ear != 'frog') { const c = onFace(s * .19, .14, 1.02), b = at(G(tube([-1, 0, 1].map(u => { const p = fz(onFace(s * .19 + u * .07, .125 + (1 - u * u) * .02 - s * u * .012, 1.02)); return [p[0] - c[0], p[1] - c[1], p[2] - c[2]]; }), o.beard ? .024 : .014, o.brow ?? (sp ? sp.in : o.hair) ?? '#4a2c1a', { fuzz: 220, len: .02 })), ...c); b.userData.y = c[1]; brows.push(b); H.add(b); }
     const cp = onFace(s * .29, -.13), ck = at(ball(.085, o.cheek ?? '#e88a78', { s: [1, .72, .22], fuzz: 260, len: .016, lump: 0 }), cp[0], cp[1], cp[2] - (sp ? -.008 : .008), .12, s * .62, 0); ck.userData.y = cp[1]; cheeks.push(ck); H.add(ck);
@@ -130,9 +144,10 @@ export function doll(o = {}) {
     mood(n, prev, k = 1) { const a = MOOD[prev] ?? MOOD[n] ?? MOOD.calm, b = MOOD[n] ?? MOOD.calm; cur = b.map((v, i) => typeof v == 'number' ? a[i] + (v - a[i]) * k : k > .5 ? v : a[i]); mouth = cur[2]; shutK = (k > .5 ? b : a)[7]; crying = n == 'cry';
       brows.forEach((q, i) => { q.rotation.z = (i ? 1 : -1) * cur[0]; q.position.y = q.userData.y + cur[1]; }); cheeks.forEach(q => { q.position.y = q.userData.y + cur[6]; q.scale.setScalar(1 + cur[6] * 5); }); tears.visible = crying; },
     gaze(x, y) { gx = x; gy = y; },
-    face(t, talk = 0, close = 0, k = 1) { // chớp mắt, liếc, miệng
-      const ph = (t + k * 1.37) % (2.9 + (k % 3) * .6), blink = ph < .17 ? 1 : ph < .25 ? .4 : 0, shut = close > .5 || shutK == 'shut' || blink == 1, hap = shutK == 'happy' && close < .5; lids.visible = shut && !hap; happy.visible = hap; eyes.visible = !shut && !hap;
-      for (const g of gaze) { const e = cur[4]; g.pup.position.set(gx * .02, gy * .017, cur[5] > .15 ? .013 : .003); g.pup.scale.setScalar(cur[5] > .4 ? .84 * Math.max(1, e) : e); g.white.visible = cur[5] > .15; g.white.scale.set(e * (.9 + cur[5] * .2), 1.15 * e * (.9 + cur[5] * .2), .5); g.lid.rotation.x = Math.max(cur[3] - gy * .25, blink ? .5 : -9); g.lid.visible = g.lid.rotation.x > (fr ? -.3 : -.75) && (cur[5] < .3 || blink > 0); }
+    face(t, talk = 0, close = 0, k = 1, pitch = 0) { // chớp mắt, liếc, miệng
+      const per = 2.9 + (k % 3) * .6, ph = (t + k * 1.37) % per, blink = ph < .13 ? 1 : ph < .22 || ph > per - .05 ? .4 : 0, shut = close > .5 || shutK == 'shut' || blink == 1, hap = shutK == 'happy' && close < .5; lids.visible = shut && !hap; happy.visible = hap; eyes.visible = !shut && !hap;
+      const bow = Math.max(0, pitch - .1) * .8; // cúi đầu: máy nhìn từ trên xuống nên mí phải mở thêm, không thì thành lườm
+      for (const g of gaze) { const e = cur[4]; g.pup.position.set(gx * .02, gy * .017, cur[5] > .15 ? .013 : .003); g.pup.scale.setScalar(cur[5] > .4 ? .84 * Math.max(1, e) : e); g.white.visible = cur[5] > .15 && !blink; g.white.scale.set(e * (.9 + cur[5] * .2), 1.15 * e * (.9 + cur[5] * .2), .5); const h = blink ? .1 : cur[5] > .15 ? 1 : Math.max(.45, Math.min(1, .66 - .65 * (cur[3] - gy * .1) + bow)); g.cut.set(h, g.s * cur[0] * .3); g.hl.position.y = Math.min(.023, .061 * h * .95 - .02) * g.k; }
       const open = talk > .12, v = open ? .45 + Math.min(1, talk) * .95 : .95; for (const n in M) if (n != 'open') M[n].visible = !open && n == mouth; M.open.visible = open || mouth == 'o'; mo.scale.set(open ? 1.15 - v * .2 : .95, v, 1); if (H.userData.jaw) H.userData.jaw.rotation.x = PI / 2 + .25 + (open ? v * .5 : ['o', 'grin'].includes(mouth) ? .5 : 0);
       tears.children.forEach((q, i) => { const u = (t * .8 + i * .43) % 1, p = onFace((i ? 1 : -1) * .2, -.07 - u * .2, 1.03); q.position.set(...p); q.scale.setScalar(Math.min(1, u * 5) * (1 - u * .3)); });
     },
