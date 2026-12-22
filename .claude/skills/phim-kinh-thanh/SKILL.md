@@ -60,7 +60,7 @@ Giọng VieNeu đã thử với tên Kinh Thánh:
 | cậu bé | Đoan Trang, pitch +3 | .92 |
 | thiên sứ nhỏ | Ngọc Huyền; Đoan Trang, pitch +1 | .86 |
 
-Tung hô đồng thanh: `[ts2+thiensu+ts4] Vinh danh Thiên Chúa…`, và để giọng rõ nhất làm một trong các giọng đó.
+Tung hô đồng thanh: `[ts2+thiensu+ts4] Vinh danh Thiên Chúa…`, id đứng đầu là giọng chính (to nhất, quyết định nhịp), nên để vai đọc rõ nhất lên trước.
 
 **Nghe lại bằng máy** sau mỗi lần đổi lời hay giọng, vì VieNeu đôi khi đọc sai tên riêng:
 

@@ -117,8 +117,8 @@ for si, s in enumerate(F['scenes']):
                 for wi, w in enumerate(L):
                     a, W1, env = clip(text, i); i += 1
                     if W is None: W = W1; end = W[-1][0] + W[-1][1]
-                    elif a is not None: f = (W1[-1][0] + W1[-1][1]) / end; a = keo(a, f)   # đồng thanh: kéo cho cùng nhịp giọng đầu
-                    if a is not None: voices.append((t + c + wi * .025, a * (1 if len(L) == 1 else 1.25 / len(L) ** .5)))
+                    elif a is not None: f = (W1[-1][0] + W1[-1][1]) / end; a = keo(a, f)   # đồng thanh: kéo cho cùng nhịp giọng đầu, giọng đầu to hơn để nghe rõ chữ
+                    if a is not None: voices.append((t + c + wi * .025, a * (1 if len(L) == 1 else .42 if wi else 1.1)))
                     lines.append({'who': w, 't0': c, 't1': c + end, 'env': [] if w == 'narrator' else env})
                 subtitle(text, W, t + c, L[0]); cum = np.cumsum([0] + [max(1, nw(w[2])) for w in W]); q = 0
                 for j, (mm, p) in enumerate(P):   # cắt hình ngay trước từ đầu tiên của phần kế
