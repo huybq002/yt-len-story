@@ -571,7 +571,7 @@
     {
      "who": "cuu1",
      "at": [
-      -0.5,
+      -0.95,
       0.75
      ],
      "face": 40
@@ -588,8 +588,8 @@
     {
      "who": "giuse",
      "at": [
-      2.35,
-      -1.0
+      2.7,
+      -0.8
      ],
      "do": "comfort",
      "mood": "worried"
@@ -612,8 +612,8 @@
        "who": "maria0",
        "do": "walk",
        "to": [
-        0.25,
-        0.25
+        0.0,
+        0.2
        ],
        "in": 3.4
       },
@@ -622,7 +622,7 @@
        "do": "walk",
        "to": [
         1.05,
-        -0.2
+        0.1
        ],
        "in": 3.4
       },
@@ -636,6 +636,11 @@
        "who": "maria0",
        "face": -12,
        "at": 0.5
+      },
+      {
+       "who": "giuse",
+       "face": -14,
+       "at": 0.55
       }
      ],
      "sfx": [
@@ -652,13 +657,15 @@
     {
      "post": 1.0,
      "camera": {
-      "size": "medium",
+      "size": "full",
       "on": [
+       "lua",
        "maria0",
-       "lua"
+       "giuse"
       ],
       "move": "push",
-      "side": 4
+      "side": -2,
+      "dist": 0.82
      },
      "act": [
       {
@@ -680,6 +687,29 @@
        "who": "maria0",
        "face": -24,
        "at": 0.0
+      },
+      {
+       "who": "giuse",
+       "mood": "tender",
+       "look": "maria0",
+       "do": "idle"
+      },
+      {
+       "who": "lua",
+       "place": [
+        -1.3,
+        -0.75
+       ],
+       "snap": true,
+       "face": 48
+      },
+      {
+       "who": "cuu1",
+       "place": [
+        -1.05,
+        0.6
+       ],
+       "snap": true
       }
      ],
      "sfx": [
@@ -713,8 +743,8 @@
     {
      "who": "giuse",
      "at": [
-      0.62,
-      -0.35
+      2.8,
+      -1.2
      ],
      "face": "left-front",
      "mood": "worried",
@@ -732,10 +762,10 @@
     {
      "who": "cuu1",
      "at": [
-      1.15,
-      0.65
+      -1.15,
+      0.8
      ],
-     "face": -40
+     "face": 40
     }
    ],
    "props": [
@@ -825,9 +855,25 @@
        "giuse"
       ],
       "move": "push",
-      "side": -4
+      "side": 0
      },
      "act": [
+      {
+       "who": "maria",
+       "place": [
+        -0.28,
+        0.1
+       ]
+      },
+      {
+       "who": "giuse",
+       "place": [
+        0.92,
+        0.0
+       ],
+       "face": -16,
+       "snap": true
+      },
       {
        "who": "giuse",
        "mood": "awe"
@@ -1535,8 +1581,8 @@
     {
      "who": "lua",
      "at": [
-      -1.75,
-      -1.15
+      -2.0,
+      -1.0
      ],
      "face": 50
     },
@@ -1614,6 +1660,10 @@
         1.2
        ],
        "snap": true
+      },
+      {
+       "who": "giuse",
+       "do": "idle"
       }
      ]
     },
@@ -1832,8 +1882,8 @@
     {
      "who": "maria",
      "at": [
-      -0.15,
-      -0.3
+      0.0,
+      -0.2
      ],
      "face": 5,
      "hold": "baby",
@@ -1844,18 +1894,18 @@
     {
      "who": "giuse",
      "at": [
-      -0.95,
-      -0.95
+      -0.98,
+      -0.35
      ],
-     "face": 25,
+     "face": 20,
      "mood": "happy",
      "look": "vua1"
     },
     {
      "who": "vua1",
      "at": [
-      0.95,
-      0.4
+      1.12,
+      0.45
      ],
      "face": -62,
      "hold": "gold",
@@ -1877,8 +1927,8 @@
     {
      "who": "vua3",
      "at": [
-      -1.25,
-      0.5
+      -1.75,
+      0.55
      ],
      "face": 60,
      "hold": "myrrh",
@@ -1972,6 +2022,30 @@
        "who": "maria",
        "mood": "peaceful",
        "at": 0.6
+      },
+      {
+       "who": "giuse",
+       "place": [
+        -3.4,
+        -1.2
+       ],
+       "snap": true
+      },
+      {
+       "who": "vua1",
+       "place": [
+        3.2,
+        0.4
+       ],
+       "snap": true
+      },
+      {
+       "who": "vua2",
+       "place": [
+        3.4,
+        -0.8
+       ],
+       "snap": true
       }
      ],
      "sfx": [

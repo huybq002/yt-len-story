@@ -6,7 +6,7 @@ const both = (P, x, z, k) => { A(P, 0, x, z, k); A(P, 1, x, z, k); };
 export const ACTIONS = {
   idle: () => {},
   cradle: (P, t, k) => { A(P, 0, 1.15, -.5, k); A(P, 1, .95, -.35, k); P.tilt += s(t * 1.5) * .045 * k; P.nod += .04 * k; P.headTilt += .1 * k; }, 'belly': (P, t, k) => { A(P, 0, .72, -.35, k); A(P, 1, .6, -.3, k); P.nod += .1 * k; P.tilt += s(t * 1.3) * .02 * k; },
-  comfort: (P, t, k) => { A(P, 1, .9, .95, k); P.headTilt += .12 * k; P.lean += .06 * k; }, 'hand-heart': (P, t, k) => { A(P, 0, 1.45, -.55, k); P.nod += .12 * k; P.headTilt += .08 * k; }, refuse: (P, t, k) => { both(P, 1.25, .3 + s(t * 6) * .12, k); P.look += s(t * 6) * .3 * k; P.lean -= .06 * k; },
+  comfort: (P, t, k) => { A(P, 1, .9, .95, k); P.headTilt += .12 * k; P.lean += .06 * k; }, 'hand-heart': (P, t, k) => { A(P, 0, 1.0, -.62, k); P.nod += .12 * k; P.headTilt += .08 * k; }, refuse: (P, t, k) => { both(P, 1.25, .3 + s(t * 6) * .12, k); P.look += s(t * 6) * .3 * k; P.lean -= .06 * k; },
   shield: (P, t, k) => { A(P, 0, 2.15, -.25, k); A(P, 1, 1.0, .5, k); P.lean -= .2 * k; P.squash += .05 * k; P.headTilt -= .1 * k; }, bless: (P, t, k) => { both(P, .7 + s(t * 1.5) * .06, 1.35, k); P.y += s(t * 1.6) * .05 * k; P.flap = .15 * k; }, exhale: (P, t, k) => { const q = Math.max(0, s(Math.min(t * 1.6, 3.14))); P.squash += (.05 - q * .09) * k; P.nod += (.28 - q * .4) * k; both(P, .1, .15, k); },
   talk: (P, t, k) => { A(P, 0, .55 + s(t * 4.1) * .3, .45 + s(t * 2.7) * .15, k); A(P, 1, .45 + s(t * 3.3 + 1) * .28, .42, k); P.headTilt += s(t * 2.9) * .05 * k; P.nod += s(t * 5.2) * .035 * k; },
   wave: (P, t, k) => { A(P, 0, .2, 2.35 + s(t * 11) * .3, k); P.headTilt += .08 * k; },
