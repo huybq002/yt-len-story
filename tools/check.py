@@ -1,6 +1,6 @@
 """Kiểm tra phim.json trước khi dựng: python3 tools/check.py <phim>  (lỗi → thoát mã 1)"""
 import json, os, sys
-R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); sys.path.insert(0, R + '/tools'); import music, sfx, re, difflib
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); sys.path.insert(0, R + '/tools'); import music, sfx, re, difflib, nguon
 C = json.load(open(R + '/engine/catalog.json')); E = []; W = []; name = sys.argv[1]; F = json.load(open(f'{R}/phim/{name}/phim.json'))
 def has(v, L, at):
     if v not in L: g = difflib.get_close_matches(str(v), [str(x) for x in L], 3); E.append(f'{at}: "{v}" không hợp lệ' + (f' (gần đúng: {", ".join(g)})' if g else f'. Chọn: {", ".join(map(str, L))}' if len(L) < 30 else ''))
@@ -70,6 +70,7 @@ for i, s in enumerate(F['scenes']):
                 k = len(q.split()); 0 < k < 3 and W.append(f'{a} cú máy {j + 1}: chỉ {k} từ, cắt sẽ quá nhanh'); k > 17 and W.append(f'{a} cú máy {j + 1}: {k} từ, nên chia thêm cú máy'); not k and 'dur' not in s['shots'][j] and W.append(f'{a} cú máy {j + 1}: im lặng mà chưa có dur')
         any(h.get('say') for h in s['shots']) and E.append(f'{a}: dùng "vo" hoặc "say", không dùng cả hai')
     z = [h.get('camera', {}).get('size', 'medium') for h in s['shots']]; any(z[k] == z[k + 1] and s['shots'][k].get('camera', {}).get('on') == s['shots'][k + 1].get('camera', {}).get('on') for k in range(len(z) - 1)) and W.append(f'{a}: hai cú máy liền nhau cùng cỡ, cùng chủ thể (dễ giật hình)')
+e, w0 = nguon.kiem(name, [s.get('id') for s in F['scenes']]); E += e; W += w0
 for w in F['cast']: w in used or W.append(f'nhân vật {w} không xuất hiện')
 n = sum(len(l['text'].split()) for s in F['scenes'] for h in s.get('shots', []) for l in h.get('say', [])) + sum(len(s.get('vo', '').replace('|', ' ').split()) for s in F['scenes'])
 for x in W: print('⚠️ ', x)

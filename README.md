@@ -1,6 +1,6 @@
 # yt-len-story
 
-Nhập một ý tưởng → AI viết kịch bản, phân cảnh, góc máy, nhân vật, lời kể → dựng ra phim hoạt hình **len chọc stop-motion** có giọng đọc, nhạc, tiếng động. Hình sạch, không chữ (muốn có tên phim và phụ đề thì thêm `"chu": true`).
+Nhập một ý tưởng → AI tra cứu nguồn, viết kịch bản, phân cảnh, góc máy, nhân vật, lời kể → dựng ra phim hoạt hình **len chọc stop-motion** có giọng đọc, nhạc, tiếng động. Hình sạch, không chữ (muốn có tên phim và phụ đề thì thêm `"chu": true`).
 
 ## Dùng
 
@@ -18,7 +18,7 @@ hoặc chỉ cần nói "làm phim về …". Muốn khác mặc định thì gh
 bash tao-phim.sh "Chú bé chăn trâu nhặt được chiếc lồng đèn biết nói"
 ```
 
-Kết quả nằm ở `phim/<tên>/`: `kich-ban.md` (kịch bản), `phim.json` (bản chỉ đạo máy đọc được), `<tên>.mp4`.
+Kết quả nằm ở `phim/<tên>/`: `nguon.md` (đã tra ở đâu, chi tiết nào chắc, chi tiết nào thêm vào), `kich-ban.md` (kịch bản), `phim.json` (bản chỉ đạo máy đọc được), `<tên>.mp4`.
 
 ## Tự sửa rồi dựng lại
 
