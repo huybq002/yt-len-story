@@ -3,6 +3,7 @@
 Engine làm phim hoạt hình len (three.js + giọng đọc + nhạc tự phối). Người dùng nói tiếng Việt.
 
 - Người dùng đưa một ý tưởng truyện/video → dùng skill `lam-phim`, làm trọn đến MP4, không hỏi lại những gì tự quyết được.
+- Truyện Kinh Thánh → skill `phim-kinh-thanh` (lớp riêng đặt trên `lam-phim`).
 - Luôn research trước khi viết hay sửa kịch bản: ghi vào `phim/<slug>/nguon.md`, `tools/check.py` chặn phim chưa có.
 - Mặc định: một người kể chuyện (edge-tts) và nhân vật nói lời của mình bằng VieNeu-TTS (thẻ `[id]` trong `vo`).
 - `engine/` máy dựng hình · `tools/` lệnh · `phim/<slug>/` từng phim (nguồn, kịch bản, `phim.json`, MP4) · `build/` tạm, không commit · `docs/ngon-ngu-phim.md` cú pháp `phim.json`.

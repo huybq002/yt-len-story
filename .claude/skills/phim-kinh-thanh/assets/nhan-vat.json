@@ -1,0 +1,23 @@
+{
+  "maria0": {"type": "human", "shape": "nho", "height": 0.94, "robe": "#5f93ac", "belly": true, "hair": "#7a4428", "veil": "#efe2cc", "open": 1.0},
+  "maria": {"type": "human", "shape": "nho", "height": 0.94, "robe": "#5f93ac", "hair": "#7a4428", "veil": "#efe2cc", "open": 1.0, "voice": {"vieneu": "Trúc Ly", "pitch": 0, "speed": 0.86}},
+  "giuse": {"type": "human", "shape": "cao", "skin": "#c98d64", "robe": "#d8c4a4", "coat": "#66683c", "belt": "#7a3428", "hair": "#3a2218", "beard": "#3a2218", "nose": "#bd7850"},
+  "muc1": {"type": "human", "shape": "cao", "skin": "#b87a54", "robe": "#76533a", "veil": "#b8483a", "band": "#2e2220", "open": 0.95, "hair": "#2e1c14", "beard": "#2e1c14", "nose": "#a8683f", "voice": {"vieneu": "Quốc Tuấn", "pitch": 0, "speed": 0.93}},
+  "muc2": {"type": "human", "shape": "lun", "skin": "#cf9670", "robe": "#b0703a", "veil": "#3f6480", "band": "#e0cc9c", "open": 0.95, "hair": "#b8b2aa", "beard": "#c9c4bc", "longBeard": true, "nose": "#c07c58", "noseSize": 0.062},
+  "muc3": {"type": "human", "shape": "gay", "height": 0.76, "skin": "#c88c60", "robe": "#4f7a54", "belt": "#d8b25a", "scarf": "#d8a040", "hair": "#4a2a1a", "nose": "#b87850", "eyeSize": 1.12, "voice": {"vieneu": "Đoan Trang", "pitch": 3, "speed": 0.92}},
+  "nha1": {"type": "human", "shape": "beo", "skin": "#e4ae88", "robe": "#7a2438", "coat": "#c9922e", "hair": "#cfcac2", "beard": "#dcd7cf", "longBeard": true, "hat": "turban", "noseSize": 0.06, "hatColor": "#d9a53a", "voice": {"vieneu": "Phạm Tuyên", "pitch": -1.5, "speed": 0.93}},
+  "nha2": {"type": "human", "shape": "cao", "skin": "#b9784e", "robe": "#c4602e", "coat": "#2f6a4a", "hair": "#4a281a", "beard": "#4a281a", "nose": "#a56840", "veil": "#a8482c", "band": "#e0b04a", "open": 0.95},
+  "nha3": {"type": "human", "shape": "gay", "skin": "#6a4030", "robe": "#2e6a78", "coat": "#5a3a84", "sash": "#e0b04a", "hair": "#1c1210", "hat": "turban", "hatColor": "#8a5ab0", "nose": "#5a3224", "brow": "#1c1210", "cheek": "#a8504a"},
+  "thiensu": {"type": "human", "shape": "gay", "skin": "#efc09a", "robe": "#fbf4e4", "belt": "#e3b04a", "hair": "#d9a648", "halo": true, "wings": true, "trim": "#e3b04a", "voice": {"vieneu": "Thiền Tâm Đức", "pitch": 0, "speed": 1}},
+  "ts2": {"type": "human", "shape": "nho", "height": 0.8, "skin": "#a8704e", "robe": "#e4eef4", "belt": "#e3b04a", "hair": "#3a2218", "halo": true, "wings": true, "nose": "#98603e", "voice": {"vieneu": "Ngọc Huyền", "pitch": 0, "speed": 0.86}},
+  "ts3": {"type": "human", "shape": "nho", "height": 0.8, "skin": "#f0c4a2", "robe": "#f6dcd6", "belt": "#e3b04a", "hair": "#a84a2a", "hairStyle": "pigtails", "halo": true, "wings": true},
+  "be": {"type": "baby"},
+  "lua": {"type": "donkey"},
+  "cuu1": {"type": "sheep"},
+  "cuu2": {"type": "sheep", "height": 0.85},
+  "lacda": {"type": "camel"},
+  "herot": {"type": "human", "shape": "beo", "skin": "#d09a72", "robe": "#5a2a6a", "coat": "#8a2434", "trim": "#e3b04a", "hair": "#2a1a14", "beard": "#2a1a14", "hat": "crown", "nose": "#c08560"},
+  "sugia": {"type": "human", "shape": "cao", "skin": "#d9a07a", "robe": "#9a3a34", "cape": "#e0d2b4", "belt": "#7a4a2a", "hair": "#5a3a22", "hairStyle": "short", "voice": {"vieneu": "Minh Đức", "pitch": 0, "speed": 0.92}},
+  "ts4": {"type": "human", "shape": "nho", "height": 0.8, "skin": "#7a4a34", "robe": "#f2e6c8", "belt": "#e3b04a", "hair": "#1c1210", "halo": true, "wings": true, "nose": "#98603e", "hairStyle": "curly", "voice": {"vieneu": "Đoan Trang", "pitch": 1, "speed": 0.86}},
+  "ts5": {"type": "human", "shape": "nho", "height": 0.8, "skin": "#f0c4a2", "robe": "#dfe8f6", "belt": "#e3b04a", "hair": "#d9a648", "hairStyle": "long", "halo": true, "wings": true}
+}

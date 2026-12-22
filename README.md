@@ -10,6 +10,12 @@ Nhập một ý tưởng → AI tra cứu nguồn, viết kịch bản, phân c�
 /lam-phim Chú bé chăn trâu nhặt được chiếc lồng đèn biết nói đêm Trung thu
 ```
 
+Truyện Kinh Thánh có skill riêng, biết tra đúng đoạn, dùng lại dàn nhân vật len và giọng đã thử:
+
+```
+/phim-kinh-thanh Người Sa-ma-ri nhân lành, 90 giây
+```
+
 hoặc chỉ cần nói "làm phim về …". Muốn khác mặc định thì ghi kèm: "16:9", "90 giây", "giọng nam", "không thoại, chỉ người kể".
 
 **Từ terminal** (đã cài và đăng nhập Claude Code):
@@ -37,10 +43,11 @@ bash tools/dung-phim.sh <tên>       # phim 1080p; thêm 540 để ra bản nhá
 ## Thời gian và giới hạn
 
 - Máy không có GPU: khoảng 1,2–1,5 giây mỗi khung hình 1080p, phim 1 phút mất chừng 30–45 phút. Có GPU: đặt `GPU=1` trước lệnh dựng.
-- Giọng đọc lấy từ dịch vụ giọng nói Microsoft Edge nên cần mạng. Tiếng Việt chỉ có 2 giọng gốc, các vai khác là hai giọng đó chỉnh cao độ và tốc độ. Dịch vụ này không có cam kết bản quyền thương mại rõ ràng: kiểm tra điều khoản trước khi bật kiếm tiền, hoặc thay bằng giọng bạn thu.
+- Giọng người kể lấy từ dịch vụ giọng nói Microsoft Edge nên cần mạng. Giọng nhân vật tiếng Việt dùng VieNeu-TTS chạy ngay trên máy (25 giọng). Dịch vụ Edge không có cam kết bản quyền thương mại rõ ràng: kiểm tra điều khoản trước khi bật kiếm tiền, hoặc thay bằng giọng bạn thu.
 - Nhạc và tiếng động do máy tạo; tiếng thú là mô phỏng đơn giản.
 - MP4 trên 100 MB không push lên GitHub được (phim 1 phút thường 40–70 MB).
 
 ## Phim mẫu
 
-`phim/tho-bong-so-bong-toi`: chú thỏ sợ bóng tối phải vào rừng đêm cứu chim non.
+- `phim/tho-bong-so-bong-toi`: chú thỏ sợ bóng tối phải vào rừng đêm cứu chim non.
+- `phim/giang-sinh`: Chúa giáng sinh theo Lu-ca và Ma-thi-ơ.

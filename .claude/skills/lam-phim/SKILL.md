@@ -5,6 +5,8 @@ description: Làm phim hoạt hình len chọc (needle-felt stop-motion) hoàn c
 
 # Từ ý tưởng đến phim
 
+Truyện Kinh Thánh, lễ Giáng sinh hay Phục sinh: đọc thêm skill `phim-kinh-thanh` (`.claude/skills/phim-kinh-thanh/SKILL.md`), có dàn nhân vật, giọng và chỗ dễ kể sai cho thể loại đó.
+
 Đầu vào: `$ARGUMENTS` (một câu ý tưởng, có thể kèm độ dài, tỉ lệ khung, giọng). Đầu ra: `phim/<slug>/<slug>.mp4` + `phim.json` + `kich-ban.md` + `nguon.md`, đã commit và push.
 Người dùng chỉ đưa ý tưởng: **tự quyết mọi thứ còn lại, không hỏi lại**. Thiếu thông tin thì chọn mặc định: 9:16, 45–75 giây, tiếng Việt, **một người kể chuyện (nữ), nhân vật có lời thoại riêng bằng giọng VieNeu**. Chỉ hỏi khi ý tưởng không thể hiểu được.
 
