@@ -17,6 +17,7 @@ Danh sách tên hợp lệ luôn mới nhất: `node tools/render.mjs catalog` (
 | `music` | nhạc chung; từng cảnh ghi đè bằng `music` riêng |
 | `musicSeed` | đổi số để ra giai điệu khác |
 | `mix` | `{"music":1,"sfx":1}` chỉnh to nhỏ |
+| `chu` | `true` = in tên phim, phụ đề, chữ kết lên hình; mặc định không có chữ nào |
 | `outro` | giây giữ hình kết (2.6) · `tag` hiện tên phim nhỏ ở góc (true) |
 | `y-tuong`, `logline`, `moral` | ghi chú |
 

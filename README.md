@@ -1,6 +1,6 @@
 # yt-len-story
 
-Nhập một ý tưởng → AI viết kịch bản, phân cảnh, góc máy, nhân vật, lời kể → dựng ra phim hoạt hình **len chọc stop-motion** có giọng đọc, nhạc, tiếng động và phụ đề.
+Nhập một ý tưởng → AI viết kịch bản, phân cảnh, góc máy, nhân vật, lời kể → dựng ra phim hoạt hình **len chọc stop-motion** có giọng đọc, nhạc, tiếng động. Hình sạch, không chữ (muốn có tên phim và phụ đề thì thêm `"chu": true`).
 
 ## Dùng
 

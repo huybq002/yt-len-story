@@ -9,7 +9,7 @@ def keys(d, ok, at):
         if k not in ok: has(k, ok, at + ' khóa')
 SPEC = 'type stand shape belly name desc height voice subColor skin robe outfit pants coat belt sash scarf apron buttons cape sleeve gloves shoe trim hair hairStyle beard longBeard brow cheek nose noseSize eyes eyeSize glasses veil open band hat hatColor hatTrim halo wings fur color face'.split()
 MOOD = 'happy joy calm neutral sad cry angry scared surprised sleepy peaceful worried sly awe tender tired determined laugh'.split(); HAT = 'non-la santa gnome beanie crown turban straw wide witch bow flowers'.split(); HAIR = 'curly short long bun pigtails bald part'.split(); VOICE = 'ke-chuyen-nu ke-chuyen-nam nu nam be-gai be-trai ba-cu ong-cu thu-nho thu-lon tien quai-vat thanh-nien'.split()
-keys(F, 'title ending format narrator music musicSeed mix cast scenes outro tag logline y-tuong moral'.split(), 'phim')
+keys(F, 'chu title ending format narrator music musicSeed mix cast scenes outro tag logline y-tuong moral'.split(), 'phim')
 for k in ('title', 'cast', 'scenes'):
     if k not in F: sys.exit(f'Thiếu "{k}"')
 has(F.get('format', '9:16'), ['9:16', '16:9', '1:1', '4:5'], 'format')
