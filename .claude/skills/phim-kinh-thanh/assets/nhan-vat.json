@@ -1,6 +1,6 @@
 {
   "maria0": {"type": "human", "shape": "nho", "height": 0.94, "robe": "#5f93ac", "belly": true, "hair": "#7a4428", "veil": "#efe2cc", "open": 1.0},
-  "maria": {"type": "human", "shape": "nho", "height": 0.94, "robe": "#5f93ac", "hair": "#7a4428", "veil": "#efe2cc", "open": 1.0, "voice": {"vieneu": "Quỳnh Anh", "pitch": 1, "speed": 0.92}},
+  "maria": {"type": "human", "shape": "nho", "height": 0.94, "robe": "#5f93ac", "hair": "#7a4428", "veil": "#efe2cc", "open": 1.0, "voice": {"vieneu": "Mỹ Duyên", "pitch": 0, "speed": 0.88}},
   "giuse": {"type": "human", "shape": "cao", "skin": "#c98d64", "robe": "#d8c4a4", "coat": "#66683c", "belt": "#7a3428", "hair": "#3a2218", "beard": "#3a2218", "nose": "#bd7850"},
   "muc1": {"type": "human", "shape": "cao", "skin": "#b87a54", "robe": "#76533a", "veil": "#b8483a", "band": "#2e2220", "open": 0.95, "hair": "#2e1c14", "beard": "#2e1c14", "nose": "#a8683f", "voice": {"vieneu": "Quốc Tuấn", "pitch": 0, "speed": 0.93}},
   "muc2": {"type": "human", "shape": "lun", "skin": "#cf9670", "robe": "#b0703a", "veil": "#3f6480", "band": "#e0cc9c", "open": 0.95, "hair": "#b8b2aa", "beard": "#c9c4bc", "longBeard": true, "nose": "#c07c58", "noseSize": 0.062},

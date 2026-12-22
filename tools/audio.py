@@ -17,15 +17,16 @@ def vn(who):   # None = giọng edge-tts. Người kể mặc định edge-tts, 
     v = F.get('narrator', '') if who == 'narrator' else F['cast'][who].get('voice', 'nu')
     if isinstance(v, dict): return (v['vieneu'], v.get('pitch', 0), v.get('speed', 1)) if 'vieneu' in v else None
     return None if who == 'narrator' or re.match(r'^[a-z]{2,3}-[A-Z]{2}-', v) else VN[v]
-def vid(text, who): return 'vn' + hashlib.md5(json.dumps([text, *vn(who)]).encode()).hexdigest()[:14]
+def lay(who): v = F['cast'].get(who, {}).get('voice'); return v.get('luot') if isinstance(v, dict) else None   # lượt đọc đã chọn sẵn
+def vid(text, who): return 'vn' + hashlib.md5(json.dumps([text, *vn(who), *([lay(who)] if lay(who) else [])]).encode()).hexdigest()[:14]
 def vieneu(L):
-    J = [(t, vn(w), f'{B}/vo/{vid(t, w)}') for w, t in L if vn(w)]; J = [j for j in dict((x[2], x) for x in J).values() if not os.path.exists(j[2] + '.json')]
+    J = [(t, (*vn(w), lay(w)), f'{B}/vo/{vid(t, w)}') for w, t in L if vn(w)]; J = [j for j in dict((x[2], x) for x in J).values() if not os.path.exists(j[2] + '.json')]
     if not J: return
     py = '.venv-vieneu/bin/python'
     if not os.path.exists(py): raise SystemExit('Chưa cài VieNeu-TTS cho giọng nhân vật: chạy bash tools/setup.sh')
-    print(f'VieNeu đọc {len(J)} câu thoại…', flush=True); q = f'{B}/vo/viec.json'; json.dump([{'text': t, 'voice': v[0], 'out': f + '.goc.wav'} for t, v, f in J], open(q, 'w'), ensure_ascii=False); r = subprocess.run([py, 'tools/vieneu_tts.py', q], stderr=subprocess.PIPE, text=True)
+    print(f'VieNeu đọc {len(J)} câu thoại…', flush=True); q = f'{B}/vo/viec.json'; json.dump([{'text': t, 'voice': v[0], 'out': f + '.goc.wav', 'luot': v[3]} for t, v, f in J], open(q, 'w'), ensure_ascii=False); r = subprocess.run([py, 'tools/vieneu_tts.py', q], stderr=subprocess.PIPE, text=True)
     if r.returncode: raise SystemExit('VieNeu lỗi:\n' + r.stderr[-1500:])
-    for t, (_, st, sp), f in J:
+    for t, (_, st, sp, _), f in J:
         k = 2 ** (st / 12); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f + '.goc.wav', '-af', f'asetrate={48000 * k:.0f},aresample=44100,atempo={sp / k:.4f}', f + '.wav'], check=True); a = load(f + '.wav'); m = np.abs(a).max(); on = np.flatnonzero(np.abs(a) > .03 * m); a = a[max(0, on[0] - int(.03 * SR)):on[-1] + int(.12 * SR)]
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-q:a', '2', f + '.mp3'], input=a.astype(np.float32).tobytes(), check=True); json.dump(moc(t, a), open(f + '.json', 'w'), ensure_ascii=False)
 def moc(text, a):   # VieNeu không trả mốc từng từ: chia theo số chữ rồi kéo chỗ ngắt câu về đúng quãng lặng trong tiếng

@@ -7,7 +7,7 @@ Mỗi dòng là một lỗi đã từng bị chê và phải sửa. Đọc hết
 | Có tên phim, phụ đề trên hình | Hình sạch, không chữ, trừ khi được yêu cầu | mặc định của engine (`chu`) |
 | Kịch bản thiếu nhiều chi tiết của truyện gốc | Tra nguồn trước, viết sau; chi tiết bỏ phải có lý do | `check.py` chặn |
 | Chỉ có người kể, nhân vật câm | Một người kể, nhân vật nói lời của mình bằng VieNeu | mặc định của skill |
-| Giọng Đức Maria không hợp | Giọng hợp tuổi và tính cách, mỗi vai một giọng; gửi nghe thử khi có vai chính mới | `check.py` nhắc khi trùng hoặc thiếu giọng |
+| Giọng Đức Maria không hợp, phải đổi hai lần | Giọng hợp tuổi và tính cách (Đức Maria: nhẹ nhàng, dịu), mỗi vai một giọng; vai chính mới thì gửi 2 giọng đã trộn nhạc để người dùng chọn trước khi dựng | `check.py` nhắc khi trùng hoặc thiếu giọng |
 | Nhạc nền lấn giọng | Nhạc luôn dưới giọng rõ rệt | mức mặc định trong `audio.py` |
 | Mặt nhân vật bị che, tay dính vào miệng (Giô-sép trong chuồng) | Khung xem thử: thấy trọn mặt người chính, không ai hay con vật nào chắn mặt hay em bé | `render.mjs` cảnh báo + soi mắt |
 | Mí mắt lồi, đốm trắng lúc mắt mở một nửa | Soi mắt ở lúc mở hẳn, mở nửa, chớp, cúi đầu mỗi khi đụng tới `engine/cast.js` | soi mắt |

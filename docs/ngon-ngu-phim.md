@@ -24,6 +24,8 @@ Danh sách tên hợp lệ luôn mới nhất: `node tools/render.mjs catalog` (
 
 **Nhạc** (tự sáng tác bằng máy, không dính bản quyền): `am-ap` `vui` `buon` `hoi-hop` `phep-thuat` `phieu-luu` `ru-ngu` `dan-gian` `tet` `hung-trang` `bi-an` `hai-huoc` `giang-sinh` (Silent Night) `khong`; hoặc tệp riêng `{"file":"phim/<slug>/nhac.mp3"}`.
 
+**Giọng nhân vật VieNeu**: `{"vieneu":"Mỹ Duyên","pitch":0,"speed":0.88}`; thêm `"luot": 1` để chọn hẳn một lượt đọc (đổi số ra lượt khác).
+
 **Giọng**: `ke-chuyen-nu` `ke-chuyen-nam` `nu` `nam` `be-gai` `be-trai` `ba-cu` `ong-cu` `thu-nho` `thu-lon` `tien` `quai-vat` `thanh-nien`. Chỉnh thêm: `{"preset":"nam","rate":-10,"pitch":-20}` (%, Hz). Ngôn ngữ khác: dùng tên giọng Edge, ví dụ `"en-US-AriaNeural"`.
 
 ## `cast` — nhân vật

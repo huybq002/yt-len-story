@@ -20,7 +20,7 @@ mus(F.get('music', 'am-ap'), 'music')
 VNV = 'Adam bựa,Trúc Ly,Thiện Minh,Mai Anh,Hải Đăng,Thùy Dung,Thiền Tâm Đức,Ngọc Huyền,Quang Sơn,Ngọc Trân,Minh Đức,Phạm Tuyên,Thái Sơn,Xuân Vĩnh,Thanh Bình,Ngọc Linh,Đoan Trang,Thục Đoan,Minh Triết,Mỹ Duyên,Quỳnh Anh,Đức Trí,Kim Thanh,Adam,Quốc Tuấn'.split(',')   # giọng có sẵn của VieNeu-TTS
 THE = re.compile(r'\[([^\]]*)\]')
 def vo(v, at):
-    if isinstance(v, dict) and 'vieneu' in v: has(v['vieneu'], VNV, at + '.vieneu'); keys(v, ['vieneu', 'pitch', 'speed'], at); return
+    if isinstance(v, dict) and 'vieneu' in v: has(v['vieneu'], VNV, at + '.vieneu'); keys(v, ['vieneu', 'pitch', 'speed', 'luot'], at); return
     v = v.get('preset') or v.get('name') if isinstance(v, dict) else v
     if not re.match(r'^[a-z]{2,3}-[A-Z]{2}-', v or ''): has(v, VOICE, at)
 vo(F.get('narrator', 'ke-chuyen-nu'), 'narrator')
