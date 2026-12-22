@@ -1,0 +1,23 @@
+# Luật rút từ góp ý của người xem
+
+Mỗi dòng là một lỗi đã từng bị chê và phải sửa. Đọc hết trước khi viết phim mới, soi lại trước khi giao. **Người dùng vừa góp ý sửa gì thì sửa xong phải thêm một dòng vào đây**, và nếu máy kiểm được thì thêm luôn vào `tools/check.py`, `tools/mux.py` hoặc engine.
+
+| Đã bị chê | Luật | Ai canh |
+|---|---|---|
+| Có tên phim, phụ đề trên hình | Hình sạch, không chữ, trừ khi được yêu cầu | mặc định của engine (`chu`) |
+| Kịch bản thiếu nhiều chi tiết của truyện gốc | Tra nguồn trước, viết sau; chi tiết bỏ phải có lý do | `check.py` chặn |
+| Chỉ có người kể, nhân vật câm | Một người kể, nhân vật nói lời của mình bằng VieNeu | mặc định của skill |
+| Giọng Đức Maria không hợp | Giọng hợp tuổi và tính cách, mỗi vai một giọng; gửi nghe thử khi có vai chính mới | `check.py` nhắc khi trùng hoặc thiếu giọng |
+| Nhạc nền lấn giọng | Nhạc luôn dưới giọng rõ rệt | mức mặc định trong `audio.py` |
+| Mặt nhân vật bị che, tay dính vào miệng (Giô-sép trong chuồng) | Khung xem thử: thấy trọn mặt người chính, không ai hay con vật nào chắn mặt hay em bé | `render.mjs` cảnh báo + soi mắt |
+| Mí mắt lồi, đốm trắng lúc mắt mở một nửa | Soi mắt ở lúc mở hẳn, mở nửa, chớp, cúi đầu mỗi khi đụng tới `engine/cast.js` | soi mắt |
+| Cùng một nơi mà mỗi lúc một khung cảnh (chuồng lúc sinh, nhà lúc dâng lễ) | Lập danh sách nơi chốn trước; cùng nơi thì cùng `set`, `seed`, màu. Khai trong khóa `noi` | `check.py` chặn |
+| Cỏ, hoa treo lơ lửng | Mọi thứ mọc hay đứng trên đất phải lấy độ cao từ `S.floor(x, z)`, gốc cắm dưới mặt đất; không gắn cây cỏ theo máy quay | engine + soi mắt ở cú máy thấp, cú có `rise`/`fall` |
+| Video cũ gửi nhầm là bản mới | Chỉ gửi bản vừa dựng xong và đã kiểm tra | soi giờ tệp |
+
+## Soi trước khi giao
+
+1. Xếp ảnh các cảnh **cùng một nơi** cạnh nhau: nhà cửa, đồ vật, giờ giấc có khớp không?
+2. Phóng to nửa dưới khung ở từng cảnh ngoài trời: chân người, cỏ, đá, thú có chạm đất không? có mảng đất trống bất thường không?
+3. Phóng to mặt ở từng cú cận: mắt, miệng, tay, có gì che không?
+4. Cho máy nghe lại lời thoại (`.claude/skills/phim-kinh-thanh/scripts/nghe-lai.sh <slug>`), xem đỉnh và độ to trong báo cáo của `mux.py`.

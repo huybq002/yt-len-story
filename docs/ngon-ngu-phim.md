@@ -18,6 +18,7 @@ Danh sách tên hợp lệ luôn mới nhất: `node tools/render.mjs catalog` (
 | `musicSeed` | đổi số để ra giai điệu khác |
 | `mix` | `{"music":1,"sfx":1}` chỉnh to nhỏ (nhạc mặc định đã để nhỏ dưới giọng; `"music": 2` = to gấp đôi) |
 | `chu` | `true` = in tên phim, phụ đề, chữ kết lên hình; mặc định không có chữ nào |
+| `noi` | các cảnh diễn ra cùng một nơi: `{"chuong":["ra-doi","dang-le"]}`; `check.py` bắt chúng dùng cùng `set`, `seed`, `wall`, `floor` |
 | `outro` | giây giữ hình kết (2.6) · `tag` hiện tên phim nhỏ ở góc (true) |
 | `y-tuong`, `logline`, `moral` | ghi chú |
 

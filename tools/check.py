@@ -9,7 +9,7 @@ def keys(d, ok, at):
         if k not in ok: has(k, ok, at + ' khóa')
 SPEC = 'type stand shape belly name desc height voice subColor skin robe outfit pants coat belt sash scarf apron buttons cape sleeve gloves shoe trim hair hairStyle beard longBeard brow cheek nose noseSize eyes eyeSize glasses veil open band hat hatColor hatTrim halo wings fur color face'.split()
 MOOD = 'happy joy calm neutral sad cry angry scared surprised sleepy peaceful worried sly awe tender tired determined laugh'.split(); HAT = 'non-la santa gnome beanie crown turban straw wide witch bow flowers'.split(); HAIR = 'curly short long bun pigtails bald part'.split(); VOICE = 'ke-chuyen-nu ke-chuyen-nam nu nam be-gai be-trai ba-cu ong-cu thu-nho thu-lon tien quai-vat thanh-nien'.split()
-keys(F, 'chu title ending format narrator music musicSeed mix cast scenes outro tag logline y-tuong moral'.split(), 'phim')
+keys(F, 'chu title ending format narrator music musicSeed mix noi cast scenes outro tag logline y-tuong moral'.split(), 'phim')
 for k in ('title', 'cast', 'scenes'):
     if k not in F: sys.exit(f'Thiếu "{k}"')
 has(F.get('format', '9:16'), ['9:16', '16:9', '1:1', '4:5'], 'format')
@@ -74,6 +74,15 @@ for i, s in enumerate(F['scenes']):
                 k = len(q.split()); 0 < k < 3 and W.append(f'{a} cú máy {j + 1}: chỉ {k} từ, cắt sẽ quá nhanh'); k > 17 and W.append(f'{a} cú máy {j + 1}: {k} từ, nên chia thêm cú máy'); not k and 'dur' not in s['shots'][j] and W.append(f'{a} cú máy {j + 1}: im lặng mà chưa có dur')
         any(h.get('say') for h in s['shots']) and E.append(f'{a}: dùng "vo" hoặc "say", không dùng cả hai')
     z = [h.get('camera', {}).get('size', 'medium') for h in s['shots']]; any(z[k] == z[k + 1] and s['shots'][k].get('camera', {}).get('on') == s['shots'][k + 1].get('camera', {}).get('on') for k in range(len(z) - 1)) and W.append(f'{a}: hai cú máy liền nhau cùng cỡ, cùng chủ thể (dễ giật hình)')
+BYID = {s.get('id'): s for s in F['scenes']}
+for k, L in F.get('noi', {}).items():   # cùng một nơi trong truyện thì phải cùng một khung cảnh
+    [E.append(f'noi.{k}: không có cảnh "{x}"') for x in L if x not in BYID]; Z = {x: (BYID[x].get('set'), BYID[x].get('seed', 1), BYID[x].get('wall'), BYID[x].get('floor')) for x in L if x in BYID}
+    if len(set(Z.values())) > 1: E.append(f'noi.{k}: cùng một nơi mà khung cảnh khác nhau (set, seed, wall, floor phải giống): ' + '; '.join(f'{x}={v[0]}/{v[1]}' for x, v in Z.items()))
+len(F['scenes']) > 3 and 'noi' not in F and W.append('chưa khai "noi" (các cảnh diễn ra cùng một nơi): không kiểm tra được khung cảnh có liền mạch')
+GV = {}   # mỗi vai có lời một giọng riêng
+for w in {w for s in F['scenes'] for q in THE.findall(s.get('vo', '')) for w in q.split('+') if w != 'ke'} & set(F['cast']):
+    v = F['cast'][w].get('voice'); v or W.append(f'nhân vật {w} có lời thoại mà chưa chọn giọng'); GV.setdefault(json.dumps(v, sort_keys=True, ensure_ascii=False), []).append(w)
+for v, L in GV.items(): v != 'null' and len(L) > 1 and W.append(f'{", ".join(sorted(L))} dùng chung một giọng')
 e, w0 = nguon.kiem(name, [s.get('id') for s in F['scenes']]); E += e; W += w0
 for w in F['cast']: w in used or W.append(f'nhân vật {w} không xuất hiện')
 n = sum(len(l['text'].split()) for s in F['scenes'] for h in s.get('shots', []) for l in h.get('say', [])) + sum(len(THE.sub(' ', s.get('vo', '')).replace('|', ' ').split()) for s in F['scenes'])

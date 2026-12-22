@@ -12,17 +12,18 @@ Người dùng chỉ đưa ý tưởng: **tự quyết mọi thứ còn lại, k
 
 ## Các bước
 
-1. **Chuẩn bị**: `bash tools/setup.sh`. Đọc `docs/ngon-ngu-phim.md` (toàn bộ khóa của `phim.json`) và `phim/giang-sinh/phim.json` (mẫu).
+1. **Chuẩn bị**: `bash tools/setup.sh`. Đọc `docs/luat-tu-gop-y.md` (lỗi đã từng bị chê, đừng lặp lại), `docs/ngon-ngu-phim.md` (toàn bộ khóa của `phim.json`) và `phim/giang-sinh/phim.json` (mẫu).
 2. **Research, xong mới được viết kịch bản.** `python3 tools/nguon.py <slug> --mau` tạo `phim/<slug>/nguon.md` (slug không dấu, gạch nối), rồi điền theo mục "Luật research". Chạy `python3 tools/nguon.py <slug>` đến khi ĐẠT.
 3. **Viết `phim/<slug>/kich-ban.md`** từ `nguon.md`, gồm:
    - Ý tưởng một câu; nhân vật chính *muốn gì*, *vướng gì*, *thay đổi thế nào*; thông điệp.
    - Hồ sơ nhân vật: ngoại hình (màu áo riêng, 1 món nhận diện), tính cách, dáng người (`shape`) khác hẳn nhau.
+   - Danh sách nơi chốn: mỗi nơi trong truyện một khung cảnh cố định (`set`, `seed`, màu), cảnh nào diễn ra ở đó. Ghi lại vào khóa `noi` của `phim.json`; quay lại nơi cũ thì dùng đúng khung cảnh cũ.
    - Bảng phân cảnh: cảnh · bối cảnh/giờ/thời tiết · chuyện xảy ra · từng cú máy (cỡ, góc, chuyển động, lý do) · lời kể · nét mặt đổi thế nào · âm thanh.
 4. **Viết `phim/<slug>/phim.json`** từ kịch bản đó. Quay lại điền cột Cảnh trong `nguon.md`: mỗi chi tiết nằm ở cảnh nào, hay bỏ vì sao.
 5. **Kiểm tra**: `python3 tools/check.py <slug>` (thiếu research là không đạt, không dựng được). Sửa hết ❌; đọc từng ⚠️ và sửa nếu đúng là lỗi.
 6. **Xem thử**: `bash tools/xem-thu.sh <slug>` rồi **mở `build/<slug>/bang-xem.jpg` ra xem bằng mắt** (nếu công cụ đọc ảnh chặn thư mục `build/`, chép ảnh ra chỗ khác). Tự soi từng ô: thấy rõ mặt nhân vật chính? cảm xúc đọc được không? ánh mắt nhìn đúng chỗ? ai bị che, bị cắt đầu, đứng chồng nhau, lơ lửng, lún đất? hành động có kể được chuyện nếu tắt tiếng? Sửa JSON, xem lại đúng cảnh đó: `bash tools/xem-thu.sh <slug> 360 <id-cảnh>`. Xem động tác theo thời gian: `U=.1,.5,.9 SHOT=2 node tools/render.mjs still <slug> 360 <id-cảnh>`.
 7. **Dựng**: `bash tools/dung-phim.sh <slug>` — chạy nền. Không có GPU: khoảng 1,2–1,5 giây mỗi khung ở 1080p, tức chừng 30–45 phút cho phim 1 phút. Bị ngắt thì chạy lại đúng lệnh đó, khung đã có được giữ. Bản nháp nhanh: thêm `540`.
-8. **Kiểm tra bản cuối**: đọc báo cáo của `mux.py` (thời lượng, −14 LUFS, không đen/đứng hình, < 100 MB) và xem `build/<slug>/bang-phim.jpg`. Nói thật với người dùng phần nào chưa kiểm tra được (ví dụ không nghe được âm thanh).
+8. **Kiểm tra bản cuối**: đọc báo cáo của `mux.py` (thời lượng, −14 LUFS, không đen/đứng hình, < 100 MB) và xem `build/<slug>/bang-phim.jpg`, rồi làm đủ mục "Soi trước khi giao" trong `docs/luat-tu-gop-y.md`. Nói thật với người dùng phần nào chưa kiểm tra được (ví dụ không nghe được âm thanh).
 9. **Giao**: gửi MP4 cho người dùng, kèm vài dòng: nguồn chính, chi tiết nào đã bỏ, chi tiết nào thêm vào, điều gì chưa xác nhận được; `git add phim/<slug>`, commit, push lên nhánh đang làm việc. Kèm 1 tiêu đề, mô tả ngắn và hashtag để đăng.
 
 ## Luật research

@@ -42,15 +42,16 @@ Bản Phổ Thông còn bản quyền: lời kể diễn lại bằng câu riên
 | Họ hỏi ở Giê-ru-sa-lem; Hê-rốt xôn xao; lời tiên tri chỉ Bết-lê-hem | Ma-thi-ơ 2:2-6 | N4 | đã đọc | he-rot |
 | Hê-rốt hỏi kín ngày sao hiện, giả vờ muốn đến thờ phụng | Ma-thi-ơ 2:7-8 | N4 | đã đọc | bỏ: mở nhánh âm mưu mà phim không kể tiếp |
 | Ngôi sao đi trước rồi dừng trên chỗ em bé ở; họ vui mừng | Ma-thi-ơ 2:9-10 | N4 | đã đọc | sao-dan-duong |
-| Vào nhà, thấy em bé và Ma-ri, cúi lạy, dâng vàng, nhũ hương, một dược | Ma-thi-ơ 2:11 | N4 | đã đọc | dang-le |
+| Đến nơi, thấy em bé và Ma-ri, cúi lạy, dâng vàng, nhũ hương, một dược | Ma-thi-ơ 2:11 | N4 | đã đọc | dang-le |
 | Được báo mộng, họ về bằng đường khác; gia đình trốn sang Ai Cập | Ma-thi-ơ 2:12-15 | N4 | đã đọc | bỏ: chuyển sang chuyện chạy trốn, trái không khí kết phim |
 | Em-ma-nu-ên nghĩa là Đức Chúa Trời ở cùng chúng ta | Ma-thi-ơ 1:23 | N3 | đã đọc | em-ma-nu-en |
 | Người chăn chiên rủ nhau đến Bết-lê-hem xem việc đã xảy ra | Lu-ca 2:15 | N2, N5 | đã đọc | len-duong |
 | Cậu bé chăn chiên reo "Vinh danh Thiên Chúa": sách chỉ ghi họ ngợi khen, câu nói là thêm vào | Lu-ca 2:20 | N2, N5 | thêm vào | tro-ve |
+| Cảnh dâng lễ diễn ra ở chuồng: theo cách kể quen thuộc và hang đá truyền thống; Ma-thi-ơ 2:11 ghi là "nhà" | Ma-thi-ơ 2:11 | N4 | thêm vào | dang-le |
 | Chỗ trú là chuồng súc vật, có lừa và chiên (suy ra từ máng cỏ) | | N6 | thêm vào | chuong-chien |
 
 ## Dễ kể sai
 - Kinh Thánh không nhắc tới chủ quán trọ. Bản phim cũ có, bản này đã bỏ (N6).
 - Kinh Thánh không nói Ma-ri cưỡi lừa, cũng không tả con vật nào lúc Chúa sinh. Phim cho hai người đi bộ; lừa và chiên trong chuồng là thêm vào.
 - Các nhà thông thái không được gọi là vua và không rõ mấy người; con số ba suy từ ba lễ vật (N6, N7). Lời kể không nói "ba vua"; trên hình có ba người nhưng không đội vương miện.
-- Họ gặp con trẻ trong nhà, không phải ở chuồng, và có thể sau lúc sinh khá lâu (N7). Phim đặt cảnh dâng lễ trong nhà.
+- Họ gặp con trẻ trong nhà, không phải ở chuồng, và có thể sau lúc sinh khá lâu (N7). Theo yêu cầu người dùng, phim đặt cảnh dâng lễ ở chính chuồng nơi Chúa sinh ra cho liền mạch; lời kể chỉ nói "đến nơi", không nói đó là chuồng hay nhà.

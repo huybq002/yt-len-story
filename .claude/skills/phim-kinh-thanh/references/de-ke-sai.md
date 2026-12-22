@@ -36,4 +36,4 @@ Các dòng "dễ kể sai" đã đối chiếu với World English Bible (bible-
 - **Bão biển**: Chúa Giê-xu đang ngủ trên gối ở đuôi thuyền (Mác 4:38).
 - **Năm bánh hai cá**: chỉ Giăng nhắc cậu bé; bánh lúa mạch; con số năm nghìn là đàn ông (Giăng 6:9-10).
 - **Phục sinh**: bốn sách kể khác nhau về ai đến mộ và thấy mấy thiên sứ. Chọn một sách làm xương sống và ghi rõ, đừng trộn mà không nói.
-- **Giáng sinh**: không có chủ quán trọ, không nói Ma-ri cưỡi lừa, không nói ba vua; các nhà thông thái gặp con trẻ trong nhà. Xem `phim/giang-sinh/nguon.md`.
+- **Giáng sinh**: không có chủ quán trọ, không nói Ma-ri cưỡi lừa, không nói ba vua; bản văn ghi các nhà thông thái gặp con trẻ trong nhà (phim của người dùng vẫn đặt ở chuồng cho liền cảnh, lời kể nói "đến nơi"). Xem `phim/giang-sinh/nguon.md`.

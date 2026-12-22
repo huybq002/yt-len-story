@@ -6,6 +6,20 @@
  "music": "giang-sinh",
  "outro": 3.4,
  "y-tuong": "Chúa giáng sinh theo Lu-ca 1–2 và Ma-thi-ơ 1–2, kể bằng búp bê len, một người kể chuyện",
+ "noi": {
+  "chuong": [
+   "chuong-chien",
+   "ra-doi",
+   "mang-co",
+   "dang-le",
+   "em-ma-nu-en"
+  ],
+  "canh-dong": [
+   "canh-dong",
+   "thien-su",
+   "tro-ve"
+  ]
+ },
  "cast": {
   "maria0": {
    "type": "human",
@@ -26,9 +40,9 @@
    "veil": "#efe2cc",
    "open": 1.0,
    "voice": {
-    "vieneu": "Trúc Ly",
-    "pitch": 0,
-    "speed": 0.86
+    "vieneu": "Quỳnh Anh",
+    "pitch": 1,
+    "speed": 0.92
    }
   },
   "giuse": {
@@ -3321,7 +3335,7 @@
    "seed": 4,
    "musicGain": 1.0,
    "weather": "sparkle",
-   "vo": "Ngôi sao đi trước dẫn đường, | rồi dừng lại trên nhà con trẻ ở.",
+   "vo": "Ngôi sao đi trước dẫn đường, | rồi dừng lại trên nơi con trẻ ở.",
    "actors": [
     {
      "who": "nha2",
@@ -3478,16 +3492,12 @@
   },
   {
    "id": "dang-le",
-   "set": "room",
-   "bare": true,
-   "wall": "#b3926e",
-   "floor": "#9a7f62",
-   "curtain": "#8a5a3c",
+   "set": "stable",
    "time": "night",
    "seed": 6,
    "musicGain": 0.9,
    "weather": "sparkle",
-   "vo": "Vào nhà, thấy con trẻ cùng mẹ là Ma-ri, | họ sấp mình thờ lạy, | dâng vàng, nhũ hương và một dược.",
+   "vo": "Đến nơi, thấy con trẻ cùng mẹ là Ma-ri, | họ sấp mình thờ lạy, | dâng vàng, nhũ hương và một dược.",
    "actors": [
     {
      "who": "maria",
@@ -3545,6 +3555,15 @@
      "mood": "tender",
      "look": "maria",
      "do": "kneel"
+    },
+    {
+     "who": "lua",
+     "at": [
+      -1.75,
+      -1.0
+     ],
+     "face": 48,
+     "look": "maria"
     }
    ],
    "props": [
@@ -3667,9 +3686,9 @@
   },
   {
    "id": "em-ma-nu-en",
-   "set": "bethlehem",
+   "set": "stable",
    "time": "night",
-   "seed": 4,
+   "seed": 6,
    "musicGain": 1.15,
    "weather": "sparkle",
    "vo": "Ngài được gọi là Em-ma-nu-ên, | nghĩa là Đức Chúa Trời ở cùng chúng ta. | Chúc bạn một mùa Giáng sinh an lành.",
@@ -3694,6 +3713,24 @@
      ],
      "face": -14,
      "mood": "tender",
+     "look": "maria"
+    },
+    {
+     "who": "lua",
+     "at": [
+      -1.6,
+      -0.9
+     ],
+     "face": 42,
+     "look": "maria"
+    },
+    {
+     "who": "cuu1",
+     "at": [
+      1.6,
+      0.5
+     ],
+     "face": -50,
      "look": "maria"
     }
    ],

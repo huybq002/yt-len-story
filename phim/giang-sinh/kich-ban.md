@@ -21,6 +21,6 @@
 | 14. tro-ve | Người chăn chiên ra về, kể lại mọi điều đã thấy, / vừa đi vừa ngợi khen: **Cậu bé chăn chiên:** Vinh danh Thiên Chúa! |
 | 15. dong-phuong | Từ phương Đông, / các nhà thông thái thấy một ngôi sao lạ, / liền lên đường tìm Vua mới sinh. |
 | 16. he-rot | Đến Giê-ru-sa-lem, họ hỏi: **Nhà thông thái:** Vua dân Do Thái mới sinh ở đâu? / Vua Hê-rốt nghe vậy, lòng bối rối. / Người ta tra lời tiên tri, và đáp: Tại Bết-lê-hem. |
-| 17. sao-dan-duong | Ngôi sao đi trước dẫn đường, / rồi dừng lại trên nhà con trẻ ở. |
-| 18. dang-le | Vào nhà, thấy con trẻ cùng mẹ là Ma-ri, / họ sấp mình thờ lạy, / dâng vàng, nhũ hương và một dược. |
+| 17. sao-dan-duong | Ngôi sao đi trước dẫn đường, / rồi dừng lại trên nơi con trẻ ở. |
+| 18. dang-le | Đến nơi, thấy con trẻ cùng mẹ là Ma-ri, / họ sấp mình thờ lạy, / dâng vàng, nhũ hương và một dược. |
 | 19. em-ma-nu-en | Ngài được gọi là Em-ma-nu-ên, / nghĩa là Đức Chúa Trời ở cùng chúng ta. / Chúc bạn một mùa Giáng sinh an lành. |

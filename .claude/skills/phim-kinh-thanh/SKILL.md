@@ -54,7 +54,8 @@ Giọng VieNeu đã thử với tên Kinh Thánh:
 | Vai | Giọng | speed |
 |---|---|---|
 | thiên sứ, vai uy nghi | Thiền Tâm Đức | 1 (vốn đã chậm) |
-| phụ nữ trẻ | Trúc Ly | .86 |
+| Đức Maria | Quỳnh Anh, pitch +1 | .92 |
+| phụ nữ khác | Trúc Ly, Mỹ Duyên | .86 |
 | đàn ông | Quốc Tuấn, Minh Đức | .92 |
 | ông già | Phạm Tuyên, pitch −1.5 | .93 |
 | cậu bé | Đoan Trang, pitch +3 | .92 |
@@ -73,6 +74,7 @@ Công cụ này cho máy chép lời từng câu thoại rồi so với kịch b
 ## 4. Hình
 
 - Đọc bảng "Truyện và bối cảnh" trong `references/de-ke-sai.md` để chọn `set`.
+- Khung cảnh liền mạch: chuồng lúc sắp sinh, lúc sinh, người chăn chiên đến và lúc các nhà thông thái dâng lễ là **cùng một chuồng** (`stable`, cùng `seed`). Ma-thi-ơ 2:11 ghi là "nhà", nhưng người dùng muốn liền một nơi như hang đá quen thuộc; lời kể chỉ nói "đến nơi", và ghi "thêm vào" trong `nguon.md`.
 - Thiên sứ hiện ra: `weather: "sparkle"`, đạo cụ `glory`, cú trước để `hush`. Người thấy thiên sứ phải **sợ trước, mừng sau**, đúng như bản văn.
 - Khăn trùm che mặt khi xoay quá 45°: người đội khăn quay về phía máy nhiều hơn người đối diện.
 - Ai đang nói thì cú máy phải thấy miệng người đó. Thiên sứ nói trong mơ mà cú máy ở mặt người ngủ thì giữ mắt nhắm đến hết lời, rồi mới đổi nét mặt bằng `at`.
@@ -83,6 +85,7 @@ Công cụ này cho máy chép lời từng câu thoại rồi so với kịch b
 
 Ngoài danh sách của `lam-phim`, soi thêm:
 
+- [ ] Đã làm mục "Soi trước khi giao" trong `docs/luat-tu-gop-y.md`.
 - [ ] Từng câu kể và câu thoại dò được về một dòng trong `nguon.md`.
 - [ ] Hình không nói điều bản văn không nói (số người, đồ vật, con vật); thứ thêm vào đã ghi rõ.
 - [ ] Tên riêng viết một kiểu trong cả phim.
