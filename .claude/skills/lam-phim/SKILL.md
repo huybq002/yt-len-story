@@ -6,7 +6,7 @@ description: Làm phim hoạt hình len chọc (needle-felt stop-motion) hoàn c
 # Từ ý tưởng đến phim
 
 Đầu vào: `$ARGUMENTS` (một câu ý tưởng, có thể kèm độ dài, tỉ lệ khung, giọng). Đầu ra: `phim/<slug>/<slug>.mp4` + `phim.json` + `kich-ban.md` + `nguon.md`, đã commit và push.
-Người dùng chỉ đưa ý tưởng: **tự quyết mọi thứ còn lại, không hỏi lại**. Thiếu thông tin thì chọn mặc định: 9:16, 45–75 giây, tiếng Việt, **một người kể chuyện duy nhất (nữ), nhân vật không nói**. Chỉ hỏi khi ý tưởng không thể hiểu được.
+Người dùng chỉ đưa ý tưởng: **tự quyết mọi thứ còn lại, không hỏi lại**. Thiếu thông tin thì chọn mặc định: 9:16, 45–75 giây, tiếng Việt, **một người kể chuyện (nữ), nhân vật có lời thoại riêng bằng giọng VieNeu**. Chỉ hỏi khi ý tưởng không thể hiểu được.
 
 ## Các bước
 
@@ -37,7 +37,9 @@ Người dùng chỉ đưa ý tưởng: **tự quyết mọi thứ còn lại, k
 
 - **3 giây đầu phải có móc**: một nỗi sợ, một câu hỏi, một chuyện lạ. Không mở bằng "Ngày xửa ngày xưa" rồi tả cảnh.
 - Cấu trúc 45–75 giây: móc (1 cảnh) → rắc rối (1) → thử/thất bại hoặc gặp người giúp (1–2) → cao trào (1) → kết có dư vị (1). 5–12 cảnh, mỗi cảnh 2–4 cú máy, mỗi cú máy 1,5–4 giây.
-- **Chỉ một người kể**, dùng khóa `vo` của cảnh; không dùng `say` cho nhân vật trừ khi người dùng đòi có thoại. Nhân vật diễn bằng nét mặt, ánh mắt, cử chỉ. Lời kể nói điều hình không cho thấy; chừa khoảng lặng cho hình.
+- **Một người kể + lời thoại nhân vật**, cùng nằm trong khóa `vo`: `"Họ hỏi: [nha1] Vua mới sinh ở đâu? | [herot] … [ke] Rồi…"`. `[id]` = nhân vật đó nói (phải có mặt trong cảnh), `[ke]` = trở lại người kể, `[a+b]` = cùng nói; sau mỗi `|` tự về người kể nên phải ghi lại thẻ nếu nhân vật nói tiếp. Người kể không đọc hộ lời nhân vật, không cần "X nói:" khi hình đã thấy ai nói.
+- Lời thoại ngắn (3–12 từ một câu), để cú máy thấy mặt người nói; mỗi cảnh tối đa một, hai lượt. Mắt đang nhắm hay đang ngủ thì đổi nét mặt sau khi lời xong (`at`). Phim dựa trên nguồn: chỉ cho nói điều nguồn ghi, câu tự thêm phải ghi "thêm vào" trong nguon.md.
+- Giọng nhân vật (`cast.*.voice`): tên có sẵn (`nam`, `nu`, `be-trai`, `be-gai`, `ong-cu`, `ba-cu`, `thu-nho`, `thu-lon`, `tien`…) hoặc `{"vieneu": "Thiền Tâm Đức", "pitch": 0, "speed": 0.92}` (pitch = nửa cung; xem giọng: `.venv-vieneu/bin/python tools/vieneu_tts.py --giong`). Mỗi vai một giọng khác nhau. VieNeu đọc hơi nhanh, thường để speed .85–.93.
 - Câu ngắn dưới 14 từ, giọng như kể bên giường ngủ. Khoảng 2,2 từ mỗi giây: phim 60 giây ≈ 110–130 từ.
 - Thông điệp nằm trong hành động; nếu nói ra thì đúng một câu ở cuối.
 - Truyện dân gian, lịch sử, tôn giáo: giữ đúng chi tiết trong `nguon.md`. Không dùng nhân vật, bài hát có bản quyền hay giọng/hình người thật.

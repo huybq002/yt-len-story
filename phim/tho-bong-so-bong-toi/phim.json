@@ -14,14 +14,24 @@
    "robe": "#6f9fc4",
    "scarf": "#e0a63c",
    "height": 0.8,
-   "shape": "nho"
+   "shape": "nho",
+   "voice": {
+    "vieneu": "Đoan Trang",
+    "pitch": 4,
+    "speed": 0.92
+   }
   },
   "cu": {
    "name": "Bác Cú",
    "type": "owl",
    "robe": "#7a4a5e",
    "height": 1.05,
-   "shape": "beo"
+   "shape": "beo",
+   "voice": {
+    "vieneu": "Thiền Tâm Đức",
+    "pitch": -1,
+    "speed": 0.86
+   }
   },
   "chim": {
    "name": "Chim Non",
@@ -30,7 +40,12 @@
    "height": 0.5,
    "fur": "#f2c550",
    "robe": "#e8d8b8",
-   "scarf": "#c4584a"
+   "scarf": "#c4584a",
+   "voice": {
+    "vieneu": "Trúc Ly",
+    "pitch": 6,
+    "speed": 0.85
+   }
   }
  },
  "scenes": [
@@ -42,7 +57,7 @@
    "wall": "#8fa3b8",
    "curtain": "#d9a24e",
    "musicGain": 0.7,
-   "vo": "Thỏ Bông sợ nhất | là bóng tối. | Nhưng đêm nay, ngoài rừng | có tiếng ai đang khóc.",
+   "vo": "Thỏ Bông sợ nhất | là bóng tối. | Nhưng đêm nay, ngoài rừng | có tiếng ai đang khóc. [tho] Mình phải đi giúp bạn ấy!",
    "actors": [
     {
      "who": "tho",
@@ -187,7 +202,7 @@
    "seed": 3,
    "music": "bi-an",
    "musicGain": 0.8,
-   "vo": "Cậu run lắm. | Vậy mà cậu vẫn cầm đèn, | bước từng bước nhỏ vào rừng.",
+   "vo": "[tho] Mình không sợ, mình không sợ đâu. | Cậu run lắm, nhưng vẫn cầm đèn, | bước từng bước nhỏ vào rừng.",
    "actors": [
     {
      "who": "tho",
@@ -274,7 +289,7 @@
    "seed": 8,
    "transition": "cut",
    "musicGain": 0.6,
-   "vo": "| Bác Cú già khẽ mỉm cười: | bóng tối chỉ là lúc khu rừng | nhắm mắt ngủ thôi.",
+   "vo": "| Bác Cú già khẽ mỉm cười. [cu] Đừng sợ, cháu à. | [cu] Bóng tối chỉ là lúc khu rừng | [cu] nhắm mắt ngủ thôi.",
    "actors": [
     {
      "who": "tho",
@@ -427,7 +442,7 @@
    "seed": 14,
    "music": "am-ap",
    "musicGain": 0.8,
-   "vo": "Dưới gốc cây, một chú chim non lạc mẹ | đang khóc nức nở. | Thỏ Bông ngồi xuống bên em, | và quên mất rằng mình đang sợ.",
+   "vo": "Dưới gốc cây, một chú chim non lạc mẹ | đang khóc nức nở. [chim] Mẹ ơi! Mẹ ơi! | [tho] Đừng khóc nữa, có anh ở đây rồi. | Và Thỏ Bông quên mất rằng mình đang sợ.",
    "actors": [
     {
      "who": "tho",
@@ -595,7 +610,7 @@
    "seed": 5,
    "music": "phep-thuat",
    "musicGain": 1.1,
-   "vo": "Và khi ngước lên, cậu chợt hiểu: | phải có bóng tối, | ta mới thấy được những vì sao.",
+   "vo": "[tho] Nhìn kìa, nhiều sao quá! | Phải có bóng tối, | ta mới thấy được những vì sao.",
    "actors": [
     {
      "who": "tho",

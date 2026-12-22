@@ -24,7 +24,12 @@
    "robe": "#5f93ac",
    "hair": "#7a4428",
    "veil": "#efe2cc",
-   "open": 1.0
+   "open": 1.0,
+   "voice": {
+    "vieneu": "Trúc Ly",
+    "pitch": 0,
+    "speed": 0.86
+   }
   },
   "giuse": {
    "type": "human",
@@ -47,7 +52,12 @@
    "open": 0.95,
    "hair": "#2e1c14",
    "beard": "#2e1c14",
-   "nose": "#a8683f"
+   "nose": "#a8683f",
+   "voice": {
+    "vieneu": "Quốc Tuấn",
+    "pitch": 0,
+    "speed": 0.93
+   }
   },
   "muc2": {
    "type": "human",
@@ -73,7 +83,12 @@
    "scarf": "#d8a040",
    "hair": "#4a2a1a",
    "nose": "#b87850",
-   "eyeSize": 1.12
+   "eyeSize": 1.12,
+   "voice": {
+    "vieneu": "Đoan Trang",
+    "pitch": 3,
+    "speed": 0.92
+   }
   },
   "nha1": {
    "type": "human",
@@ -86,7 +101,12 @@
    "longBeard": true,
    "hat": "turban",
    "noseSize": 0.06,
-   "hatColor": "#d9a53a"
+   "hatColor": "#d9a53a",
+   "voice": {
+    "vieneu": "Phạm Tuyên",
+    "pitch": -1.5,
+    "speed": 0.93
+   }
   },
   "nha2": {
    "type": "human",
@@ -124,7 +144,12 @@
    "hair": "#d9a648",
    "halo": true,
    "wings": true,
-   "trim": "#e3b04a"
+   "trim": "#e3b04a",
+   "voice": {
+    "vieneu": "Thiền Tâm Đức",
+    "pitch": 0,
+    "speed": 1
+   }
   },
   "ts2": {
    "type": "human",
@@ -136,7 +161,12 @@
    "hair": "#3a2218",
    "halo": true,
    "wings": true,
-   "nose": "#98603e"
+   "nose": "#98603e",
+   "voice": {
+    "vieneu": "Ngọc Huyền",
+    "pitch": 0,
+    "speed": 0.86
+   }
   },
   "ts3": {
    "type": "human",
@@ -186,7 +216,12 @@
    "cape": "#e0d2b4",
    "belt": "#7a4a2a",
    "hair": "#5a3a22",
-   "hairStyle": "short"
+   "hairStyle": "short",
+   "voice": {
+    "vieneu": "Minh Đức",
+    "pitch": 0,
+    "speed": 0.92
+   }
   },
   "ts4": {
    "type": "human",
@@ -199,7 +234,12 @@
    "halo": true,
    "wings": true,
    "nose": "#98603e",
-   "hairStyle": "curly"
+   "hairStyle": "curly",
+   "voice": {
+    "vieneu": "Đoan Trang",
+    "pitch": 1,
+    "speed": 0.86
+   }
   },
   "ts5": {
    "type": "human",
@@ -226,7 +266,7 @@
    "seed": 3,
    "musicGain": 0.8,
    "weather": "sparkle",
-   "vo": "| Tại Na-xa-rét, thiên sứ Gáp-ri-ên hiện ra | với trinh nữ Ma-ri, người đã đính hôn cùng Giô-sép: | Đừng sợ! Cô sẽ sinh một con trai, | đặt tên là Giê-xu, Con Đấng Rất Cao. | Ma-ri cúi đầu: Tôi là tôi tớ Chúa.",
+   "vo": "| Tại Na-xa-rét, thiên sứ Gáp-ri-ên hiện ra | với trinh nữ Ma-ri, người đã đính hôn cùng Giô-sép. | [thiensu] Đừng sợ, Ma-ri! Cô sẽ sinh một con trai, | [thiensu] đặt tên là Giê-xu, Con Đấng Rất Cao. | [maria] Tôi là tôi tớ Chúa. Xin cứ làm theo lời ngài.",
    "actors": [
     {
      "who": "maria",
@@ -477,7 +517,7 @@
       {
        "who": "maria",
        "mood": "peaceful",
-       "at": 0.45
+       "at": 0.73
       }
      ],
      "sfx": [
@@ -501,7 +541,7 @@
    "seed": 8,
    "musicGain": 0.7,
    "weather": "sparkle",
-   "vo": "Giô-sép cũng được báo tin trong giấc mơ: | Đừng ngại cưới Ma-ri, | vì con trẻ ấy đến từ Đức Thánh Linh. | Ngài sẽ cứu dân mình khỏi tội. Tỉnh dậy, Giô-sép liền vâng lời.",
+   "vo": "Giô-sép cũng được báo tin trong giấc mơ. | [thiensu] Đừng ngại cưới Ma-ri, | [thiensu] vì con trẻ ấy đến từ Đức Thánh Linh. | [thiensu] Ngài sẽ cứu dân mình khỏi tội. [ke] Tỉnh dậy, Giô-sép liền vâng lời.",
    "actors": [
     {
      "who": "giuse",
@@ -670,7 +710,8 @@
        "who": "giuse",
        "do": "sit",
        "mood": "surprised",
-       "look": "camera"
+       "look": "camera",
+       "at": 0.37
       },
       {
        "who": "giuse",
@@ -680,13 +721,13 @@
         2.6,
         2
        ],
-       "at": 0.45
+       "at": 0.7
       }
      ],
      "sfx": [
       {
        "name": "breath",
-       "at": 0.1,
+       "at": 0.37,
        "gain": 1
       }
      ]
@@ -699,7 +740,7 @@
    "time": "day",
    "seed": 7,
    "musicGain": 0.8,
-   "vo": "Rồi hoàng đế Au-gút-tơ ra lệnh | kiểm tra dân số khắp nơi. | Ai nấy phải về quê mình ghi tên.",
+   "vo": "Rồi hoàng đế Au-gút-tơ ra lệnh: | [sugia] Kiểm tra dân số khắp nơi! | [sugia] Ai nấy phải về quê mình ghi tên!",
    "actors": [
     {
      "who": "sugia",
@@ -1751,7 +1792,7 @@
    "weather": "sparkle",
    "transition": "cut",
    "musicGain": 1.25,
-   "vo": "| Bỗng vinh quang Chúa chiếu sáng chung quanh. | Thiên sứ nói: Đừng sợ! Ta báo tin mừng cho muôn dân. | Hôm nay, tại thành Đa-vít, | Đấng Cứu Thế đã sinh ra cho các ngươi. | Hãy tìm một em bé bọc khăn, nằm trong máng cỏ.",
+   "vo": "| Bỗng vinh quang Chúa chiếu sáng chung quanh. | [thiensu] Đừng sợ! Ta báo tin mừng cho muôn dân. | [thiensu] Hôm nay, tại thành Đa-vít, | [thiensu] Đấng Cứu Thế đã sinh ra cho các ngươi. | [thiensu] Hãy tìm một em bé bọc khăn, nằm trong máng cỏ.",
    "actors": [
     {
      "who": "muc3",
@@ -2128,7 +2169,7 @@
    "seed": 2,
    "weather": "sparkle",
    "musicGain": 1.35,
-   "vo": "Rồi muôn vàn thiên binh cùng hát vang: | Vinh danh Thiên Chúa trên trời, | bình an dưới đất cho người Chúa thương.",
+   "vo": "Rồi muôn vàn thiên binh cùng ca vang: | [ts2+thiensu+ts4] Vinh danh Thiên Chúa trên trời, | [ts2+thiensu+ts4] bình an dưới đất cho người Chúa thương!",
    "actors": [
     {
      "who": "thiensu",
@@ -2356,7 +2397,7 @@
    "time": "night",
    "seed": 12,
    "musicGain": 1.0,
-   "vo": "Họ vội vã đi đến Bết-lê-hem, | lòng rộn ràng vui mừng.",
+   "vo": "[muc1] Nào, ta hãy đến Bết-lê-hem xem! | Họ vội vã lên đường, lòng rộn ràng vui mừng.",
    "actors": [
     {
      "who": "muc3",
@@ -2765,7 +2806,7 @@
    "time": "dawn",
    "seed": 9,
    "musicGain": 1.0,
-   "vo": "Người chăn chiên ra về, kể lại mọi điều đã thấy, | vừa đi vừa ngợi khen Chúa.",
+   "vo": "Người chăn chiên ra về, kể lại mọi điều đã thấy, | vừa đi vừa ngợi khen: [muc3] Vinh danh Thiên Chúa!",
    "actors": [
     {
      "who": "muc1",
@@ -3076,7 +3117,7 @@
    "seed": 4,
    "music": "bi-an",
    "musicGain": 0.8,
-   "vo": "Đến Giê-ru-sa-lem, họ hỏi: Vua dân Do Thái sinh ở đâu? | Vua Hê-rốt nghe vậy, lòng bối rối. | Người ta tra lời tiên tri, và đáp: Tại Bết-lê-hem.",
+   "vo": "Đến Giê-ru-sa-lem, họ hỏi: [nha1] Vua dân Do Thái mới sinh ở đâu? | Vua Hê-rốt nghe vậy, lòng bối rối. | Người ta tra lời tiên tri, và đáp: Tại Bết-lê-hem.",
    "actors": [
     {
      "who": "herot",

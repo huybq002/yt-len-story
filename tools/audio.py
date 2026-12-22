@@ -1,4 +1,4 @@
-"""Lời đọc + lời thoại (edge-tts), nhạc nền tự phối, tiếng động → build/<phim>/{timeline.json,audio.wav,sub.ass}
+"""Lời kể (edge-tts) + lời thoại nhân vật (VieNeu-TTS), nhạc nền tự phối, tiếng động → build/<phim>/{timeline.json,audio.wav,sub.ass}
 python3 tools/audio.py <phim> [--im]     (--im: không gọi mạng, ước lượng thời lượng để xem thử hình)"""
 import asyncio, hashlib, json, os, re, subprocess, sys
 if os.path.exists('/root/.ccr/ca-bundle.crt'):
@@ -11,6 +11,39 @@ import time; import music, sfx
 name = sys.argv[1]; MUTE = '--im' in sys.argv; F = json.load(open(f'phim/{name}/phim.json')); B = f'build/{name}'; os.makedirs(B + '/vo', exist_ok=True); SR = 44100; XF = .5
 HM, NM = 'vi-VN-HoaiMyNeural', 'vi-VN-NamMinhNeural'
 VOICES = {'ke-chuyen-nu': (HM, -12, -2), 'ke-chuyen-nam': (NM, -10, -2), 'nu': (HM, -4, 0), 'nam': (NM, -4, 0), 'be-gai': (HM, 4, 38), 'be-trai': (HM, 6, 22), 'ba-cu': (HM, -22, -26), 'ong-cu': (NM, -22, -18), 'thu-nho': (HM, 10, 60), 'thu-lon': (NM, -14, -34), 'tien': (HM, -14, 10), 'quai-vat': (NM, -20, -45), 'thanh-nien': (NM, 2, 14)}
+# nhân vật nói bằng VieNeu: (tên giọng, nâng cao độ theo nửa cung, tốc độ)
+VN = {'nu': ('Trúc Ly', 0, 1), 'nam': ('Hải Đăng', 0, 1), 'thanh-nien': ('Quốc Tuấn', 0, 1), 'tien': ('Ngọc Huyền', 1, .95), 'be-gai': ('Trúc Ly', 4, 1), 'be-trai': ('Đoan Trang', 3, 1), 'ba-cu': ('Ngọc Linh', -2, .9), 'ong-cu': ('Thiền Tâm Đức', -1, .92), 'thu-nho': ('Trúc Ly', 5, 1.03), 'thu-lon': ('Thanh Bình', -2.5, .95), 'quai-vat': ('Thanh Bình', -5, .9), 'ke-chuyen-nu': ('Ngọc Linh', 0, 1), 'ke-chuyen-nam': ('Thiện Minh', 0, 1)}
+def vn(who):   # None = giọng edge-tts. Người kể mặc định edge-tts, nhân vật mặc định VieNeu
+    v = F.get('narrator', '') if who == 'narrator' else F['cast'][who].get('voice', 'nu')
+    if isinstance(v, dict): return (v['vieneu'], v.get('pitch', 0), v.get('speed', 1)) if 'vieneu' in v else None
+    return None if who == 'narrator' or re.match(r'^[a-z]{2,3}-[A-Z]{2}-', v) else VN[v]
+def vid(text, who): return 'vn' + hashlib.md5(json.dumps([text, *vn(who)]).encode()).hexdigest()[:14]
+def vieneu(L):
+    J = [(t, vn(w), f'{B}/vo/{vid(t, w)}') for w, t in L if vn(w)]; J = [j for j in dict((x[2], x) for x in J).values() if not os.path.exists(j[2] + '.json')]
+    if not J: return
+    py = '.venv-vieneu/bin/python'
+    if not os.path.exists(py): raise SystemExit('Chưa cài VieNeu-TTS cho giọng nhân vật: chạy bash tools/setup.sh')
+    print(f'VieNeu đọc {len(J)} câu thoại…', flush=True); q = f'{B}/vo/viec.json'; json.dump([{'text': t, 'voice': v[0], 'out': f + '.goc.wav'} for t, v, f in J], open(q, 'w'), ensure_ascii=False); r = subprocess.run([py, 'tools/vieneu_tts.py', q], stderr=subprocess.PIPE, text=True)
+    if r.returncode: raise SystemExit('VieNeu lỗi:\n' + r.stderr[-1500:])
+    for t, (_, st, sp), f in J:
+        k = 2 ** (st / 12); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f + '.goc.wav', '-af', f'asetrate={48000 * k:.0f},aresample=44100,atempo={sp / k:.4f}', f + '.wav'], check=True); a = load(f + '.wav'); m = np.abs(a).max(); on = np.flatnonzero(np.abs(a) > .03 * m); a = a[max(0, on[0] - int(.03 * SR)):on[-1] + int(.12 * SR)]
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-q:a', '2', f + '.mp3'], input=a.astype(np.float32).tobytes(), check=True); json.dump(moc(t, a), open(f + '.json', 'w'), ensure_ascii=False)
+def moc(text, a):   # VieNeu không trả mốc từng từ: chia theo số chữ rồi kéo chỗ ngắt câu về đúng quãng lặng trong tiếng
+    H = SR // 100; e = np.array([np.sqrt((a[i:i + H] ** 2).mean()) for i in range(0, len(a) - H, H)]); q = e < .07 * e.max(); G = []; i = 0
+    while i < len(q):
+        j = i
+        while j < len(q) and q[j]: j += 1
+        if j - i >= 7 and i > 5 and j < len(q) - 5: G.append((i / 100, j / 100))
+        i = max(j, i + 1)
+    P = [x.split() for x in re.findall(r'[^,.;:!?…]+[,.;:!?…]*', text) if re.search(r'\w', x)]; T = [0]; end = len(a) / SR - .12; am = lambda p: [len(re.findall(r'\w+', w)) for w in p]; tot = sum(sum(am(p)) for p in P); out = []; n = 0; t0 = .03
+    for k, p in enumerate(P):
+        A = np.cumsum([0] + am(p)); n += A[-1]; x = .03 + (end - .03) * n / tot; x0 = x1 = x
+        if k == len(P) - 1: x0 = end
+        else:
+            c = [g for g in G if abs(sum(g) / 2 - x) < .55 and g[0] > t0 + .1]
+            if c: x0, x1 = max(c, key=lambda g: (g[1] - g[0]) - .5 * abs(sum(g) / 2 - x))
+        u = (x0 - t0) / A[-1]; out += [[t0 + u * A[i], u * (A[i + 1] - A[i]), w.strip(',.;:!?…')] for i, w in enumerate(p)]; t0 = x1
+    return out
 def voice(who):
     v = F.get('narrator', 'ke-chuyen-nu') if who == 'narrator' else F['cast'][who].get('voice', 'nu'); v = {'preset': v} if isinstance(v, str) else v
     n, r, p = VOICES.get(v.get('preset', 'nu')) or (v['preset'], 0, 0); return v.get('name', n), v.get('rate', r), v.get('pitch', p)
@@ -34,11 +67,17 @@ def load(f): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i',
 def groups(s):
     P = [x.strip() for x in s['vo'].split('|')]; assert len(P) == len(s['shots']), f"cảnh {s['id']}: vo có {len(P)} phần nhưng có {len(s['shots'])} cú máy"; g = []
     for k, p in enumerate(P):
-        if p and g and g[-1][-1][0] == k - 1 and not s['shots'][k].get('break'): g[-1].append((k, p))
-        elif p: g.append([(k, p)])
+        if not p: continue
+        if not (g and g[-1][-1][1][-1][0] == k - 1 and not s['shots'][k].get('break')): g.append([])
+        for w, x in luot(p):   # cùng người nói liền nhau thì đọc một hơi
+            if g[-1] and g[-1][-1][0] == w: g[-1][-1][1].append((k, x))
+            else: g[-1].append((w, [(k, x)]))
     return g
-says = [x for s in F['scenes'] for x in ([('narrator', ' '.join(p for _, p in g), {}) for g in groups(s)] if 'vo' in s else [(l['who'], l['text'], l) for h in s['shots'] for l in h.get('say', [])])]
-async def every(): sem = asyncio.Semaphore(6); return await asyncio.gather(*[tts(t, w, sem) for w, t, _ in says])
+def luot(p):   # "Họ hỏi: [nha1] Vua ở đâu? [ke] Rồi…" → [(narrator, …), (nha1, …), (narrator, …)]; [a+b] = cùng nói
+    q = re.split(r'\[([\w+-]+)\]', p); L = [('narrator', q[0])] + [('narrator' if w == 'ke' else w, x) for w, x in zip(q[1::2], q[2::2])]; return [(w, x.strip()) for w, x in L if x.strip()]
+says = [x for s in F['scenes'] for x in ([(w, ' '.join(p for _, p in P), {}) for g in groups(s) for ws, P in g for w in ws.split('+')] if 'vo' in s else [(l['who'], l['text'], l) for h in s['shots'] for l in h.get('say', [])])]
+async def every(): sem = asyncio.Semaphore(6); return await asyncio.gather(*[tts(t, w, sem) if not vn(w) else asyncio.sleep(0, vid(t, w)) for w, t, _ in says])
+if not MUTE: vieneu([(w, t) for w, t, _ in says])
 ids = ['im'] * len(says) if MUTE else asyncio.run(every())
 nw = lambda s: len([w for w in re.split(r'[\s\-–—/]+', s) if re.search(r'\w', w)])
 def pieces(text, lim):   # cắt phụ đề theo dấu câu rồi theo độ dài
@@ -50,6 +89,7 @@ def pieces(text, lim):   # cắt phụ đề theo dấu câu rồi theo độ d�
         out += q
     return [x for x in out if x]
 R24 = lambda x: round(x * 12) / 12
+def keo(a, f): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', f'atempo={min(2, max(.5, f)):.4f}', '-f', 'f32le', '-'], input=a.astype(np.float32).tobytes(), capture_output=True, check=True).stdout, np.float32).copy()
 def clip(text, i):
     if MUTE: n = nw(text); a = None; W = [[k * .3, .28, w] for k, w in enumerate(re.findall(r'[\w]+', text))]; env = [round(abs(np.sin(k * .9)), 2) for k in range(int(n * .3 * 24) + 1)]
     else:
@@ -64,17 +104,28 @@ t = 0; scenes = []; voices = []; subs = []; i = 0; port = F.get('format', '9:16'
 for si, s in enumerate(F['scenes']):
     c = 0; shots = []; lines = []
     if 'vo' in s:
-        S = s['shots']; T0 = [None] * len(S); T1 = [None] * len(S); gs = {g[0][0]: g for g in groups(s)}; k = 0
+        S = s['shots']; T0 = [None] * len(S); T1 = [None] * len(S); gs = {g[0][1][0][0]: g for g in groups(s)}; k = 0
+        def cat(m, x): T1[m] = R24(x); T0[m + 1] = T1[m]
         while k < len(S):
             T0[k] = c
             if k not in gs: c = R24(c + S[k].get('dur', 1.6)); T1[k] = c; k += 1; continue
-            g = gs[k]; c += S[k].get('pre', .5 if k == 0 else .3); text = ' '.join(p for _, p in g); a, W, env = clip(text, i); i += 1
-            if a is not None: voices.append((t + c, a))
-            end = W[-1][0] + W[-1][1]; lines.append({'who': 'narrator', 't0': c, 't1': c + end, 'env': []}); subtitle(text, W, t + c, 'narrator'); cum = np.cumsum([0] + [max(1, nw(w[2])) for w in W]); q = 0
-            for j, (m, p) in enumerate(g):   # cắt hình ngay trước từ đầu tiên của phần kế
-                q += nw(p)
-                if j < len(g) - 1: x = W[min(len(W) - 1, int(np.searchsorted(cum, q, 'right')) - 1)][0]; T1[m] = R24(c + x - .1); T0[m + 1] = T1[m]
-            m = g[-1][0]; c = R24(max(c + end + S[m].get('post', .5), T0[m] + S[m].get('dur', 1.2))); T1[m] = c; k = m + 1
+            c += S[k].get('pre', .5 if k == 0 else .3); m = k
+            for ri, (ws, P) in enumerate(gs[k]):
+                if ri: c += .38 if 'narrator' in (ws, gs[k][ri - 1][0]) else .45   # nghỉ khi đổi người nói
+                if P[0][0] > m: cat(m, c - .12); m = P[0][0]
+                text = ' '.join(p for _, p in P); W = None; end = 0; L = ws.split('+')
+                for wi, w in enumerate(L):
+                    a, W1, env = clip(text, i); i += 1
+                    if W is None: W = W1; end = W[-1][0] + W[-1][1]
+                    elif a is not None: f = (W1[-1][0] + W1[-1][1]) / end; a = keo(a, f)   # đồng thanh: kéo cho cùng nhịp giọng đầu
+                    if a is not None: voices.append((t + c + wi * .025, a * (1 if len(L) == 1 else 1.25 / len(L) ** .5)))
+                    lines.append({'who': w, 't0': c, 't1': c + end, 'env': [] if w == 'narrator' else env})
+                subtitle(text, W, t + c, L[0]); cum = np.cumsum([0] + [max(1, nw(w[2])) for w in W]); q = 0
+                for j, (mm, p) in enumerate(P):   # cắt hình ngay trước từ đầu tiên của phần kế
+                    q += nw(p)
+                    if j < len(P) - 1: cat(mm, c + W[min(len(W) - 1, int(np.searchsorted(cum, q, 'right')) - 1)][0] - .1); m = P[j + 1][0]
+                c += end
+            c = R24(max(c + S[m].get('post', .5), T0[m] + S[m].get('dur', 1.2))); T1[m] = c; k = m + 1
         shots = [{'t0': a, 't1': b} for a, b in zip(T0, T1)]
     for hi, h in enumerate(s['shots'] if 'vo' not in s else []):
         t0 = c; c += h.get('pre', .55 if hi == 0 else .2)

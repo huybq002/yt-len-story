@@ -10,7 +10,7 @@ Nhập một ý tưởng → AI tra cứu nguồn, viết kịch bản, phân c�
 /lam-phim Chú bé chăn trâu nhặt được chiếc lồng đèn biết nói đêm Trung thu
 ```
 
-hoặc chỉ cần nói "làm phim về …". Muốn khác mặc định thì ghi kèm: "16:9", "90 giây", "giọng nam", "có thoại nhân vật".
+hoặc chỉ cần nói "làm phim về …". Muốn khác mặc định thì ghi kèm: "16:9", "90 giây", "giọng nam", "không thoại, chỉ người kể".
 
 **Từ terminal** (đã cài và đăng nhập Claude Code):
 

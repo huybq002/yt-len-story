@@ -17,7 +17,10 @@ def mus(m, at):
     if isinstance(m, dict): os.path.exists(os.path.join(R, m.get('file', '?'))) or E.append(f'{at}: không có tệp nhạc {m}')
     else: has(m, [*music.MOODS, 'khong'], at)
 mus(F.get('music', 'am-ap'), 'music')
+VNV = 'Adam bựa,Trúc Ly,Thiện Minh,Mai Anh,Hải Đăng,Thùy Dung,Thiền Tâm Đức,Ngọc Huyền,Quang Sơn,Ngọc Trân,Minh Đức,Phạm Tuyên,Thái Sơn,Xuân Vĩnh,Thanh Bình,Ngọc Linh,Đoan Trang,Thục Đoan,Minh Triết,Mỹ Duyên,Quỳnh Anh,Đức Trí,Kim Thanh,Adam,Quốc Tuấn'.split(',')   # giọng có sẵn của VieNeu-TTS
+THE = re.compile(r'\[([^\]]*)\]')
 def vo(v, at):
+    if isinstance(v, dict) and 'vieneu' in v: has(v['vieneu'], VNV, at + '.vieneu'); keys(v, ['vieneu', 'pitch', 'speed'], at); return
     v = v.get('preset') or v.get('name') if isinstance(v, dict) else v
     if not re.match(r'^[a-z]{2,3}-[A-Z]{2}-', v or ''): has(v, VOICE, at)
 vo(F.get('narrator', 'ke-chuyen-nu'), 'narrator')
@@ -63,7 +66,8 @@ for i, s in enumerate(F['scenes']):
         if not h.get('say') and 'dur' not in h and 'vo' not in s: W.append(f'{b}: không có lời và không có "dur" → chỉ dài 1,2 giây')
         n = sum(len(l['text'].split()) for l in h.get('say', [])); n > 36 and W.append(f'{b}: {n} từ trong một cú máy (~{n * .33:.0f} giây), nên cắt thêm cú máy')
     if 'vo' in s:
-        V = s['vo'].split('|')
+        for w in {w for q in THE.findall(s['vo']) for w in q.split('+')}: w == 'ke' or has(w, sorted(on), f'{a}: người nói [{w}]')
+        V = THE.sub(' ', s['vo']).split('|')
         if len(V) != len(s['shots']): E.append(f'{a}: vo có {len(V)} phần (ngăn bằng |) nhưng có {len(s["shots"])} cú máy')
         else:
             for j, q in enumerate(V):
@@ -72,7 +76,7 @@ for i, s in enumerate(F['scenes']):
     z = [h.get('camera', {}).get('size', 'medium') for h in s['shots']]; any(z[k] == z[k + 1] and s['shots'][k].get('camera', {}).get('on') == s['shots'][k + 1].get('camera', {}).get('on') for k in range(len(z) - 1)) and W.append(f'{a}: hai cú máy liền nhau cùng cỡ, cùng chủ thể (dễ giật hình)')
 e, w0 = nguon.kiem(name, [s.get('id') for s in F['scenes']]); E += e; W += w0
 for w in F['cast']: w in used or W.append(f'nhân vật {w} không xuất hiện')
-n = sum(len(l['text'].split()) for s in F['scenes'] for h in s.get('shots', []) for l in h.get('say', [])) + sum(len(s.get('vo', '').replace('|', ' ').split()) for s in F['scenes'])
+n = sum(len(l['text'].split()) for s in F['scenes'] for h in s.get('shots', []) for l in h.get('say', [])) + sum(len(THE.sub(' ', s.get('vo', '')).replace('|', ' ').split()) for s in F['scenes'])
 for x in W: print('⚠️ ', x)
 for x in E: print('❌', x)
 print(f'{"KHÔNG ĐẠT" if E else "ĐẠT"}: {len(F["scenes"])} cảnh, {sum(len(s.get("shots", [])) for s in F["scenes"])} cú máy, {n} từ, ước chừng {n * .33 + 1.2 * len(F["scenes"]) + 3:.0f} giây'); sys.exit(bool(E))

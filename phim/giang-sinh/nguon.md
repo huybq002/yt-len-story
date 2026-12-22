@@ -45,6 +45,8 @@ Bản Phổ Thông còn bản quyền: lời kể diễn lại bằng câu riên
 | Vào nhà, thấy em bé và Ma-ri, cúi lạy, dâng vàng, nhũ hương, một dược | Ma-thi-ơ 2:11 | N4 | đã đọc | dang-le |
 | Được báo mộng, họ về bằng đường khác; gia đình trốn sang Ai Cập | Ma-thi-ơ 2:12-15 | N4 | đã đọc | bỏ: chuyển sang chuyện chạy trốn, trái không khí kết phim |
 | Em-ma-nu-ên nghĩa là Đức Chúa Trời ở cùng chúng ta | Ma-thi-ơ 1:23 | N3 | đã đọc | em-ma-nu-en |
+| Người chăn chiên rủ nhau đến Bết-lê-hem xem việc đã xảy ra | Lu-ca 2:15 | N2, N5 | đã đọc | len-duong |
+| Cậu bé chăn chiên reo "Vinh danh Thiên Chúa": sách chỉ ghi họ ngợi khen, câu nói là thêm vào | Lu-ca 2:20 | N2, N5 | thêm vào | tro-ve |
 | Chỗ trú là chuồng súc vật, có lừa và chiên (suy ra từ máng cỏ) | | N6 | thêm vào | chuong-chien |
 
 ## Dễ kể sai
