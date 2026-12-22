@@ -1,0 +1,9 @@
+{
+  "name": "yt-len-story",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "three": "^0.170.0",
+    "@expo-google-fonts/eb-garamond": "^0.2.3"
+  }
+}

@@ -1,0 +1,77 @@
+# Cú pháp `phim/<slug>/phim.json`
+
+Danh sách tên hợp lệ luôn mới nhất: `node tools/render.mjs catalog` (lưu ở `engine/catalog.json`). `python3 tools/check.py <slug>` bắt mọi tên sai.
+
+## Không gian
+
+Đơn vị: người lớn cao 2.0. `at: [x, z]` — x âm là bên trái khung hình, dương là bên phải; z dương là gần máy quay, âm là xa. Sân diễn tốt nhất: x −1.6…1.6, z −1.5…1. Mọi góc tính bằng độ.
+
+## Phim
+
+| khóa | ý nghĩa |
+|---|---|
+| `title` | tên phim, hiện to 3 giây đầu (`\n` để xuống dòng) |
+| `ending` | chữ kết phim |
+| `format` | `9:16` (mặc định), `16:9`, `1:1`, `4:5` |
+| `narrator` | giọng người kể |
+| `music` | nhạc chung; từng cảnh ghi đè bằng `music` riêng |
+| `musicSeed` | đổi số để ra giai điệu khác |
+| `mix` | `{"music":1,"sfx":1}` chỉnh to nhỏ |
+| `outro` | giây giữ hình kết (2.6) · `tag` hiện tên phim nhỏ ở góc (true) |
+| `y-tuong`, `logline`, `moral` | ghi chú |
+
+**Nhạc** (tự sáng tác bằng máy, không dính bản quyền): `am-ap` `vui` `buon` `hoi-hop` `phep-thuat` `phieu-luu` `ru-ngu` `dan-gian` `tet` `hung-trang` `bi-an` `hai-huoc` `giang-sinh` (Silent Night) `khong`; hoặc tệp riêng `{"file":"phim/<slug>/nhac.mp3"}`.
+
+**Giọng**: `ke-chuyen-nu` `ke-chuyen-nam` `nu` `nam` `be-gai` `be-trai` `ba-cu` `ong-cu` `thu-nho` `thu-lon` `tien` `quai-vat` `thanh-nien`. Chỉnh thêm: `{"preset":"nam","rate":-10,"pitch":-20}` (%, Hz). Ngôn ngữ khác: dùng tên giọng Edge, ví dụ `"en-US-AriaNeural"`.
+
+## `cast` — nhân vật
+
+`"id": {"name", "type", "height", "voice", ...}`; `height` là tỉ lệ (trẻ con 0.7–0.8, người lớn 1).
+
+- **Người** `type:"human"`.
+- **Thú đứng hai chân, mặc áo, cầm được đồ**: `rabbit bear fox cat dog mouse pig tiger wolf lion frog monkey chick owl turtle`.
+- **Thú bốn chân**: `horse cow buffalo deer goat sheep donkey camel`; và `dog cat fox wolf pig bear tiger lion rabbit mouse` khi thêm `"stand": false`.
+- **Chim**: `chicken rooster duck bird crow penguin dove`. **Em bé quấn khăn**: `baby`.
+
+Trang phục (người và thú đứng): `robe` màu áo dài · `outfit:"pants"` + `pants` · `coat` · `sleeve` · `belt` · `sash` · `scarf` · `apron` · `buttons` · `cape` · `gloves` · `shoe` · `trim` · `hat` (`non-la santa gnome beanie crown turban straw wide witch bow flowers`) + `hatColor`, `hatTrim` · `glasses` (true hoặc màu) · `veil` + `band` · `halo` · `wings`.
+Khuôn mặt: `skin` · `hair` + `hairStyle` (`curly short long bun pigtails bald`) · `beard` + `longBeard` · `brow` `cheek` `nose` · `eyes` (màu tròng), `eyeSize`. Thú: `fur` đổi màu lông; thú bốn chân/chim: `color`.
+
+## `scenes` — cảnh
+
+`{"id", "set", "time", "weather", "seed", "music", "actors", "props", "shots", "transition"}`
+
+- `set`: `village countryside meadow hill garden forest snow desert beach sea river mountain clouds underwater moon room stable cave`. `countryside` = làng quê Việt (nhà tranh, tre, lúa). `room` nhận thêm `wall`, `floor`, `curtain`, `bare:true`. `sea`: nhân vật cần đứng trên `boat` (đặt `y` 0.35).
+- `time`: `day dawn sunset dusk night storm`. `weather`: `none dust snow rain leaves petals fireflies bubbles sparkle`.
+- `seed`: đổi số để bố cục cây cối khác đi. `transition:"cut"`: cắt thẳng sang cảnh *này*.
+- `ambient`: tự chọn theo bối cảnh; ghi đè bằng `wind rain fire waves stream birds crickets bubbles drips rumble town` hoặc `[]`.
+- `light`: chỉnh đèn `{"ki":2,"h":1,"f":0.8,"key":"#ffd2a0"}`. `sky`: `["đỉnh","giữa","chân trời"]`.
+
+**`actors`**: `{"who","at":[x,z],"y":0,"do","mood","face","hold","ride","scale"}`
+- `face`: `camera left right left-front right-front away`, id nhân vật/đạo cụ, hoặc số độ.
+- `hold`: tên đạo cụ hoặc `{"type":"flower","color":"#fff","scale":1}`; `"none"` để buông. `ride`: id con thú đang cưỡi.
+
+**`mood`**: `happy joy calm neutral sad cry angry scared surprised sleepy peaceful worried sly`.
+
+**`do`**: `idle talk wave point point-up think pray bow hold carry give cheer jump dance clap cry sad shiver nod shake sit kneel sit-chair sleep lie lie-sleep look-up look-down look-around look-left look-right knock eat drink surprised scared angry hands-hips shrug stretch hug push pull reach dig chop stir sweep read play sing fly swim sneak hide fall spin`; `walk`, `run`, `sneak`, `fly`, `swim` đi kèm `to`. Đang nói mà không có động tác thì tự khoa tay; người nghe tự quay đầu nhìn người nói; miệng mở theo tiếng.
+
+**`props`**: `{"type","at":[x,z],"y","scale","rot","color","id","float"}`
+Cây: `tree`(`fruit`) `pine`(`snow`) `christmas-tree palm bamboo bush stump flower sunflower mushroom pumpkin rice-field`. Trời đất: `rock snow-pile star moon sun cloud rainbow` (trăng, sao, trời: đặt z −10…−16, y 5…9). Nhà: `house`(`roof open lit w h`) `hut tent castle fence well bridge sign grave`. Trong nhà: `table`(`cloth`) `chair bed shelf fireplace rug cradle clock`. Đèn lửa: `campfire lantern lamp-post paper-lantern candle`. Đồ: `chest`(`open`) `gift book letter basket`(`fill`) `bucket pot`(`fill`) `bowl bread cake apple egg carrot fish heart balloon umbrella kite sack stick crook broom axe sword wand fishing-rod flute drum bell boat`(`sail`) `cart snowman manger hay nest coral seaweed`.
+Mặt bàn cao 0.77, mặt ghế 0.44, mặt giường 0.63.
+Tự ghép: `{"type":"build","at":[1,0],"parts":[{"shape":"ball|box|capsule|cone|ring|cylinder|tube|glow|light","size":[..],"color":"#..","at":[x,y,z],"rot":[..rad],"scale":[..],"points":[[x,y,z],..]}]}`.
+
+## `shots` — cú máy
+
+`{"camera","say","act","sfx","dur","pre","post","steps"}`. Độ dài tự tính theo lời; `dur` là tối thiểu (bắt buộc nếu không có lời).
+
+**`camera`**
+- `size`: `epic` (người bé giữa cảnh) `wide` `full` (cả người) `medium` (nửa người) `close` (mặt) `extreme` (mắt).
+- `angle`: `eye low high top dutch ground over` (`over` cần thêm `"over": id` — quay qua vai).
+- `move`: `static push pull pan-left pan-right orbit-left orbit-right rise fall follow zoom-in handheld`.
+- `on`: id, mảng id, đạo cụ có `id`, tọa độ `[[x,z]]`, hoặc `"all"`.
+- Tinh chỉnh: `side` (độ, âm = máy lệch trái), `tilt`, `shift:[x,y]`, `dist` (nhân khoảng cách), `fov`, `blur` (0 = nét hết, 1 = mặc định).
+
+**`say`**: `[{"who":"narrator"|id,"text","mood","wait":giây chờ trước,"gap":giây nghỉ sau,"gain"}]` nói lần lượt.
+
+**`act`**: `[{"who","at":0–1 thời điểm trong cú máy,"do","mood","face","hold","to":[x,z]|id,"in":giây đi,"y"}]`. Trạng thái giữ nguyên sang cú máy sau trong cùng cảnh; sang cảnh mới phải đặt lại.
+
+**`sfx`**: `["knock", {"name":"thunder","at":0.5,"gain":0.8}]` — `knock thunder whoosh pop boing splash thud bell big-bell shimmer magic creak door-slam heartbeat crash chop clap chirp rooster croak meow bark moo baa growl howl neigh hoot quack squeak oink wind-gust coins drum fireworks slide-whistle ding suspense laugh`. Bước chân và tiếng nền tự thêm.

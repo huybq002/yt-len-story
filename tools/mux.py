@@ -1,0 +1,19 @@
+"""Ghép khung hình + phụ đề + âm thanh → phim/<phim>/<phim>.mp4, rồi tự kiểm tra chất lượng. python3 tools/mux.py <phim>"""
+import json, os, re, subprocess, sys
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); n = sys.argv[1]; B = f'build/{n}'; T = json.load(open(B + '/timeline.json')); S = T['scenes']; F = json.load(open(f'phim/{n}/phim.json')); out = f'phim/{n}/{n}.mp4'
+W, H = {'9:16': (1080, 1920), '16:9': (1920, 1080), '1:1': (1080, 1080), '4:5': (1080, 1350)}[F.get('format', '9:16')]
+a = ['ffmpeg', '-v', 'error', '-y']; f = []
+for i, s in enumerate(S):
+    k = round(s['dur'] * 24); d = f"{B}/frames/{s['id']}"; m = [q for q in range(k) if not os.path.exists(f'{d}/{q:05d}.jpg')]
+    if m: sys.exit(f"Cảnh {s['id']} thiếu {len(m)}/{k} khung: chạy lại tools/dung-phim.sh {n}")
+    a += ['-framerate', '24', '-i', d + '/%05d.jpg']; f.append(f'[{i}]trim=end_frame={k},fps=24,format=yuv420p,setsar=1,settb=1/24,setpts=N[v{i}]')
+p = 'v0'
+for i in range(1, len(S)):
+    f.append(f"[{p}][v{i}]xfade=transition=fade:duration={S[i-1]['xf']}:offset={S[i]['start']:.4f}[x{i}]" if S[i - 1]['xf'] else f'[{p}][v{i}]concat=n=2:v=1,settb=1/24,setpts=N[x{i}]'); p = f'x{i}'
+f.append(f"[{p}]scale={W}:{H}:flags=lanczos,hqdn3d=2:2:4:4,fade=in:0:8,fade=out:st={T['total'] - .8:.2f}:d=.8,subtitles={B}/sub.ass:fontsdir=node_modules/@expo-google-fonts/eb-garamond[o]")
+subprocess.run(a + ['-i', B + '/audio.wav', '-filter_complex', ';'.join(f), '-map', '[o]', '-map', f'{len(S)}:a', '-c:v', 'libx264', '-crf', '21', '-maxrate', os.environ.get('MAXRATE', '8M'), '-bufsize', '16M', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-t', str(T['total']), out], check=True)
+r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', out, '-vf', 'scale=270:-2,blackdetect=d=.4:pix_th=.06,freezedetect=n=-60dB:d=1', '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
+d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout); mb = os.path.getsize(out) / 1e6; L = re.findall(r'I:\s+(-?[\d.]+) LUFS', r); P = re.findall(r'Peak:\s+(-?[\d.]+) dBFS', r)
+bad = re.findall(r'black_start.*|freeze_start.*', r); print(f'{out}: {W}x{H}, {d:.1f} giây (dự kiến {T["total"]:.1f}), {mb:.0f} MB, {L[-1]} LUFS, đỉnh {P[-1]} dBFS'); print('Đen/đứng hình:', bad or 'không'); mb > 95 and print('⚠️  Vượt giới hạn 100 MB của GitHub: chạy lại với MAXRATE=5M')
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out, '-vf', f'fps=20/{d:.3f},scale=270:-2,tile={"10x2" if H > W else "5x4"}', '-frames:v', '1', B + '/bang-phim.jpg'])
+print('Bảng hình cuối:', B + '/bang-phim.jpg')

@@ -1,0 +1,20 @@
+{
+ "sets": [ "village", "countryside", "meadow", "hill", "garden", "forest", "snow", "desert", "beach", "sea", "river", "mountain", "clouds", "underwater", "moon", "room", "stable", "cave"
+ ],
+ "times": [ "night", "dusk", "sunset", "dawn", "day", "storm"
+ ],
+ "weather": [ "dust", "snow", "rain", "leaves", "petals", "fireflies", "bubbles", "sparkle", "none"
+ ],
+ "props": [ "tree", "pine", "christmas-tree", "palm", "bamboo", "bush", "stump", "flower", "sunflower", "mushroom", "pumpkin", "rice-field", "rock", "snow-pile", "star", "moon", "sun", "cloud", "rainbow", "house", "hut", "tent", "castle", "fence", "well", "bridge", "sign", "grave", "table", "chair", "bed", "shelf", "fireplace", "rug", "cradle", "clock", "campfire", "lantern", "lamp-post", "paper-lantern", "candle", "chest", "gift", "book", "letter", "basket", "bucket", "pot", "bowl", "bread", "cake", "apple", "egg", "carrot", "fish", "heart", "balloon", "umbrella", "kite", "sack", "stick", "crook", "broom", "axe", "sword", "wand", "fishing-rod", "flute", "drum", "bell", "boat", "cart", "snowman", "manger", "hay", "nest", "coral", "seaweed", "build"
+ ],
+ "actions": [ "idle", "talk", "wave", "point", "point-up", "think", "pray", "bow", "hold", "carry", "give", "cheer", "jump", "dance", "clap", "cry", "sad", "shiver", "nod", "shake", "sit", "kneel", "sit-chair", "sleep", "lie", "lie-sleep", "look-up", "look-down", "look-around", "look-left", "look-right", "knock", "eat", "drink", "surprised", "scared", "angry", "hands-hips", "shrug", "stretch", "hug", "push", "pull", "reach", "dig", "chop", "stir", "sweep", "read", "play", "sing", "fly", "swim", "sneak", "hide", "fall", "spin"
+ ],
+ "actors": [ "human", "rabbit", "bear", "fox", "cat", "dog", "mouse", "pig", "tiger", "wolf", "lion", "frog", "monkey", "chick", "owl", "turtle", "horse", "cow", "buffalo", "deer", "goat", "chicken", "rooster", "duck", "bird", "crow", "penguin", "dove", "sheep", "donkey", "camel", "baby"
+ ],
+ "sizes": [ "epic", "wide", "full", "medium", "close", "extreme"
+ ],
+ "angles": [ "eye", "low", "high", "top", "dutch", "over", "ground"
+ ],
+ "moves": [ "static", "push", "pull", "pan-left", "pan-right", "orbit-left", "orbit-right", "rise", "fall", "follow", "zoom-in", "handheld"
+ ]
+}

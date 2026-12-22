@@ -1,0 +1,46 @@
+# yt-len-story
+
+Nhập một ý tưởng → AI viết kịch bản, phân cảnh, góc máy, nhân vật, lời thoại → dựng ra phim hoạt hình **len chọc stop-motion** có giọng đọc, nhạc, tiếng động và phụ đề.
+
+## Dùng
+
+**Trong Claude Code** (web hoặc máy của bạn), mở repo này rồi gõ:
+
+```
+/lam-phim Chú bé chăn trâu nhặt được chiếc lồng đèn biết nói đêm Trung thu
+```
+
+hoặc chỉ cần nói "làm phim về …". Muốn khác mặc định thì ghi kèm: "16:9", "90 giây", "giọng nam", "không người kể".
+
+**Từ terminal** (đã cài và đăng nhập Claude Code):
+
+```bash
+bash tao-phim.sh "Chú bé chăn trâu nhặt được chiếc lồng đèn biết nói"
+```
+
+Kết quả nằm ở `phim/<tên>/`: `kich-ban.md` (kịch bản), `phim.json` (bản chỉ đạo máy đọc được), `<tên>.mp4`.
+
+## Tự sửa rồi dựng lại
+
+```bash
+bash tools/setup.sh                 # cài đồ, chạy 1 lần
+bash tools/xem-thu.sh <tên>         # mỗi cú máy 1 ảnh, vài phút
+bash tools/dung-phim.sh <tên>       # phim 1080p; thêm 540 để ra bản nháp nhanh
+```
+
+Đổi một câu thoại hay một góc máy trong `phim.json` thì chỉ những cảnh bị ảnh hưởng được dựng lại. Cú pháp: [docs/ngon-ngu-phim.md](docs/ngon-ngu-phim.md).
+
+## Có sẵn
+
+18 bối cảnh · 6 thời điểm trong ngày · 8 kiểu thời tiết · hơn 35 loài nhân vật · hơn 80 đạo cụ · hơn 50 động tác · 13 nét mặt · 6 cỡ cảnh × 7 góc × 12 chuyển động máy · 13 giọng · 13 kiểu nhạc tự phối · hơn 40 tiếng động.
+
+## Thời gian và giới hạn
+
+- Máy không có GPU: khoảng 1,2–1,5 giây mỗi khung hình 1080p, phim 1 phút mất chừng 30–45 phút. Có GPU: đặt `GPU=1` trước lệnh dựng.
+- Giọng đọc lấy từ dịch vụ giọng nói Microsoft Edge nên cần mạng. Tiếng Việt chỉ có 2 giọng gốc, các vai khác là hai giọng đó chỉnh cao độ và tốc độ. Dịch vụ này không có cam kết bản quyền thương mại rõ ràng: kiểm tra điều khoản trước khi bật kiếm tiền, hoặc thay bằng giọng bạn thu.
+- Nhạc và tiếng động do máy tạo; tiếng thú là mô phỏng đơn giản.
+- MP4 trên 100 MB không push lên GitHub được (phim 1 phút thường 40–70 MB).
+
+## Phim mẫu
+
+`phim/tho-bong-so-bong-toi`: chú thỏ sợ bóng tối phải vào rừng đêm cứu chim non.

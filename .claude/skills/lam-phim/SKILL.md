@@ -1,0 +1,47 @@
+---
+name: lam-phim
+description: Làm phim hoạt hình len chọc (needle-felt stop-motion) hoàn chỉnh chỉ từ một ý tưởng. Dùng khi người dùng đưa ý tưởng truyện/video, hoặc nói "làm phim", "tạo video", "kể chuyện", "/lam-phim ...". Tự viết ý tưởng chi tiết, kịch bản, phân cảnh, góc máy, nhân vật, lời thoại, rồi dựng ra MP4, commit và push.
+---
+
+# Từ ý tưởng đến phim
+
+Đầu vào: `$ARGUMENTS` (một câu ý tưởng, có thể kèm độ dài, tỉ lệ khung, giọng). Đầu ra: `phim/<slug>/<slug>.mp4` + `phim.json` + `kich-ban.md`, đã commit và push.
+Người dùng chỉ đưa ý tưởng: **tự quyết mọi thứ còn lại, không hỏi lại**. Thiếu thông tin thì chọn mặc định: 9:16, 45–75 giây, tiếng Việt, người kể nữ. Chỉ hỏi khi ý tưởng không thể hiểu được.
+
+## Các bước
+
+1. **Chuẩn bị**: `bash tools/setup.sh`. Đọc `docs/ngon-ngu-phim.md` (toàn bộ khóa của `phim.json`) và `phim/tho-bong-so-bong-toi/phim.json` (mẫu).
+2. **Viết `phim/<slug>/kich-ban.md`** (slug không dấu, gạch nối), gồm:
+   - Ý tưởng một câu; nhân vật chính *muốn gì*, *vướng gì*, *thay đổi thế nào*; thông điệp.
+   - Hồ sơ nhân vật: ngoại hình (màu áo riêng, 1 món nhận diện), tính cách, kiểu nói, giọng.
+   - Bảng phân cảnh: cảnh · bối cảnh/giờ/thời tiết · chuyện xảy ra · từng cú máy (cỡ, góc, chuyển động, lý do) · lời thoại · âm thanh.
+3. **Viết `phim/<slug>/phim.json`** từ kịch bản đó.
+4. **Kiểm tra**: `python3 tools/check.py <slug>`. Sửa hết ❌; đọc từng ⚠️ và sửa nếu đúng là lỗi.
+5. **Xem thử**: `bash tools/xem-thu.sh <slug>` rồi **mở `build/<slug>/bang-xem.jpg` ra xem bằng mắt** (nếu công cụ đọc ảnh chặn thư mục `build/`, chép ảnh ra chỗ khác). Tự soi từng ô: thấy rõ mặt người nói? ai bị che, bị cắt đầu, đứng chồng nhau, lơ lửng, lún đất? hành động có kể được chuyện nếu tắt tiếng? Sửa JSON, xem lại đúng cảnh đó: `bash tools/xem-thu.sh <slug> 360 <id-cảnh>`. Xem động tác theo thời gian: `U=.1,.5,.9 SHOT=2 node tools/render.mjs still <slug> 360 <id-cảnh>`.
+6. **Dựng**: `bash tools/dung-phim.sh <slug>` — chạy nền. Không có GPU: khoảng 1,2–1,5 giây mỗi khung ở 1080p, tức chừng 30–45 phút cho phim 1 phút. Bị ngắt thì chạy lại đúng lệnh đó, khung đã có được giữ. Bản nháp nhanh: thêm `540`.
+7. **Kiểm tra bản cuối**: đọc báo cáo của `mux.py` (thời lượng, −14 LUFS, không đen/đứng hình, < 100 MB) và xem `build/<slug>/bang-phim.jpg`. Nói thật với người dùng phần nào chưa kiểm tra được (ví dụ không nghe được âm thanh).
+8. **Giao**: gửi MP4 cho người dùng; `git add phim/<slug>`, commit, push lên nhánh đang làm việc. Kèm 1 tiêu đề, mô tả ngắn và hashtag để đăng.
+
+## Luật kể chuyện
+
+- **3 giây đầu phải có móc**: một nỗi sợ, một câu hỏi, một chuyện lạ. Không mở bằng "Ngày xửa ngày xưa" rồi tả cảnh.
+- Cấu trúc 45–75 giây: móc (1 cảnh) → rắc rối (1) → thử/thất bại hoặc gặp người giúp (1–2) → cao trào (1) → kết có dư vị (1). 5–8 cảnh, mỗi cảnh 1–3 cú máy, mỗi cú máy 3–6 giây.
+- **Để nhân vật nói**. Người kể chỉ nối chuyện và chốt ý; đừng kể lại điều hình đã cho thấy. Khoảng 2/3 số câu nên là thoại.
+- Câu ngắn dưới 14 từ, đúng cách nói của nhân vật (bé gọi "cháu", cụ xưng "ta/bác"). Khoảng 2,2 từ mỗi giây: phim 60 giây ≈ 110–130 từ.
+- Thông điệp nằm trong hành động; nếu nói ra thì đúng một câu ở cuối.
+- Truyện dân gian, lịch sử, tôn giáo: giữ đúng chi tiết gốc; không chắc thì tra cứu. Không dùng nhân vật, bài hát có bản quyền hay giọng/hình người thật.
+
+## Luật quay
+
+- Mở cảnh bằng `wide`/`epic` để biết đang ở đâu, rồi vào `medium`/`close` khi có cảm xúc. Hai cú máy liền nhau phải khác cỡ ít nhất một bậc.
+- Ai nói thì máy ở người đó; hai người đối đáp nhanh thì `full` cả hai. Phản ứng của người nghe thường đắt hơn người nói.
+- Góc máy có lý do: `low` = oai vệ/kỳ vĩ, `high` = nhỏ bé/cô đơn, `dutch` = bất an, `over` = đối thoại, `top` = bố cục.
+- `push` khi cảm xúc dâng, `pull` khi kết, `follow` khi đi, `handheld` khi sợ/gấp, `orbit` cho khoảnh khắc trọng đại. Mỗi phim dùng 3–5 kiểu.
+- Khung dọc rất hẹp: hai người cách nhau 1.2–1.5, ba người thì so le chiều sâu. Đồ trang trí đặt `x` ngoài ±1.4 hoặc `z` dưới −1.
+- Mỗi cú máy có ít nhất một thay đổi nhìn thấy được: một động tác, một đổi nét mặt, một bước đi.
+- Đổi giờ, thời tiết, màu giữa các cảnh để phim không đơn điệu; nhân vật giữ nguyên trang phục để dễ nhận.
+- `transition: "cut"` khi nối tiếp cùng nơi; để mặc định (hòa hình) khi đổi nơi/giờ.
+
+## Khi thiếu đồ
+
+Đạo cụ chưa có: ghép bằng `{"type":"build","parts":[...]}` ngay trong JSON. Cần nhân vật/bối cảnh/động tác mới dùng lại nhiều lần: thêm hàm vào `engine/{cast,sets,props,actions}.js` theo đúng kiểu sẵn có, chạy `node tools/render.mjs catalog` để cập nhật danh mục, rồi ghi vào `docs/ngon-ngu-phim.md`.
