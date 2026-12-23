@@ -17,3 +17,4 @@ d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=dur
 bad = re.findall(r'black_start.*|freeze_start.*', r); print(f'{out}: {W}x{H}, {d:.1f} giây (dự kiến {T["total"]:.1f}), {mb:.0f} MB, {L[-1]} LUFS, đỉnh {P[-1]} dBFS'); print('Đen/đứng hình:', bad or 'không'); float(P[-1]) > -.5 and print('⚠️  Đỉnh âm thanh quá cao, có thể rè khi phát'); mb > 95 and print('⚠️  Vượt giới hạn 100 MB của GitHub: chạy lại với MAXRATE=5M')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out, '-vf', f'fps=20/{d:.3f},scale=270:-2,tile={"10x2" if H > W else "5x4"}', '-frames:v', '1', B + '/bang-phim.jpg'])
 print('Bảng hình cuối:', B + '/bang-phim.jpg')
+sys.path.insert(0, 'tools'); import duyet; open(B + '/xong.txt', 'w').write(duyet.ban(n))   # tools/buoc.py biết bản này đã dựng

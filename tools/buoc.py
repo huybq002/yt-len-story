@@ -1,7 +1,7 @@
 """Đang ở bước nào, làm gì tiếp: python3 tools/buoc.py <phim>. Chạy sau MỖI bước, làm đúng việc nó báo."""
 import json, os, re, subprocess, sys
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); n = sys.argv[1]; P = f'phim/{n}'; B = f'build/{n}'
-sys.path.insert(0, 'tools'); import dao_dien, duyet, nguon
+sys.path.insert(0, 'tools'); import dao_dien, duyet, nguon; from duyet import ban
 co = os.path.exists; T = lambda p: os.path.getmtime(p) if co(p) else 0
 def tiep(k, viec, *lenh): print(f'BƯỚC {k}/9: {viec}'); [print('   ' + l) for l in lenh]; sys.exit()
 if not co(f'{P}/nguon.md'): tiep(1, 'research', f'python3 tools/nguon.py {n} --mau', 'rồi tra nguồn và điền (SKILL mục "Luật research")')
@@ -16,6 +16,6 @@ thoai = any(dao_dien.noi(s) and any(dao_dien.noi(s)) for s in F['scenes']); loi 
 if thoai and not (co(f'{B}/nghe.txt') and open(f'{B}/nghe.txt').readline().strip() == h): tiep(6, 'cho máy nghe lại lời thoại, sửa câu NGHỜ', f'bash .claude/skills/phim-kinh-thanh/scripts/nghe-lai.sh {n}')
 E = duyet.kiem(n)
 if E: [print('  -', e) for e in E[:8]]; tiep(7, f'soi hình và duyệt ({len(E)} mục còn lại)', f'bash tools/soi.sh {n}', f'mở từng ảnh {B}/soi/<cảnh>.jpg, điền {P}/duyet.md, kiểm bằng: python3 tools/duyet.py {n}')
-mp4 = f'{P}/{n}.mp4'; khac = T(mp4) < T(j) or T(mp4) < T(f'{B}/timeline.json')
+mp4 = f'{P}/{n}.mp4'; khac = not co(mp4) or (open(f'{B}/xong.txt').read() != ban(n) if co(f'{B}/xong.txt') else T(mp4) < T(j))
 if khac: tiep(8, 'dựng bản đầy đủ (chạy nền)', f'bash tools/dung-phim.sh {n}', 'phim gần 3 phút: thêm MAXRATE=3800k ở đầu lệnh')
 tiep(9, 'kiểm bản cuối rồi giao', f'mở {B}/bang-phim.jpg, làm mục "Soi trước khi giao" trong docs/luat-tu-gop-y.md', f'gửi {mp4}, commit, push')

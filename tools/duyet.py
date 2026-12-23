@@ -25,6 +25,8 @@ def kiem(n):
             if not v.startswith('đạt'): E.append(f'{i}: "{c}" = "{v or "trống"}"')
         if w and not re.match(r'chấp nhận:\s*\S+\s+\S+', r[8]): E.append(f'{i}: máy còn cảnh báo "{w}" (sửa, hoặc ghi "chấp nhận: lý do")')
     return E
+def ban(n):   # dấu của nội dung phim: cảnh, nhân vật, mốc tiếng. mux.py ghi lại khi ghép xong
+    F = json.load(open(f'{R}/phim/{n}/phim.json')); return hashlib.md5(json.dumps([F['cast'], F['scenes'], F.get('narrator'), F.get('music'), F.get('mix'), json.load(open(f'{R}/build/{n}/timeline.json'))], sort_keys=True).encode()).hexdigest()
 if __name__ == '__main__':
     n = sys.argv[1]; F = json.load(open(f'{R}/phim/{n}/phim.json'))
     if '--mau' in sys.argv:
