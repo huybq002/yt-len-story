@@ -14,13 +14,13 @@ Các dòng "dễ kể sai" đã đối chiếu với World English Bible (bible-
 | Đa-vít và Gô-li-át | 1 Sa-mu-ên 17 | hill, countryside | cậu bé nhặt đá, đứng trước bóng người khổng lồ |
 | Đa-ni-ên trong hang sư tử | Đa-ni-ên 6 | cave, room | sáng sớm, vua chạy đến gọi tên |
 | Giô-na | Giô-na 1–4 | sea, underwater, beach | im lặng trong bụng cá |
-| Giáng sinh | Lu-ca 1–2; Ma-thi-ơ 1–2 | đã có `phim/giang-sinh` | máng cỏ |
+| Giáng sinh | Lu-ca 1–2; Mát-thêu 1–2 | đã có `phim/giang-sinh` | máng cỏ |
 | Người Sa-ma-ri nhân lành | Lu-ca 10:25-37 | mountain (`bare`, `path`), room, doorway | người lạ dừng lại; mẫu: `phim/nguoi-sa-ma-ri` |
 | Con chiên lạc | Lu-ca 15:1-7 | hill, mountain (`bare:true`) | vác chiên trên vai (`hold:"lamb"`); mẫu: `phim/con-chien-lac` |
 | Người con trở về | Lu-ca 15:11-32 | village, countryside | người cha chạy ra |
 | Bão yên trên biển hồ | Mác 4:35-41 | sea (time `storm`) | biển lặng đột ngột |
-| Năm cái bánh hai con cá | Giăng 6:1-15 và ba sách kia | meadow, hill | cậu bé đưa giỏ |
-| Phục sinh | Ma-thi-ơ 28; Mác 16; Lu-ca 24; Giăng 20 | garden, cave | mộ trống lúc rạng sáng |
+| Năm cái bánh hai con cá | Gio-an 6:1-15 và ba sách kia | meadow, hill | cậu bé đưa giỏ |
+| Phục sinh | Mát-thêu 28; Mác 16; Lu-ca 24; Gio-an 20 | garden, cave | mộ trống lúc rạng sáng |
 
 ## Dễ kể sai
 
@@ -30,10 +30,10 @@ Các dòng "dễ kể sai" đã đối chiếu với World English Bible (bible-
 - **Đa-vít**: nhặt năm hòn đá, chỉ ném một hòn (1 Sa-mu-ên 17:40, 49).
 - **Giô-na**: "cá lớn", không nói cá voi; ba ngày ba đêm (1:17).
 - **Đa-ni-ên**: chính vua thức trắng đêm, sáng sớm vội đến hang (6:18-20).
-- **Người Sa-ma-ri**: đây là dụ ngôn Chúa Giê-xu kể, không phải tin có thật; hai người bỏ đi là thầy tế lễ và người Lê-vi; ông trả hai đồng cho chủ quán (Lu-ca 10:30-35).
+- **Người Sa-ma-ri**: đây là dụ ngôn Chúa Giê-su kể, không phải tin có thật; hai người bỏ đi là thầy tế lễ và người Lê-vi; ông trả hai đồng cho chủ quán (Lu-ca 10:30-35).
 - **Con chiên lạc**: một trong một trăm con (Lu-ca 15:4).
 - **Người con trở về**: người cha chạy ra lúc con còn ở xa, trước khi con kịp xin lỗi (15:20-21). Phần người anh hay bị bỏ quên (15:25-32).
-- **Bão biển**: Chúa Giê-xu đang ngủ trên gối ở đuôi thuyền (Mác 4:38).
-- **Năm bánh hai cá**: chỉ Giăng nhắc cậu bé; bánh lúa mạch; con số năm nghìn là đàn ông (Giăng 6:9-10).
+- **Bão biển**: Chúa Giê-su đang ngủ trên gối ở đuôi thuyền (Mác 4:38).
+- **Năm bánh hai cá**: chỉ Gio-an nhắc cậu bé; bánh lúa mạch; con số năm nghìn là đàn ông (Gio-an 6:9-10).
 - **Phục sinh**: bốn sách kể khác nhau về ai đến mộ và thấy mấy thiên sứ. Chọn một sách làm xương sống và ghi rõ, đừng trộn mà không nói.
 - **Giáng sinh**: không có chủ quán trọ, không nói Ma-ri cưỡi lừa, không nói ba vua; bản văn ghi các nhà thông thái gặp con trẻ trong nhà (phim của người dùng vẫn đặt ở chuồng cho liền cảnh, lời kể nói "đến nơi"). Xem `phim/giang-sinh/nguon.md`.

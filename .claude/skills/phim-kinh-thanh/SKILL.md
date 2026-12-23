@@ -1,6 +1,6 @@
 ---
 name: phim-kinh-thanh
-description: Làm phim hoạt hình búp bê len kể truyện Kinh Thánh (Giáng sinh, Phục sinh, Nô-ê, Đa-vít, Giô-na, dụ ngôn, các thánh…) hoàn chỉnh từ một ý tưởng, đúng theo bản văn, có người kể chuyện và giọng nhân vật VieNeu. Dùng ngay khi ý tưởng phim/video/Shorts/TikTok có liên quan đến Kinh Thánh, Chúa Giê-xu/Giêsu, Đức Mẹ, thiên sứ, Tin Mừng, giáo lý thiếu nhi, trường Chúa nhật, lễ Giáng sinh hay Phục sinh, kể cả khi người dùng chỉ nói "làm video như phim Giáng sinh". Truyện không liên quan Kinh Thánh thì dùng lam-phim.
+description: Làm phim hoạt hình búp bê len kể truyện Kinh Thánh (Giáng sinh, Phục sinh, Nô-ê, Đa-vít, Giô-na, dụ ngôn, các thánh…) hoàn chỉnh từ một ý tưởng, đúng theo bản văn, có người kể chuyện và giọng nhân vật VieNeu. Dùng ngay khi ý tưởng phim/video/Shorts/TikTok có liên quan đến Kinh Thánh, Chúa Giê-su/Giêsu, Đức Mẹ, thiên sứ, Tin Mừng, giáo lý thiếu nhi, trường Chúa nhật, lễ Giáng sinh hay Phục sinh, kể cả khi người dùng chỉ nói "làm video như phim Giáng sinh". Truyện không liên quan Kinh Thánh thì dùng lam-phim.
 ---
 
 # Phim truyện Kinh Thánh bằng búp bê len
@@ -19,13 +19,14 @@ Mẫu đã hoàn chỉnh của thể loại: `phim/giang-sinh/` (nguồn, kịch
 | Chữ | không tên phim, không phụ đề | hình sạch; chỉ bật `"chu": true` khi được yêu cầu |
 | Tiếng | một người kể (nữ) + nhân vật nói lời mình bằng VieNeu | |
 | Cảnh | 12–19 cảnh, 2–4 cú máy một cảnh | |
-| Tên riêng | cách viết Tin Lành: Giê-xu, Ma-ri, Giô-sép | người dùng nói theo Công giáo (Giêsu, Maria, Giuse) thì đổi cả phim, không trộn hai cách |
+| Kể chi tiết | kể trọn câu chuyện, không tóm ý chính: chuyện xảy ra trước và sau, nơi chốn, thời điểm, từng nhân vật, lời đối đáp, phong tục cần biết; Chúa Giê-su đi đâu thì Nhóm Mười Hai theo đó | luật của người dùng. Đọc cả đoạn liền trước, liền sau và các sách song song; mỗi dữ kiện thêm vào có một dòng trong `nguon.md` |
+| Tên riêng | **phiên âm Công giáo Việt Nam**: Giê-su, Ma-ri-a, Giu-se, Bê-lem, Na-da-rét, Gáp-ri-en, Hê-rô-đê, Giê-ri-khô, Gia-kêu, Gio-an, Mát-thêu, Mác-cô, Chúa Thánh Thần | luật của người dùng; tên chưa có ở đây thì tra https://ktcgkpv.org/bible/names-transliteration (riêng Gia-kêu viết theo người dùng, bảng ghi Da-kêu) |
 
 ## 1. Tra bản văn
 
 Người xem thể loại này thuộc truyện; thiếu hay sai một chi tiết là họ nhận ra ngay. Đây là lỗi đã từng bị chê ở phim đầu tiên.
 
-1. Xác định **mọi đoạn** kể chuyện đó, kể cả bản song song (Giáng sinh nằm ở cả Lu-ca lẫn Ma-thi-ơ, mỗi sách kể một nửa). Đọc trọn đoạn, thêm vài câu trước và sau.
+1. Xác định **mọi đoạn** kể chuyện đó, kể cả bản song song (Giáng sinh nằm ở cả Lu-ca lẫn Mát-thêu, mỗi sách kể một nửa). Đọc trọn đoạn, thêm vài câu trước và sau.
 2. Đọc ít nhất hai bản dịch:
    - Tiếng Việt: `https://www.biblegateway.com/passage/?search=Luke+2%3A1-20&version=VIET` (Bản Phổ Thông).
    - Tiếng Anh, tải được bằng lệnh: `curl -s "https://bible-api.com/luke%202:1-20"` (World English Bible, không bản quyền). Sách có số thì cách ra: `1%20samuel%2017:40`. Gọi dồn dập sẽ bị chặn, để cách nhau 2 giây.
@@ -38,7 +39,7 @@ Bản dịch tiếng Việt hiện đại còn bản quyền: diễn lại bằn
 
 - **Người kể** lo việc xảy ra, thời gian, nơi chốn. **Nhân vật** chỉ nói câu mà bản văn cho họ nói, rút ngắn, giữ ý. Câu tự nghĩ ra ghi "thêm vào" trong `nguon.md`.
 - Bản văn không ghi lời thì để im lặng và diễn bằng mặt (Giô-sép không có câu nói nào trong Kinh Thánh).
-- Lời của Thiên Chúa hay Chúa Giê-xu: chỉ câu có trong bản văn, đừng biến tấu cho vui.
+- Lời của Thiên Chúa hay Chúa Giê-su: chỉ câu có trong bản văn, đừng biến tấu cho vui.
 - 90 giây ≈ 200 từ, 175 giây ≈ 410 từ, tính cả lời thoại. Chạy `python3 tools/audio.py <slug>` để biết độ dài thật rồi mới chỉnh cú máy.
 - Câu kết: một ý lấy từ chính bản văn (phim Giáng sinh kết bằng nghĩa của tên Em-ma-nu-ên), không giảng thêm.
 - Cảnh bạo lực (thập giá, Gô-li-át, bầy sư tử): kể bằng bóng, bầu trời, nét mặt người chứng kiến. Người xem gồm trẻ nhỏ, và búp bê bị thương trông rất nặng nề.
@@ -47,7 +48,7 @@ Bản dịch tiếng Việt hiện đại còn bản quyền: diễn lại bằn
 
 Lấy sẵn từ `assets/nhan-vat.json` (chép khối cần dùng vào `cast`). Đây là dàn đã dựng thành phim; dùng lại để Ma-ri của phim này trông giống Ma-ri của phim khác.
 
-`maria`/`maria0` (đang mang thai), `giuse`, `be`, `thiensu`, `ts2`–`ts5` (thiên sứ nhỏ), `muc1`–`muc3` (người chăn chiên: cao, già, cậu bé), `nha1`–`nha3` (nhà thông thái), `herot` (vua), `sugia` (sứ giả), `lua`, `cuu1`, `cuu2`, `lacda`, `giesu` (Chúa Giê-xu người lớn), `thayluat`, `nguoinghe`, `nan` và `nan_bang` (người bị nạn, trước và sau khi băng), `cuop1`, `cuop2`, `thayte`, `levi`, `sama`, `chuquan`.
+`maria`/`maria0` (đang mang thai), `giuse`, `be`, `thiensu`, `ts2`–`ts5` (thiên sứ nhỏ), `muc1`–`muc3` (người chăn chiên: cao, già, cậu bé), `nha1`–`nha3` (nhà thông thái), `herot` (vua), `sugia` (sứ giả), `lua`, `cuu1`, `cuu2`, `lacda`, `giesu` (Chúa Giê-su người lớn), `thayluat`, `nguoinghe`, `nan` và `nan_bang` (người bị nạn, trước và sau khi băng), `cuop1`, `cuop2`, `thayte`, `levi`, `sama`, `chuquan`.
 
 Người chăn vác chiên: `"hold": "lamb"` (chiên vắt qua hai vai), đừng tự ghép bằng `build`; người đứng cạnh cách ít nhất 1.5 vì đầu chiên ló ra; cú `medium` đặt `"dist": 1.42` để không cắt mất đầu chiên.
 
@@ -60,7 +61,7 @@ Giọng VieNeu đã thử với tên Kinh Thánh:
 | thiên sứ, vai uy nghi | Thiền Tâm Đức | 1 (vốn đã chậm) |
 | Đức Maria (người dùng đã nghe và chọn, giữ cho mọi phim) | Mỹ Duyên | .88 |
 | phụ nữ khác | Trúc Ly, Quỳnh Anh, Ngọc Linh | .86 |
-| Chúa Giê-xu (người dùng đã nghe và chọn, giữ cho mọi phim) | Đức Trí | .9 |
+| Chúa Giê-su (người dùng đã nghe và chọn, giữ cho mọi phim) | Đức Trí | .9 |
 | đàn ông | Quốc Tuấn | .92 |
 | ông già | Phạm Tuyên, pitch −1.5 | .93 |
 | cậu bé | Đoan Trang, pitch +3 | .92 |
@@ -79,7 +80,7 @@ Công cụ này cho máy chép lời từng câu thoại rồi so với kịch b
 ## 4. Hình
 
 - Đọc bảng "Truyện và bối cảnh" trong `references/de-ke-sai.md` để chọn `set`.
-- Khung cảnh liền mạch: chuồng lúc sắp sinh, lúc sinh, người chăn chiên đến và lúc các nhà thông thái dâng lễ là **cùng một chuồng** (`stable`, cùng `seed`). Ma-thi-ơ 2:11 ghi là "nhà", nhưng người dùng muốn liền một nơi như hang đá quen thuộc; lời kể chỉ nói "đến nơi", và ghi "thêm vào" trong `nguon.md`.
+- Khung cảnh liền mạch: chuồng lúc sắp sinh, lúc sinh, người chăn chiên đến và lúc các nhà thông thái dâng lễ là **cùng một chuồng** (`stable`, cùng `seed`). Mát-thêu 2:11 ghi là "nhà", nhưng người dùng muốn liền một nơi như hang đá quen thuộc; lời kể chỉ nói "đến nơi", và ghi "thêm vào" trong `nguon.md`.
 - Thiên sứ hiện ra: `weather: "sparkle"`, đạo cụ `glory`, cú trước để `hush`. Người thấy thiên sứ phải **sợ trước, mừng sau**, đúng như bản văn.
 - Khăn trùm che mặt khi xoay quá 45°: người đội khăn quay về phía máy nhiều hơn người đối diện.
 - Ai đang nói thì cú máy phải thấy miệng người đó. Thiên sứ nói trong mơ mà cú máy ở mặt người ngủ thì giữ mắt nhắm đến hết lời, rồi mới đổi nét mặt bằng `at`.

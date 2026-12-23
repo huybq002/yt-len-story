@@ -83,6 +83,10 @@ for w in {w for s in F['scenes'] for q in THE.findall(s.get('vo', '')) for w in 
     v = F['cast'][w].get('voice'); v or W.append(f'nhân vật {w} có lời thoại mà chưa chọn giọng'); GV.setdefault(json.dumps(v, sort_keys=True, ensure_ascii=False), []).append(w)
 for v, L in GV.items(): v != 'null' and len(L) > 1 and W.append(f'{", ".join(sorted(L))} dùng chung một giọng')
 if not E: e, w0 = dao_dien.kiem(F); E += e; W += w0
+TL = {'Giê-xu': 'Giê-su', 'Xa-chê': 'Gia-kêu', 'Giê-ri-cô': 'Giê-ri-khô', 'Giô-sép': 'Giu-se', 'Bết-lê-hem': 'Bê-lem', 'Na-xa-rét': 'Na-da-rét', 'Gáp-ri-ên': 'Gáp-ri-en', 'Em-ma-nu-ên': 'Em-ma-nu-en', 'Au-gút-tơ': 'Au-gút-tô', 'Hê-rốt': 'Hê-rô-đê', 'Ma-thi-ơ': 'Mát-thêu', 'Giăng': 'Gio-an', 'Thánh Linh': 'Thánh Thần', r'(?<![\w-])Ma-ri(?![\w-])': 'Ma-ri-a'}
+for chu in [F.get('title', ''), *[str(q.get('vo', '')) for q in F.get('scenes', [])]]:
+    for a, b in TL.items():
+        if re.search(a, chu): E.append(f'tên phải viết theo Công giáo: "{b}" (đang viết kiểu khác trong: {chu[:40]}…)')
 os.path.exists(f'{R}/phim/{name}/kich-ban.md') or E.append(f'thiếu phim/{name}/kich-ban.md: viết kịch bản trước (mẫu: python3 tools/mau.py kich-ban {name})')
 e, w0 = nguon.kiem(name, [s.get('id') for s in F['scenes']]); E += e; W += w0
 for w in F['cast']: w in used or W.append(f'nhân vật {w} không xuất hiện')
