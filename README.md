@@ -56,4 +56,5 @@ Quy trình không dựa vào model mạnh: hình, giọng, nhạc do máy dựng
 
 - `phim/tho-bong-so-bong-toi`: chú thỏ sợ bóng tối phải vào rừng đêm cứu chim non.
 - `phim/giang-sinh`: Chúa giáng sinh theo Lu-ca và Ma-thi-ơ.
+- `phim/nguoi-sa-ma-ri`: người Sa-ma-ri nhân lành theo Lu-ca 10:25-37.
 - `phim/con-chien-lac`: dụ ngôn con chiên lạc theo Lu-ca 15:1-7.

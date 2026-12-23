@@ -44,6 +44,14 @@ Nét mặt phải **đổi trong lúc máy đang quay**: đầu cú máy một `
 | có thú lớn (lừa, ngựa, bò, lạc đà) | thú cách người **từ 1.5**, ví dụ (−1.75, −0.45) với người ở (0, 0.2) | 30 | `full`; cảnh đông thì để thú ngoài khung |
 | thú nhỏ | trước và chếch bên, (1.6, 0.5) | xoay vào giữa | không chắn mặt, không chắn em bé |
 
+**Người nằm** (`lie`, `lie-sleep`): `at` là chỗ bàn chân, đầu vươn ra chừng 1,4 về phía ngược hướng `face`. `face: 70` = đầu bên trái, `-70` = đầu bên phải; `face: 0` chỉ thấy đế giày. Cận mặt người nằm dùng `"angle": "top"`. Trên giường: giường `rot` bằng `face`, người `y` 0.34.
+
+**Cưỡi lừa**: xoay lừa 60–65°, người cưỡi `face` 14, để tai lừa không che mặt; đi xa thì quay từ sau lưng (`face: 180`).
+
+**Người đi ngang qua, tránh đi**: đường chạy dọc khung (`path:true`), người đi từ xa về phía máy để luôn thấy mặt.
+
+Người quay nghiêng để nói với nhau thì cú cận dời máy theo (`side` cùng phía mắt nhìn, chừng 25) để thấy đủ hai mắt.
+
 Gậy, chổi, đồ dài cầm tay chắn ngang mắt ở cú `close`/`medium`: đặt `"hold":"none"` cho cú đó.
 
 Cú cận một người trong cảnh đông: `place` người khác ra (3.4, −3) với `"snap": true`, cú sau đặt lại.

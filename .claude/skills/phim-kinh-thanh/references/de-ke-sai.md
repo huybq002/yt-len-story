@@ -15,7 +15,7 @@ Các dòng "dễ kể sai" đã đối chiếu với World English Bible (bible-
 | Đa-ni-ên trong hang sư tử | Đa-ni-ên 6 | cave, room | sáng sớm, vua chạy đến gọi tên |
 | Giô-na | Giô-na 1–4 | sea, underwater, beach | im lặng trong bụng cá |
 | Giáng sinh | Lu-ca 1–2; Ma-thi-ơ 1–2 | đã có `phim/giang-sinh` | máng cỏ |
-| Người Sa-ma-ri nhân lành | Lu-ca 10:25-37 | desert, doorway | người lạ dừng lại |
+| Người Sa-ma-ri nhân lành | Lu-ca 10:25-37 | mountain (`bare`, `path`), room, doorway | người lạ dừng lại; mẫu: `phim/nguoi-sa-ma-ri` |
 | Con chiên lạc | Lu-ca 15:1-7 | hill, mountain (`bare:true`) | vác chiên trên vai (`hold:"lamb"`); mẫu: `phim/con-chien-lac` |
 | Người con trở về | Lu-ca 15:11-32 | village, countryside | người cha chạy ra |
 | Bão yên trên biển hồ | Mác 4:35-41 | sea (time `storm`) | biển lặng đột ngột |

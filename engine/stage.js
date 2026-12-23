@@ -7,7 +7,7 @@ import { pose, ACTIONS, HOLD } from './actions.js';
 
 const DEG = PI / 180, clamp = (x, a, b) => Math.min(b, Math.max(a, x)), sm = x => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); }, wrap = a => Math.atan2(Math.sin(a), Math.cos(a));
 const SPEED = { walk: .75, run: 1.7, sneak: .4, fly: 1.1, swim: .8 }, INSIDE = ['room', 'stable', 'cave'];
-const ONE = ['lantern', 'paper-lantern', 'stick', 'crook', 'broom', 'axe', 'sword', 'wand', 'fishing-rod', 'flower', 'candle', 'balloon', 'umbrella', 'kite', 'bucket', 'basket', 'letter', 'apple', 'carrot', 'bell', 'fish'];
+const ONE = ['lantern', 'paper-lantern', 'stick', 'crook', 'broom', 'axe', 'sword', 'wand', 'fishing-rod', 'flower', 'candle', 'balloon', 'umbrella', 'kite', 'bucket', 'basket', 'letter', 'apple', 'carrot', 'bell', 'fish', 'jar', 'coins'];
 // cỡ cảnh: [chiều cao khung thấy được (đv = chiều cao nhân vật 2.0), lề ngang, điểm nhìn theo % chiều cao]
 export const SIZES = { epic: [7.6, 3.2, .62], wide: [4.9, 1.9, .55], full: [3.3, 1.2, .5], medium: [2.05, .95, .66], close: [1.35, .72, .71], extreme: [.82, .45, .735] };
 export const ANGLES = { eye: 5, low: -9, high: 24, top: 55, dutch: 3, over: 8, ground: -3 };

@@ -1,0 +1,2138 @@
+{
+ "title": "Người Sa-ma-ri nhân lành",
+ "format": "9:16",
+ "narrator": "ke-chuyen-nu",
+ "music": "am-ap",
+ "noi": {
+  "doi": [
+   "hoi",
+   "ket"
+  ],
+  "duong": [
+   "duong",
+   "cuop",
+   "te",
+   "levi",
+   "sama",
+   "bang",
+   "cho"
+  ]
+ },
+ "moral": "Người lân cận là người tỏ lòng thương xót (Lu-ca 10:36-37).",
+ "cast": {
+  "giesu": {
+   "type": "human",
+   "shape": "cao",
+   "skin": "#cd9168",
+   "robe": "#f1e9da",
+   "sash": "#a8323a",
+   "trim": "#c9a05a",
+   "hair": "#5a3420",
+   "hairStyle": "long",
+   "beard": "#5a3420",
+   "nose": "#bd7850",
+   "voice": {
+    "vieneu": "Đức Trí",
+    "pitch": 0,
+    "speed": 0.9,
+    "luot": 1
+   }
+  },
+  "luat": {
+   "type": "human",
+   "shape": "gay",
+   "skin": "#d6a27c",
+   "robe": "#34507a",
+   "coat": "#8a6a3c",
+   "belt": "#d8b25a",
+   "hair": "#6a5a50",
+   "beard": "#6a5a50",
+   "hat": "turban",
+   "hatColor": "#efe2c6",
+   "nose": "#c08560",
+   "voice": {
+    "vieneu": "Minh Đức",
+    "pitch": 0,
+    "speed": 0.92
+   }
+  },
+  "nghe": {
+   "type": "human",
+   "shape": "nho",
+   "height": 0.92,
+   "skin": "#b9805a",
+   "robe": "#a8603e",
+   "hair": "#3a2218",
+   "veil": "#d8b46a",
+   "open": 1.0,
+   "nose": "#a56840"
+  },
+  "nan": {
+   "type": "human",
+   "shape": "thuong",
+   "skin": "#c88f68",
+   "robe": "#e3d3b2",
+   "hair": "#33211a",
+   "hairStyle": "short",
+   "nose": "#b87850",
+   "coat": "#3f7a86",
+   "belt": "#7a4a2a",
+   "eyeSize": 1.08
+  },
+  "nan2": {
+   "type": "human",
+   "shape": "thuong",
+   "skin": "#c88f68",
+   "robe": "#e3d3b2",
+   "hair": "#33211a",
+   "hairStyle": "short",
+   "nose": "#b87850",
+   "height": 1,
+   "eyeSize": 1.08
+  },
+  "nan3": {
+   "type": "human",
+   "shape": "thuong",
+   "skin": "#c88f68",
+   "robe": "#e3d3b2",
+   "hair": "#33211a",
+   "hairStyle": "short",
+   "nose": "#b87850",
+   "hat": "bang",
+   "eyeSize": 1.08
+  },
+  "cuop1": {
+   "type": "human",
+   "shape": "cao",
+   "skin": "#a06a48",
+   "robe": "#3a3238",
+   "veil": "#2c2a30",
+   "band": "#8a2f2a",
+   "open": 0.92,
+   "hair": "#1c1210",
+   "beard": "#1c1210",
+   "nose": "#8a5a3c"
+  },
+  "cuop2": {
+   "type": "human",
+   "shape": "beo",
+   "skin": "#b87a54",
+   "robe": "#4a3a30",
+   "veil": "#5a2c2a",
+   "band": "#1c1614",
+   "open": 0.92,
+   "hair": "#241612",
+   "beard": "#241612",
+   "nose": "#a0683f"
+  },
+  "te": {
+   "type": "human",
+   "shape": "beo",
+   "skin": "#e0ac86",
+   "robe": "#f3ecdc",
+   "coat": "#e9dcc0",
+   "sash": "#c9962e",
+   "trim": "#c9962e",
+   "hair": "#d8d4cc",
+   "beard": "#e2ded6",
+   "longBeard": true,
+   "hat": "turban",
+   "hatColor": "#fbf6ea",
+   "nose": "#cf9068"
+  },
+  "levi": {
+   "type": "human",
+   "shape": "gay",
+   "skin": "#c99068",
+   "robe": "#dfe6ea",
+   "sash": "#3c6ea0",
+   "trim": "#3c6ea0",
+   "hair": "#4a2a1a",
+   "beard": "#4a2a1a",
+   "nose": "#b87850",
+   "veil": "#f2efe6",
+   "band": "#3c6ea0",
+   "open": 1.0
+  },
+  "sama": {
+   "type": "human",
+   "shape": "thuong",
+   "skin": "#a86c48",
+   "robe": "#6b7a3c",
+   "coat": "#b4552c",
+   "belt": "#e0b04a",
+   "scarf": "#e0b04a",
+   "hair": "#2a1812",
+   "hairStyle": "curly",
+   "beard": "#2a1812",
+   "nose": "#965c3a",
+   "voice": {
+    "vieneu": "Quốc Tuấn",
+    "pitch": 0,
+    "speed": 0.92
+   }
+  },
+  "chu": {
+   "type": "human",
+   "shape": "lun",
+   "skin": "#d8a47c",
+   "robe": "#8a5a6a",
+   "apron": "#efe2c8",
+   "hair": "#9a9088",
+   "beard": "#9a9088",
+   "hairStyle": "bald",
+   "nose": "#c4845c"
+  },
+  "lua": {
+   "type": "donkey"
+  }
+ },
+ "scenes": [
+  {
+   "id": "hoi",
+   "set": "hill",
+   "time": "day",
+   "seed": 11,
+   "musicGain": 0.8,
+   "vo": "Luật dạy: hãy yêu người lân cận như chính mình. | Một thầy dạy luật liền hỏi Chúa Giê-xu: | [luat] Nhưng ai là người lân cận của tôi? | Chúa Giê-xu đáp bằng một câu chuyện.",
+   "actors": [
+    {
+     "who": "giesu",
+     "at": [
+      -0.05,
+      -0.75
+     ],
+     "face": 4,
+     "mood": "calm",
+     "look": "luat"
+    },
+    {
+     "who": "luat",
+     "at": [
+      1.05,
+      0.25
+     ],
+     "face": -18,
+     "mood": "sly",
+     "look": "giesu"
+    },
+    {
+     "who": "nghe",
+     "at": [
+      -1.1,
+      0.3
+     ],
+     "face": 30,
+     "do": "sit",
+     "mood": "calm",
+     "look": "giesu"
+    }
+   ],
+   "props": [
+    {
+     "type": "rock",
+     "at": [
+      -1.3,
+      0.1
+     ],
+     "scale": 0.9
+    },
+    {
+     "type": "bush",
+     "at": [
+      2.3,
+      -2
+     ]
+    },
+    {
+     "type": "tree",
+     "at": [
+      -2.7,
+      -3.2
+     ],
+     "scale": 1.2
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "giesu",
+       "luat",
+       "nghe"
+      ],
+      "move": "push",
+      "side": 2,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "nod",
+       "at": 0.35
+      }
+     ],
+     "sfx": [
+      {
+       "name": "chirp",
+       "at": 0.1,
+       "gain": 0.6
+      },
+      {
+       "name": "wind-gust",
+       "at": 0.05,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "luat",
+      "move": "push",
+      "side": -26
+     },
+     "act": [
+      {
+       "who": "luat",
+       "mood": "sly",
+       "look": "giesu"
+      },
+      {
+       "who": "luat",
+       "mood": "determined",
+       "at": 0.55
+      }
+     ],
+     "sfx": [
+      {
+       "name": "suspense",
+       "at": 0.1,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "luat",
+      "move": "push",
+      "side": -24
+     },
+     "act": [
+      {
+       "who": "luat",
+       "mood": "sly",
+       "do": "talk"
+      },
+      {
+       "who": "nghe",
+       "look": "luat",
+       "mood": "surprised"
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "push",
+      "side": 5
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "mood": "tender",
+       "look": "luat",
+       "do": "idle"
+      },
+      {
+       "who": "giesu",
+       "mood": "calm",
+       "do": "hand-heart",
+       "look": "camera",
+       "at": 0.45
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.4,
+       "gain": 0.7
+      }
+     ],
+     "post": 0.4
+    }
+   ]
+  },
+  {
+   "id": "duong",
+   "set": "mountain",
+   "bare": true,
+   "path": true,
+   "seed": 21,
+   "time": "day",
+   "vo": "Có người kia đi một mình từ Giê-ru-sa-lem xuống Giê-ri-cô. | Đường đèo vắng vẻ, | chỉ toàn là núi đá.",
+   "actors": [
+    {
+     "who": "nan",
+     "at": [
+      -0.2,
+      -3.6
+     ],
+     "face": 6,
+     "mood": "calm"
+    },
+    {
+     "who": "cuop1",
+     "at": [
+      5,
+      -6
+     ],
+     "mood": "sly"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "epic",
+      "on": "nan",
+      "move": "static",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "nan",
+       "do": "walk",
+       "to": [
+        0,
+        -1.2
+       ],
+       "in": 6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "wind-gust",
+       "at": 0.1,
+       "gain": 0.7
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "nan",
+      "move": "follow",
+      "side": 8
+     },
+     "act": [
+      {
+       "who": "nan",
+       "mood": "worried",
+       "look": "right",
+       "at": 0.35
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.3,
+       "gain": 1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "cuop1",
+      "move": "push",
+      "side": 6,
+      "angle": "low"
+     },
+     "act": [
+      {
+       "who": "cuop1",
+       "place": [
+        1.9,
+        -1.7
+       ],
+       "snap": true,
+       "face": -28,
+       "look": "nan",
+       "do": "hide"
+      },
+      {
+       "who": "nan",
+       "place": [
+        -0.8,
+        2.6
+       ],
+       "snap": true
+      },
+      {
+       "who": "cuop1",
+       "do": "idle",
+       "mood": "sly",
+       "at": 0.4
+      }
+     ],
+     "sfx": [
+      {
+       "name": "suspense",
+       "at": 0,
+       "gain": 0.9
+      },
+      {
+       "name": "straw",
+       "at": 0.3,
+       "gain": 1
+      }
+     ],
+     "post": 0.3
+    }
+   ],
+   "props": [
+    {
+     "type": "rock",
+     "at": [
+      1.9,
+      -1.1
+     ],
+     "scale": 2.1
+    }
+   ],
+   "musicGain": 0.7
+  },
+  {
+   "id": "cuop",
+   "set": "mountain",
+   "bare": true,
+   "path": true,
+   "seed": 21,
+   "time": "day",
+   "vo": "Bỗng bọn cướp nhảy ra. | Chúng lột áo, đánh anh, | rồi bỏ đi, | để anh nằm đó, nửa sống nửa chết.",
+   "actors": [
+    {
+     "who": "nan",
+     "at": [
+      0,
+      0.35
+     ],
+     "face": 4,
+     "mood": "surprised"
+    },
+    {
+     "who": "cuop1",
+     "at": [
+      -2.3,
+      -1.3
+     ],
+     "face": 30,
+     "mood": "sly",
+     "look": "nan"
+    },
+    {
+     "who": "cuop2",
+     "at": [
+      2.4,
+      -1.4
+     ],
+     "face": -30,
+     "mood": "angry",
+     "look": "nan",
+     "hold": "stick"
+    },
+    {
+     "who": "nan2",
+     "at": [
+      6,
+      -6
+     ],
+     "face": 70,
+     "do": "lie",
+     "mood": "scared"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": "nan",
+      "move": "handheld",
+      "side": 0,
+      "fg": false,
+      "dist": 1.3
+     },
+     "act": [
+      {
+       "who": "cuop1",
+       "do": "run",
+       "to": [
+        -1.0,
+        -0.75
+       ],
+       "at": 0.02,
+       "in": 0.9
+      },
+      {
+       "who": "cuop2",
+       "do": "run",
+       "to": [
+        1.15,
+        -0.8
+       ],
+       "at": 0.05,
+       "in": 0.9
+      },
+      {
+       "who": "nan",
+       "mood": "scared",
+       "do": "shield",
+       "at": 0.3
+      }
+     ],
+     "sfx": [
+      {
+       "name": "boom",
+       "at": 0.05,
+       "gain": 0.7
+      },
+      {
+       "name": "heartbeat",
+       "at": 0.35,
+       "gain": 1
+      }
+     ],
+     "post": 0.2
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "cuop2",
+      "move": "push",
+      "side": -6,
+      "angle": "low",
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "nan",
+       "place": [
+        6,
+        4
+       ],
+       "snap": true
+      },
+      {
+       "who": "cuop1",
+       "place": [
+        -1.5,
+        -1.6
+       ],
+       "snap": true,
+       "face": 24,
+       "look": "camera"
+      },
+      {
+       "who": "cuop2",
+       "place": [
+        0.15,
+        -0.3
+       ],
+       "snap": true,
+       "face": -4,
+       "look": "down",
+       "mood": "angry",
+       "do": "idle"
+      },
+      {
+       "who": "cuop2",
+       "do": "hands-hips",
+       "at": 0.4
+      }
+     ],
+     "sfx": [
+      {
+       "name": "cloth",
+       "at": 0.1,
+       "gain": 1
+      },
+      {
+       "name": "thud",
+       "at": 0.55,
+       "gain": 0.9
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "cuop1",
+       "cuop2"
+      ],
+      "move": "static",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "cuop1",
+       "look": "none",
+       "place": [
+        -0.5,
+        -1.5
+       ],
+       "snap": true,
+       "face": 172,
+       "do": "run",
+       "to": [
+        -0.9,
+        -6.5
+       ],
+       "in": 3
+      },
+      {
+       "who": "cuop2",
+       "hold": "none",
+       "look": "none",
+       "place": [
+        0.65,
+        -1.9
+       ],
+       "snap": true,
+       "face": 188,
+       "do": "run",
+       "to": [
+        0.5,
+        -7
+       ],
+       "in": 3
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.1,
+       "gain": 1
+      },
+      {
+       "name": "laugh",
+       "at": 0.35,
+       "gain": 0.35
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "nan2",
+      "move": "push",
+      "side": 0,
+      "angle": "top"
+     },
+     "act": [
+      {
+       "who": "cuop1",
+       "place": [
+        -6,
+        -8
+       ]
+      },
+      {
+       "who": "cuop2",
+       "place": [
+        6,
+        -8
+       ]
+      },
+      {
+       "who": "nan2",
+       "place": [
+        0.42,
+        0.75
+       ],
+       "snap": true,
+       "mood": "sad"
+      },
+      {
+       "who": "nan2",
+       "mood": "tired",
+       "at": 0.55
+      }
+     ],
+     "sfx": [
+      {
+       "name": "wind-gust",
+       "at": 0.1,
+       "gain": 0.8
+      },
+      {
+       "name": "sigh",
+       "at": 0.45,
+       "gain": 1
+      }
+     ],
+     "post": 0.7
+    }
+   ],
+   "musicGain": 0.45,
+   "music": "buon",
+   "props": []
+  },
+  {
+   "id": "te",
+   "set": "mountain",
+   "bare": true,
+   "path": true,
+   "seed": 21,
+   "time": "day",
+   "vo": "Tình cờ, một thầy tế lễ đi xuống đường ấy. | Ông thấy anh, | rồi tránh sang bên kia đường mà đi.",
+   "actors": [
+    {
+     "who": "nan2",
+     "at": [
+      0.42,
+      0.75
+     ],
+     "face": 70,
+     "do": "lie",
+     "mood": "sad"
+    },
+    {
+     "who": "te",
+     "at": [
+      -0.3,
+      -5
+     ],
+     "face": 5,
+     "mood": "calm"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "nan2",
+       "te"
+      ],
+      "move": "push",
+      "side": 0,
+      "fg": false,
+      "dist": 1.1
+     },
+     "act": [
+      {
+       "who": "te",
+       "do": "walk",
+       "to": [
+        0.35,
+        -1.5
+       ],
+       "in": 4.5
+      },
+      {
+       "who": "nan2",
+       "mood": "awe",
+       "at": 0.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.2,
+       "gain": 1
+      },
+      {
+       "name": "bell",
+       "at": 0.05,
+       "gain": 0.35
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "te",
+      "move": "push",
+      "side": 4
+     },
+     "act": [
+      {
+       "who": "te",
+       "place": [
+        0.35,
+        -1.5
+       ],
+       "snap": true,
+       "face": -14,
+       "look": "nan2",
+       "mood": "surprised",
+       "do": "idle"
+      },
+      {
+       "who": "te",
+       "mood": "worried",
+       "look": "right",
+       "at": 0.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.15,
+       "gain": 1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "nan2",
+       "te"
+      ],
+      "move": "static",
+      "side": 0,
+      "fg": false,
+      "dist": 1.05
+     },
+     "act": [
+      {
+       "who": "te",
+       "place": [
+        0.55,
+        -1.6
+       ],
+       "snap": true,
+       "do": "walk",
+       "to": [
+        1.5,
+        1.2
+       ],
+       "look": "right",
+       "mood": "neutral",
+       "in": 3.6
+      },
+      {
+       "who": "nan2",
+       "mood": "sad",
+       "at": 0.45
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.2,
+       "gain": 1
+      },
+      {
+       "name": "sigh",
+       "at": 0.75,
+       "gain": 0.8
+      }
+     ],
+     "post": 0.4
+    }
+   ],
+   "musicGain": 0.5,
+   "music": "buon",
+   "props": []
+  },
+  {
+   "id": "levi",
+   "set": "mountain",
+   "bare": true,
+   "path": true,
+   "seed": 21,
+   "time": "sunset",
+   "vo": "Rồi một người Lê-vi cũng đến. | Cũng lại gần, nhìn anh, | và cũng tránh sang bên kia đường.",
+   "actors": [
+    {
+     "who": "nan2",
+     "at": [
+      0.42,
+      0.75
+     ],
+     "face": 70,
+     "do": "lie",
+     "mood": "sad"
+    },
+    {
+     "who": "levi",
+     "at": [
+      -0.2,
+      -4.2
+     ],
+     "face": 4,
+     "mood": "calm"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "nan2",
+       "levi"
+      ],
+      "move": "push",
+      "side": -3,
+      "fg": false,
+      "dist": 1.1
+     },
+     "act": [
+      {
+       "who": "levi",
+       "do": "walk",
+       "to": [
+        0.3,
+        -1.0
+       ],
+       "in": 4
+      },
+      {
+       "who": "nan2",
+       "mood": "awe",
+       "at": 0.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.2,
+       "gain": 1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "levi",
+      "move": "push",
+      "side": 6,
+      "angle": "low"
+     },
+     "act": [
+      {
+       "who": "levi",
+       "place": [
+        0.45,
+        -0.6
+       ],
+       "snap": true,
+       "face": -16,
+       "look": "nan2",
+       "mood": "worried",
+       "do": "look-down"
+      },
+      {
+       "who": "levi",
+       "mood": "scared",
+       "look": "left",
+       "at": 0.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "suspense",
+       "at": 0.3,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "nan2",
+       "levi"
+      ],
+      "move": "static",
+      "side": 3,
+      "fg": false,
+      "dist": 1.05
+     },
+     "act": [
+      {
+       "who": "levi",
+       "place": [
+        0.6,
+        -1.3
+       ],
+       "snap": true,
+       "do": "walk",
+       "to": [
+        1.5,
+        1.2
+       ],
+       "look": "right",
+       "mood": "worried",
+       "in": 3.2
+      },
+      {
+       "who": "nan2",
+       "mood": "cry",
+       "at": 0.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.2,
+       "gain": 1
+      }
+     ],
+     "post": 0.4
+    }
+   ],
+   "musicGain": 0.45,
+   "music": "buon",
+   "props": []
+  },
+  {
+   "id": "sama",
+   "set": "mountain",
+   "bare": true,
+   "path": true,
+   "seed": 21,
+   "time": "sunset",
+   "vo": "| Sau cùng, một người Sa-ma-ri đi ngang qua. | Người Do Thái và người Sa-ma-ri vốn không ưa gì nhau. | Nhưng vừa thấy anh, ông động lòng thương.",
+   "actors": [
+    {
+     "who": "nan2",
+     "at": [
+      0.42,
+      0.75
+     ],
+     "face": 70,
+     "do": "lie",
+     "mood": "tired"
+    },
+    {
+     "who": "sama",
+     "at": [
+      0.3,
+      -5.5
+     ],
+     "face": 5,
+     "mood": "calm"
+    },
+    {
+     "who": "lua",
+     "at": [
+      1.1,
+      -7.4
+     ],
+     "face": 5
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "close",
+      "on": "nan2",
+      "move": "push",
+      "side": 0,
+      "angle": "top",
+      "dist": 1.15
+     },
+     "act": [
+      {
+       "who": "nan2",
+       "mood": "sad"
+      },
+      {
+       "who": "nan2",
+       "mood": "sleepy",
+       "at": 0.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "wind-gust",
+       "at": 0.1,
+       "gain": 0.6
+      }
+     ],
+     "dur": 2,
+     "hush": true
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "nan2",
+       "sama"
+      ],
+      "move": "push",
+      "side": 0,
+      "fg": false,
+      "dist": 1.12
+     },
+     "act": [
+      {
+       "who": "sama",
+       "do": "walk",
+       "to": [
+        0.55,
+        -1.7
+       ],
+       "in": 5
+      },
+      {
+       "who": "lua",
+       "do": "walk",
+       "to": [
+        1.9,
+        -3.3
+       ],
+       "in": 5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "bray",
+       "at": 0.1,
+       "gain": 0.35
+      },
+      {
+       "name": "footstep",
+       "at": 0.3,
+       "gain": 1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "sama",
+      "move": "push",
+      "side": 6
+     },
+     "act": [
+      {
+       "who": "sama",
+       "place": [
+        0.4,
+        -1.4
+       ],
+       "snap": true,
+       "face": -6,
+       "do": "idle",
+       "look": "nan2",
+       "mood": "surprised"
+      },
+      {
+       "who": "sama",
+       "mood": "worried",
+       "at": 0.45
+      },
+      {
+       "who": "lua",
+       "place": [
+        2.1,
+        -3.4
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "name": "suspense",
+       "at": 0.05,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "sama",
+      "move": "push",
+      "side": -5
+     },
+     "act": [
+      {
+       "who": "sama",
+       "mood": "sad",
+       "look": "nan2"
+      },
+      {
+       "who": "sama",
+       "mood": "tender",
+       "do": "hand-heart",
+       "at": 0.45
+      }
+     ],
+     "sfx": [
+      {
+       "name": "swell",
+       "at": 0.3,
+       "gain": 0.7
+      }
+     ],
+     "post": 0.5
+    }
+   ],
+   "musicGain": 0.7,
+   "music": "am-ap",
+   "props": []
+  },
+  {
+   "id": "bang",
+   "set": "mountain",
+   "bare": true,
+   "path": true,
+   "seed": 21,
+   "time": "sunset",
+   "vo": "Ông chạy lại, quỳ xuống bên anh, | lấy dầu và rượu xoa lên vết thương, | rồi băng bó cho anh.",
+   "actors": [
+    {
+     "who": "nan2",
+     "at": [
+      0.42,
+      0.75
+     ],
+     "face": 70,
+     "do": "lie",
+     "mood": "tired"
+    },
+    {
+     "who": "sama",
+     "at": [
+      0.7,
+      -2.4
+     ],
+     "face": -8,
+     "mood": "worried"
+    },
+    {
+     "who": "nan3",
+     "at": [
+      6,
+      -6
+     ],
+     "face": 16,
+     "do": "sit",
+     "mood": "tired"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "nan2",
+       "sama"
+      ],
+      "move": "push",
+      "side": 0,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "sama",
+       "do": "run",
+       "to": [
+        -0.35,
+        -0.35
+       ],
+       "in": 1.1
+      },
+      {
+       "who": "sama",
+       "do": "kneel",
+       "mood": "tender",
+       "look": "nan2",
+       "at": 0.55
+      },
+      {
+       "who": "nan2",
+       "mood": "surprised",
+       "at": 0.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.1,
+       "gain": 1
+      },
+      {
+       "name": "cloth",
+       "at": 0.6,
+       "gain": 1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "sama",
+      "move": "push",
+      "side": 4
+     },
+     "act": [
+      {
+       "who": "sama",
+       "place": [
+        -0.05,
+        -0.55
+       ],
+       "snap": true,
+       "face": 2,
+       "do": "idle",
+       "hold": {
+        "type": "jar",
+        "color": "#5f8f78"
+       },
+       "mood": "tender",
+       "look": "none"
+      },
+      {
+       "who": "sama",
+       "mood": "worried",
+       "at": 0.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.1,
+       "gain": 0.7
+      },
+      {
+       "name": "cloth",
+       "at": 0.5,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "nan3",
+       "sama"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "nan2",
+       "place": [
+        6,
+        -6
+       ]
+      },
+      {
+       "who": "nan3",
+       "place": [
+        0.62,
+        0.3
+       ],
+       "snap": true,
+       "face": -14,
+       "look": "none",
+       "mood": "tired"
+      },
+      {
+       "who": "sama",
+       "place": [
+        -0.66,
+        -0.1
+       ],
+       "snap": true,
+       "face": 20,
+       "hold": "none",
+       "do": "comfort",
+       "mood": "tender",
+       "look": "nan3"
+      },
+      {
+       "who": "nan3",
+       "mood": "happy",
+       "at": 0.55
+      }
+     ],
+     "sfx": [
+      {
+       "name": "cloth",
+       "at": 0.1,
+       "gain": 1
+      },
+      {
+       "name": "shimmer",
+       "at": 0.55,
+       "gain": 0.6
+      }
+     ],
+     "post": 0.6
+    }
+   ],
+   "musicGain": 0.8,
+   "music": "am-ap",
+   "props": []
+  },
+  {
+   "id": "cho",
+   "set": "mountain",
+   "bare": true,
+   "path": true,
+   "seed": 21,
+   "time": "dusk",
+   "vo": "Ông đỡ anh lên lưng lừa của mình, | còn ông đi bộ bên cạnh, | đưa anh tới quán trọ.",
+   "actors": [
+    {
+     "who": "lua",
+     "at": [
+      -1.0,
+      -1.5
+     ],
+     "face": 60
+    },
+    {
+     "who": "nan3",
+     "at": [
+      -1.0,
+      -1.5
+     ],
+     "face": 14,
+     "ride": "lua",
+     "mood": "tired"
+    },
+    {
+     "who": "sama",
+     "at": [
+      1.15,
+      -0.1
+     ],
+     "face": -14,
+     "mood": "tender",
+     "look": "nan3"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "nan3",
+       "sama",
+       "lua"
+      ],
+      "move": "push",
+      "side": 0,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "nan3",
+       "mood": "happy",
+       "look": "sama",
+       "at": 0.4
+      }
+     ],
+     "sfx": [
+      {
+       "name": "bray",
+       "at": 0.15,
+       "gain": 0.5
+      },
+      {
+       "name": "cloth",
+       "at": 0.05,
+       "gain": 1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "sama",
+      "move": "follow",
+      "side": 6
+     },
+     "act": [
+      {
+       "who": "lua",
+       "place": [
+        -1.9,
+        -1.6
+       ]
+      },
+      {
+       "who": "sama",
+       "place": [
+        0.6,
+        -2.4
+       ],
+       "snap": true,
+       "face": 0,
+       "do": "walk",
+       "to": [
+        0.6,
+        0.6
+       ],
+       "look": "camera",
+       "mood": "determined",
+       "in": 7
+      },
+      {
+       "who": "sama",
+       "mood": "happy",
+       "look": "nan3",
+       "at": 0.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.2,
+       "gain": 1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "nan3",
+       "sama"
+      ],
+      "move": "rise",
+      "side": 0,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "lua",
+       "place": [
+        -0.45,
+        0.2
+       ],
+       "snap": true,
+       "face": 180,
+       "do": "walk",
+       "to": [
+        -0.35,
+        -3.2
+       ],
+       "in": 4.2
+      },
+      {
+       "who": "nan3",
+       "face": 180,
+       "snap": true,
+       "look": "none"
+      },
+      {
+       "who": "sama",
+       "place": [
+        0.95,
+        0.3
+       ],
+       "snap": true,
+       "face": 180,
+       "look": "none",
+       "mood": "happy",
+       "do": "walk",
+       "to": [
+        0.85,
+        -3.1
+       ],
+       "in": 4.2
+      }
+     ],
+     "sfx": [
+      {
+       "name": "bell",
+       "at": 0.2,
+       "gain": 0.5
+      },
+      {
+       "name": "wind-gust",
+       "at": 0.1,
+       "gain": 0.4
+      }
+     ],
+     "post": 0.6
+    }
+   ],
+   "props": [
+    {
+     "type": "light",
+     "at": [
+      0,
+      2
+     ],
+     "y": 1.8,
+     "i": 2.5,
+     "d": 8,
+     "color": "#ffd9a0"
+    }
+   ],
+   "musicGain": 1,
+   "music": "am-ap"
+  },
+  {
+   "id": "quan",
+   "set": "room",
+   "bare": true,
+   "wall": "#b3926e",
+   "floor": "#9a7f62",
+   "curtain": "#8a5a3c",
+   "time": "night",
+   "seed": 8,
+   "vo": "Đêm ấy, ông ở lại chăm sóc anh, | như chăm sóc người thân của mình.",
+   "actors": [
+    {
+     "who": "nan3",
+     "at": [
+      0.55,
+      0.35
+     ],
+     "y": 0.34,
+     "face": 70,
+     "do": "lie-sleep",
+     "mood": "peaceful"
+    },
+    {
+     "who": "sama",
+     "at": [
+      0.25,
+      -1.0
+     ],
+     "face": -4,
+     "mood": "tender",
+     "look": "nan3"
+    }
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "at": [
+      -0.15,
+      0.25
+     ],
+     "rot": 70
+    },
+    {
+     "type": "table",
+     "at": [
+      1.65,
+      -1.2
+     ],
+     "scale": 0.8
+    },
+    {
+     "type": "candle",
+     "at": [
+      1.65,
+      -1.2
+     ],
+     "y": 0.62
+    },
+    {
+     "type": "light",
+     "at": [
+      0.9,
+      1.6
+     ],
+     "y": 1.8,
+     "i": 2.6,
+     "d": 7,
+     "color": "#ffd9a0"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "nan3",
+       "sama"
+      ],
+      "move": "push",
+      "side": 0,
+      "angle": "high"
+     },
+     "act": [
+      {
+       "who": "sama",
+       "do": "comfort",
+       "at": 0.3
+      }
+     ],
+     "sfx": [
+      {
+       "name": "sigh",
+       "at": 0.2,
+       "gain": 0.6
+      },
+      {
+       "name": "cloth",
+       "at": 0.4,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "sama",
+      "move": "push",
+      "side": -5,
+      "dist": 1.15
+     },
+     "act": [
+      {
+       "who": "sama",
+       "mood": "tired",
+       "do": "idle"
+      },
+      {
+       "who": "sama",
+       "mood": "tender",
+       "do": "hand-heart",
+       "at": 0.45
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.2,
+       "gain": 0.6
+      }
+     ],
+     "post": 0.5
+    }
+   ],
+   "musicGain": 0.8,
+   "music": "ru-ngu"
+  },
+  {
+   "id": "tien",
+   "set": "doorway",
+   "open": true,
+   "time": "dawn",
+   "seed": 3,
+   "vo": "Hôm sau, ông đưa chủ quán hai đồng bạc: | [sama] Xin ông chăm sóc anh ấy. | [sama] Nếu tốn thêm, lúc trở về tôi sẽ trả.",
+   "actors": [
+    {
+     "who": "sama",
+     "at": [
+      -0.7,
+      0.35
+     ],
+     "face": 8,
+     "mood": "happy",
+     "look": "none",
+     "hold": "coins"
+    },
+    {
+     "who": "chu",
+     "at": [
+      0.72,
+      -0.1
+     ],
+     "face": -20,
+     "mood": "calm",
+     "look": "sama"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "sama",
+       "chu"
+      ],
+      "move": "push",
+      "side": 0,
+      "dist": 0.9
+     },
+     "act": [
+      {
+       "who": "sama",
+       "do": "give",
+       "at": 0.25
+      },
+      {
+       "who": "chu",
+       "mood": "surprised",
+       "at": 0.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "coins",
+       "at": 0.5,
+       "gain": 1
+      },
+      {
+       "name": "rooster",
+       "at": 0.05,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "sama",
+      "move": "push",
+      "side": 22
+     },
+     "act": [
+      {
+       "who": "sama",
+       "face": 14,
+       "look": "none",
+       "hold": "none",
+       "do": "hand-heart",
+       "mood": "tender"
+      },
+      {
+       "who": "chu",
+       "hold": "coins",
+       "do": "hold",
+       "mood": "surprised"
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "sama",
+       "chu"
+      ],
+      "move": "push",
+      "side": -3,
+      "dist": 0.95
+     },
+     "act": [
+      {
+       "who": "sama",
+       "do": "talk",
+       "mood": "determined"
+      },
+      {
+       "who": "chu",
+       "mood": "tender",
+       "do": "nod",
+       "at": 0.35
+      },
+      {
+       "who": "sama",
+       "mood": "happy",
+       "at": 0.7
+      }
+     ],
+     "sfx": [
+      {
+       "name": "coins",
+       "at": 0.75,
+       "gain": 0.5
+      }
+     ],
+     "post": 0.4
+    }
+   ],
+   "musicGain": 0.7,
+   "music": "am-ap"
+  },
+  {
+   "id": "ket",
+   "set": "hill",
+   "time": "day",
+   "seed": 11,
+   "musicGain": 0.7,
+   "vo": "[giesu] Trong ba người ấy, ai là người lân cận của người bị nạn? | [luat] Là người đã thương xót anh ta. | [giesu] Hãy đi, và làm như vậy. |",
+   "actors": [
+    {
+     "who": "giesu",
+     "at": [
+      -0.05,
+      -0.75
+     ],
+     "face": 6,
+     "mood": "calm",
+     "look": "luat"
+    },
+    {
+     "who": "luat",
+     "at": [
+      1.05,
+      0.25
+     ],
+     "face": -18,
+     "mood": "worried",
+     "look": "giesu"
+    },
+    {
+     "who": "nghe",
+     "at": [
+      -1.1,
+      0.3
+     ],
+     "face": 30,
+     "do": "sit",
+     "mood": "calm",
+     "look": "giesu"
+    }
+   ],
+   "props": [
+    {
+     "type": "rock",
+     "at": [
+      -1.3,
+      0.1
+     ],
+     "scale": 0.9
+    },
+    {
+     "type": "bush",
+     "at": [
+      2.3,
+      -2
+     ]
+    },
+    {
+     "type": "tree",
+     "at": [
+      -2.7,
+      -3.2
+     ],
+     "scale": 1.2
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "push",
+      "side": 5
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "mood": "tender",
+       "do": "talk"
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "luat",
+      "move": "push",
+      "side": -6
+     },
+     "act": [
+      {
+       "who": "luat",
+       "mood": "sad",
+       "look": "down"
+      },
+      {
+       "who": "luat",
+       "mood": "tender",
+       "look": "giesu",
+       "at": 0.4
+      }
+     ],
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.1,
+       "gain": 0.6
+      }
+     ],
+     "pre": 0.4
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "giesu",
+       "luat",
+       "nghe"
+      ],
+      "move": "push",
+      "side": -3,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "mood": "happy",
+       "do": "bless"
+      },
+      {
+       "who": "nghe",
+       "mood": "happy",
+       "at": 0.4
+      },
+      {
+       "who": "luat",
+       "mood": "happy",
+       "do": "nod",
+       "at": 0.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.5,
+       "gain": 0.7
+      }
+     ],
+     "post": 0.4
+    },
+    {
+     "camera": {
+      "size": "epic",
+      "on": [
+       "giesu",
+       "luat",
+       "nghe"
+      ],
+      "move": "rise",
+      "side": 3
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "idle"
+      },
+      {
+       "who": "luat",
+       "do": "hand-heart"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "bell",
+       "at": 0.1,
+       "gain": 0.6
+      },
+      {
+       "name": "choir",
+       "at": 0.2,
+       "gain": 0.5
+      }
+     ],
+     "dur": 3
+    }
+   ],
+   "music": "am-ap"
+  }
+ ]
+}

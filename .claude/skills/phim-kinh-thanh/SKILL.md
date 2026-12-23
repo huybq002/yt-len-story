@@ -47,7 +47,7 @@ Bản dịch tiếng Việt hiện đại còn bản quyền: diễn lại bằn
 
 Lấy sẵn từ `assets/nhan-vat.json` (chép khối cần dùng vào `cast`). Đây là dàn đã dựng thành phim; dùng lại để Ma-ri của phim này trông giống Ma-ri của phim khác.
 
-`maria`/`maria0` (đang mang thai), `giuse`, `be`, `thiensu`, `ts2`–`ts5` (thiên sứ nhỏ), `muc1`–`muc3` (người chăn chiên: cao, già, cậu bé), `nha1`–`nha3` (nhà thông thái), `herot` (vua), `sugia` (sứ giả), `lua`, `cuu1`, `cuu2`, `lacda`, `giesu` (Chúa Giê-xu người lớn).
+`maria`/`maria0` (đang mang thai), `giuse`, `be`, `thiensu`, `ts2`–`ts5` (thiên sứ nhỏ), `muc1`–`muc3` (người chăn chiên: cao, già, cậu bé), `nha1`–`nha3` (nhà thông thái), `herot` (vua), `sugia` (sứ giả), `lua`, `cuu1`, `cuu2`, `lacda`, `giesu` (Chúa Giê-xu người lớn), `thayluat`, `nguoinghe`, `nan` và `nan_bang` (người bị nạn, trước và sau khi băng), `cuop1`, `cuop2`, `thayte`, `levi`, `sama`, `chuquan`.
 
 Người chăn vác chiên: `"hold": "lamb"` (chiên vắt qua hai vai), đừng tự ghép bằng `build`; người đứng cạnh cách ít nhất 1.5 vì đầu chiên ló ra; cú `medium` đặt `"dist": 1.42` để không cắt mất đầu chiên.
 
