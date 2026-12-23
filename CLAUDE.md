@@ -8,6 +8,8 @@ Engine làm phim hoạt hình len (three.js + giọng đọc + nhạc tự phố
 - Luôn research trước khi viết hay sửa kịch bản: ghi vào `phim/<slug>/nguon.md`, `tools/check.py` chặn phim chưa có.
 - Mặc định: một người kể chuyện (edge-tts) và nhân vật nói lời của mình bằng VieNeu-TTS (thẻ `[id]` trong `vo`).
 - `engine/` máy dựng hình · `tools/` lệnh · `phim/<slug>/` từng phim (nguồn, kịch bản, `phim.json`, MP4) · `build/` tạm, không commit · `docs/ngon-ngu-phim.md` cú pháp `phim.json`.
-- Lệnh: `bash tools/setup.sh`, `python3 tools/check.py <slug>`, `bash tools/xem-thu.sh <slug>`, `bash tools/dung-phim.sh <slug> [rộng]`.
+- **Không biết làm gì tiếp: `python3 tools/buoc.py <slug>`** (báo bước và lệnh kế tiếp). Các cửa kiểm tra (`check.py`, `duyet.py`) không được bỏ qua, nới ngưỡng hay điền cho có.
+- Mọi cảnh bắt đầu từ công thức: `python3 tools/mau.py`; bảng tra: `docs/cach-dao-dien.md`.
+- Lệnh: `bash tools/setup.sh`, `python3 tools/check.py <slug>`, `bash tools/soi.sh <slug>`, `bash tools/dung-phim.sh <slug> [rộng]`.
 - Mọi ngẫu nhiên phải đi qua `rnd()`/`hash()` (nhiều tiến trình cùng dựng một cảnh, hình phải giống hệt nhau). Hình là hàm thuần của thời gian `t`, không tích lũy trạng thái.
 - Thêm tên mới vào engine thì chạy `node tools/render.mjs catalog` và cập nhật docs.

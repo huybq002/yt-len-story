@@ -1,6 +1,6 @@
 """Kiểm tra phim.json trước khi dựng: python3 tools/check.py <phim>  (lỗi → thoát mã 1)"""
 import json, os, sys
-R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); sys.path.insert(0, R + '/tools'); import music, sfx, re, difflib, nguon
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); sys.path.insert(0, R + '/tools'); import music, sfx, re, difflib, nguon, dao_dien
 C = json.load(open(R + '/engine/catalog.json')); E = []; W = []; name = sys.argv[1]; F = json.load(open(f'{R}/phim/{name}/phim.json'))
 def has(v, L, at):
     if v not in L: g = difflib.get_close_matches(str(v), [str(x) for x in L], 3); E.append(f'{at}: "{v}" không hợp lệ' + (f' (gần đúng: {", ".join(g)})' if g else f'. Chọn: {", ".join(map(str, L))}' if len(L) < 30 else ''))
@@ -78,11 +78,12 @@ BYID = {s.get('id'): s for s in F['scenes']}
 for k, L in F.get('noi', {}).items():   # cùng một nơi trong truyện thì phải cùng một khung cảnh
     [E.append(f'noi.{k}: không có cảnh "{x}"') for x in L if x not in BYID]; Z = {x: (BYID[x].get('set'), BYID[x].get('seed', 1), BYID[x].get('wall'), BYID[x].get('floor')) for x in L if x in BYID}
     if len(set(Z.values())) > 1: E.append(f'noi.{k}: cùng một nơi mà khung cảnh khác nhau (set, seed, wall, floor phải giống): ' + '; '.join(f'{x}={v[0]}/{v[1]}' for x, v in Z.items()))
-len(F['scenes']) > 3 and 'noi' not in F and W.append('chưa khai "noi" (các cảnh diễn ra cùng một nơi): không kiểm tra được khung cảnh có liền mạch')
 GV = {}   # mỗi vai có lời một giọng riêng
 for w in {w for s in F['scenes'] for q in THE.findall(s.get('vo', '')) for w in q.split('+') if w != 'ke'} & set(F['cast']):
     v = F['cast'][w].get('voice'); v or W.append(f'nhân vật {w} có lời thoại mà chưa chọn giọng'); GV.setdefault(json.dumps(v, sort_keys=True, ensure_ascii=False), []).append(w)
 for v, L in GV.items(): v != 'null' and len(L) > 1 and W.append(f'{", ".join(sorted(L))} dùng chung một giọng')
+if not E: e, w0 = dao_dien.kiem(F); E += e; W += w0
+os.path.exists(f'{R}/phim/{name}/kich-ban.md') or E.append(f'thiếu phim/{name}/kich-ban.md: viết kịch bản trước (mẫu: python3 tools/mau.py kich-ban {name})')
 e, w0 = nguon.kiem(name, [s.get('id') for s in F['scenes']]); E += e; W += w0
 for w in F['cast']: w in used or W.append(f'nhân vật {w} không xuất hiện')
 n = sum(len(l['text'].split()) for s in F['scenes'] for h in s.get('shots', []) for l in h.get('say', [])) + sum(len(THE.sub(' ', s.get('vo', '')).replace('|', ' ').split()) for s in F['scenes'])

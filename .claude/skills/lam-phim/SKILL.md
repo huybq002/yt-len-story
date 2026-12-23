@@ -10,21 +10,26 @@ Truyện Kinh Thánh, lễ Giáng sinh hay Phục sinh: đọc thêm skill `phim
 Đầu vào: `$ARGUMENTS` (một câu ý tưởng, có thể kèm độ dài, tỉ lệ khung, giọng). Đầu ra: `phim/<slug>/<slug>.mp4` + `phim.json` + `kich-ban.md` + `nguon.md`, đã commit và push.
 Người dùng chỉ đưa ý tưởng: **tự quyết mọi thứ còn lại, không hỏi lại**. Thiếu thông tin thì chọn mặc định: 9:16, 45–75 giây, tiếng Việt, **một người kể chuyện (nữ), nhân vật có lời thoại riêng bằng giọng VieNeu**. Chỉ hỏi khi ý tưởng không thể hiểu được.
 
+## Cách làm việc
+
+- **Làm đúng thứ tự, mỗi lần một bước.** Xong bước nào chạy `python3 tools/buoc.py <slug>`: nó cho biết đang ở đâu và lệnh kế tiếp. Bị ngắt giữa chừng, vào phiên mới hay không chắc phải làm gì: cũng chạy lệnh đó.
+- **Không bỏ qua cửa kiểm tra.** ❌ thì phải sửa trong `phim.json`/`nguon.md`; không sửa công cụ, không điền đại `duyet.md`, không nới ngưỡng cho qua. ⚠️ thì đọc từng dòng: sửa, hoặc giữ vì cố ý và nói được lý do.
+- **Không viết cảnh từ trang trắng.** Lấy công thức trong `tools/mau.py`, giữ số đo, đổi nội dung.
+- Sửa không ăn sau 3 lần cùng một chỗ: đổi sang bố cục khác trong `docs/cach-dao-dien.md` mục 4 (ít người hơn, `place` người thừa ra ngoài khung), đừng nhích từng chút.
+
 ## Các bước
 
-1. **Chuẩn bị**: `bash tools/setup.sh`. Đọc `docs/luat-tu-gop-y.md` (lỗi đã từng bị chê, đừng lặp lại), `docs/ngon-ngu-phim.md` (toàn bộ khóa của `phim.json`) và `phim/giang-sinh/phim.json` (mẫu).
-2. **Research, xong mới được viết kịch bản.** `python3 tools/nguon.py <slug> --mau` tạo `phim/<slug>/nguon.md` (slug không dấu, gạch nối), rồi điền theo mục "Luật research". Chạy `python3 tools/nguon.py <slug>` đến khi ĐẠT.
-3. **Viết `phim/<slug>/kich-ban.md`** từ `nguon.md`, gồm:
-   - Ý tưởng một câu; nhân vật chính *muốn gì*, *vướng gì*, *thay đổi thế nào*; thông điệp.
-   - Hồ sơ nhân vật: ngoại hình (màu áo riêng, 1 món nhận diện), tính cách, dáng người (`shape`) khác hẳn nhau.
-   - Danh sách nơi chốn: mỗi nơi trong truyện một khung cảnh cố định (`set`, `seed`, màu), cảnh nào diễn ra ở đó. Ghi lại vào khóa `noi` của `phim.json`; quay lại nơi cũ thì dùng đúng khung cảnh cũ.
-   - Bảng phân cảnh: cảnh · bối cảnh/giờ/thời tiết · chuyện xảy ra · từng cú máy (cỡ, góc, chuyển động, lý do) · lời kể · nét mặt đổi thế nào · âm thanh.
-4. **Viết `phim/<slug>/phim.json`** từ kịch bản đó. Quay lại điền cột Cảnh trong `nguon.md`: mỗi chi tiết nằm ở cảnh nào, hay bỏ vì sao.
-5. **Kiểm tra**: `python3 tools/check.py <slug>` (thiếu research là không đạt, không dựng được). Sửa hết ❌; đọc từng ⚠️ và sửa nếu đúng là lỗi.
-6. **Xem thử**: `bash tools/xem-thu.sh <slug>` rồi **mở `build/<slug>/bang-xem.jpg` ra xem bằng mắt** (nếu công cụ đọc ảnh chặn thư mục `build/`, chép ảnh ra chỗ khác). Tự soi từng ô: thấy rõ mặt nhân vật chính? cảm xúc đọc được không? ánh mắt nhìn đúng chỗ? ai bị che, bị cắt đầu, đứng chồng nhau, lơ lửng, lún đất? hành động có kể được chuyện nếu tắt tiếng? Sửa JSON, xem lại đúng cảnh đó: `bash tools/xem-thu.sh <slug> 360 <id-cảnh>`. Xem động tác theo thời gian: `U=.1,.5,.9 SHOT=2 node tools/render.mjs still <slug> 360 <id-cảnh>`.
-7. **Dựng**: `bash tools/dung-phim.sh <slug>` — chạy nền. Không có GPU: khoảng 1,2–1,5 giây mỗi khung ở 1080p, tức chừng 30–45 phút cho phim 1 phút. Bị ngắt thì chạy lại đúng lệnh đó, khung đã có được giữ. Bản nháp nhanh: thêm `540`.
-8. **Kiểm tra bản cuối**: đọc báo cáo của `mux.py` (thời lượng, −14 LUFS, không đen/đứng hình, < 100 MB) và xem `build/<slug>/bang-phim.jpg`, rồi làm đủ mục "Soi trước khi giao" trong `docs/luat-tu-gop-y.md`. Nói thật với người dùng phần nào chưa kiểm tra được (ví dụ không nghe được âm thanh).
-9. **Giao**: gửi MP4 cho người dùng, kèm vài dòng: nguồn chính, chi tiết nào đã bỏ, chi tiết nào thêm vào, điều gì chưa xác nhận được; `git add phim/<slug>`, commit, push lên nhánh đang làm việc. Kèm 1 tiêu đề, mô tả ngắn và hashtag để đăng.
+1. **Chuẩn bị và research.** `bash tools/setup.sh`. Đọc `docs/luat-tu-gop-y.md`, `docs/cach-dao-dien.md`, `docs/ngon-ngu-phim.md`. Rồi `python3 tools/nguon.py <slug> --mau` (slug không dấu, gạch nối), tra nguồn, điền theo "Luật research" đến khi `python3 tools/nguon.py <slug>` ĐẠT. **Chưa đạt thì chưa viết kịch bản.**
+2. **Kịch bản.** `python3 tools/mau.py kich-ban <slug>` tạo khung `kich-ban.md`; điền mọi bảng: nhân vật (mỗi người một dáng, một màu áo, một món nhận diện, một giọng), **nơi chốn** (mỗi nơi một khung cảnh cố định), nhịp phim, phân cảnh kèm công thức của từng cảnh. Đọc thầm lời kể một lượt: bỏ câu nào chỉ tả lại điều hình đã cho thấy.
+3. **`phim.json`.** Từng cảnh một, từ công thức đã chọn. Khai khóa `noi`. Quay lại điền cột Cảnh trong `nguon.md`: mỗi chi tiết ở cảnh nào, hay bỏ vì sao.
+4. **Kiểm tra máy**: `python3 tools/check.py <slug>` đến khi ĐẠT.
+5. **Tiếng**: `python3 tools/audio.py <slug>`. Độ dài lệch quá 10% so với kịch bản thì sửa lời, không sửa tốc độ đọc.
+6. **Nghe lại**: `bash .claude/skills/phim-kinh-thanh/scripts/nghe-lai.sh <slug>`. Câu `NGHỜ`: viết lại câu, đổi giọng, hoặc thêm `"luot"` để lấy lượt đọc khác.
+7. **Soi hình và duyệt**: `bash tools/soi.sh <slug>` rồi **mở từng ảnh `build/<slug>/soi/<cảnh>.jpg`** (công cụ đọc ảnh chặn thư mục `build/` thì chép ra chỗ khác). Mỗi hàng là một cú máy ở đầu, giữa, cuối. Điền `phim/<slug>/duyet.md`: tả đúng điều thấy, rồi mới chấm từng cột (mẫu đã điền: `phim/tho-bong-so-bong-toi/duyet.md`). Thấy lỗi thì sửa JSON, soi lại đúng cảnh đó: `bash tools/soi.sh <slug> <id-cảnh>`. Xem kỹ một cú: `U=.1,.5,.9 SHOT=2 node tools/render.mjs still <slug> 700 <id-cảnh>`. Dòng của cảnh vừa sửa tự mất dấu duyệt và phải xem lại.
+8. **Dựng**: `bash tools/dung-phim.sh <slug>` chạy nền; chưa duyệt đủ thì lệnh này dừng. Không có GPU: 1,2–1,5 giây mỗi khung, chừng 30–45 phút cho phim 1 phút. Bị ngắt thì chạy lại đúng lệnh, khung đã có được giữ. Đang dựng thì đừng sửa `engine/` hay `phim.json`. Bản nháp nhanh: thêm `540` (không cần duyệt).
+9. **Kiểm bản cuối và giao**: đọc báo cáo `mux.py` (thời lượng, −14 LUFS, đỉnh dưới −0,5 dBFS, không đen/đứng hình, dưới 100 MB), xem `build/<slug>/bang-phim.jpg`, làm mục "Soi trước khi giao" trong `docs/luat-tu-gop-y.md`. Gửi MP4 kèm vài dòng: nguồn chính, chi tiết bỏ, chi tiết thêm vào, điều chưa xác nhận được, phần chưa tự kiểm được (ví dụ không nghe được âm thanh). `git add phim/<slug>`, commit, push. Kèm một tiêu đề, mô tả ngắn, hashtag.
+
+**Người dùng góp ý sửa**: sửa đúng chỗ, tìm xem cảnh khác có cùng lỗi không, soi và duyệt lại cảnh đó, dựng lại (chỉ cảnh đổi mới phải dựng), rồi ghi một dòng vào `docs/luat-tu-gop-y.md`. Người dùng nói "dựng xong thì gửi" nghĩa là gửi ngay khi có bản hoàn chỉnh.
 
 ## Luật research
 

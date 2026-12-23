@@ -30,11 +30,16 @@ Kết quả nằm ở `phim/<tên>/`: `nguon.md` (đã tra ở đâu, chi tiết
 
 ```bash
 bash tools/setup.sh                 # cài đồ, chạy 1 lần
-bash tools/xem-thu.sh <tên>         # mỗi cú máy 1 ảnh, vài phút
+python3 tools/buoc.py <tên>         # đang ở bước nào, làm gì tiếp
+bash tools/soi.sh <tên>             # mỗi cú máy 3 ảnh để duyệt, ghi vào phim/<tên>/duyet.md
 bash tools/dung-phim.sh <tên>       # phim 1080p; thêm 540 để ra bản nháp nhanh
 ```
 
 Đổi một câu kể hay một góc máy trong `phim.json` thì chỉ những cảnh bị ảnh hưởng được dựng lại. Cú pháp: [docs/ngon-ngu-phim.md](docs/ngon-ngu-phim.md).
+
+## Dùng với model nào
+
+Quy trình không dựa vào model mạnh: hình, giọng, nhạc do máy dựng nên giống nhau; phần model tự quyết đã có công thức cảnh (`tools/mau.py`), bảng tra đạo diễn (`docs/cach-dao-dien.md`), kiểm tra tự động (`tools/check.py`) và cửa duyệt hình (`tools/duyet.py`). Chọn model trong Claude Code bằng `/model`.
 
 ## Có sẵn
 

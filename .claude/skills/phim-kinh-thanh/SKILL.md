@@ -7,6 +7,8 @@ description: Làm phim hoạt hình búp bê len kể truyện Kinh Thánh (Giá
 
 Skill này là lớp riêng cho thể loại, đặt trên skill `lam-phim`. **Đọc `.claude/skills/lam-phim/SKILL.md` trước và làm đủ các bước ở đó**; bên dưới chỉ ghi phần khác hoặc thêm. Chỗ nào hai bên khác nhau thì theo file này.
 
+Phần lớn công thức trong `python3 tools/mau.py` lấy từ phim Giáng sinh nên dùng được ngay cho thể loại này.
+
 Mẫu đã hoàn chỉnh của thể loại: `phim/giang-sinh/` (nguồn, kịch bản, `phim.json`). Mở ra xem trước khi viết.
 
 ## Mặc định của thể loại

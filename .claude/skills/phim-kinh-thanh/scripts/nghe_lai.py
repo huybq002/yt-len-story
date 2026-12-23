@@ -36,4 +36,7 @@ for s in T['scenes']:
         r = ' '.join(q.text.strip() for q in M.transcribe(a, language='vi', beam_size=3)[0]); d = difflib.SequenceMatcher(None, gon(chu), gon(r)).ratio(); n += 1; xau += d < .85
         A, C = gon(chu).split(), gon(r).split(); lech = [f"{' '.join(A[i:j]) or '∅'} → {' '.join(C[k:m]) or '∅'}" for o, i, j, k, m in difflib.SequenceMatcher(None, A, C).get_opcodes() if o != 'equal']
         print(f"{'NGHỜ' if d < .85 else 'ổn  '} {d:.2f} {s['id']} [{who}] {chu}\n          máy nghe: {r}" + (f"\n          lệch: {' · '.join(lech)}" if lech else ''), flush=True)
-print(f'{n} câu, {xau} câu cần xem lại'); sys.exit(0)
+print(f'{n} câu, {xau} câu cần xem lại')
+if not chon:   # dấu cho tools/buoc.py: lời và giọng này đã được nghe lại
+    import hashlib; h = ' '.join(s.get('vo', '') for s in F['scenes']) + json.dumps({k: v.get('voice') for k, v in F['cast'].items()}, ensure_ascii=False); open(f'{B}/nghe.txt', 'w').write(hashlib.md5(h.encode()).hexdigest() + f'\n{n} câu, {xau} nghi ngờ\n')
+sys.exit(0)
