@@ -44,6 +44,8 @@ Nét mặt phải **đổi trong lúc máy đang quay**: đầu cú máy một `
 | có thú lớn (lừa, ngựa, bò, lạc đà) | thú cách người **từ 1.5**, ví dụ (−1.75, −0.45) với người ở (0, 0.2) | 30 | `full`; cảnh đông thì để thú ngoài khung |
 | thú nhỏ | trước và chếch bên, (1.6, 0.5) | xoay vào giữa | không chắn mặt, không chắn em bé |
 
+Gậy, chổi, đồ dài cầm tay chắn ngang mắt ở cú `close`/`medium`: đặt `"hold":"none"` cho cú đó.
+
 Cú cận một người trong cảnh đông: `place` người khác ra (3.4, −3) với `"snap": true`, cú sau đặt lại.
 
 ## 5. Ánh sáng

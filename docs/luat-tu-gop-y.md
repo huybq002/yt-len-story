@@ -11,6 +11,7 @@ Mỗi dòng là một lỗi đã từng bị chê và phải sửa. Đọc hết
 | Nhạc nền lấn giọng | Nhạc luôn dưới giọng rõ rệt | mức mặc định trong `audio.py` |
 | Mặt nhân vật bị che, tay dính vào miệng (Giô-sép trong chuồng) | Khung xem thử: thấy trọn mặt người chính, không ai hay con vật nào chắn mặt hay em bé | `render.mjs` cảnh báo + soi mắt |
 | Đầu con lừa dính vào đầu Giô-sép ở cảnh cuối | Thú lớn (lừa, lạc đà) vươn cổ ra trước chừng 0,8: đặt cách người ít nhất 1,5, quay đầu ra chỗ trống; cảnh đông người thì để thú ngoài khung. Soi ở đầu và cuối mỗi cú máy (`U=.1,.9`) | `check.py` chặn khi quá gần, `soi.sh` báo "xuyên vào đầu" + soi mắt |
+| (tự soi, phim Con chiên lạc) Đồ cầm ghép bằng nhiều khối trông rời từng mảnh | Đồ quan trọng của truyện phải là đạo cụ liền khối trong `engine/props.js`; chưa có thì báo người dùng, đừng ghép tạm cho khoảnh khắc chính | soi mắt |
 | Mí mắt lồi, đốm trắng lúc mắt mở một nửa | Soi mắt ở lúc mở hẳn, mở nửa, chớp, cúi đầu mỗi khi đụng tới `engine/cast.js` | soi mắt |
 | Cùng một nơi mà mỗi lúc một khung cảnh (chuồng lúc sinh, nhà lúc dâng lễ) | Lập danh sách nơi chốn trước; cùng nơi thì cùng `set`, `seed`, màu. Khai trong khóa `noi` | `check.py` chặn |
 | Cỏ, hoa treo lơ lửng | Mọi thứ mọc hay đứng trên đất phải lấy độ cao từ `S.floor(x, z)`, gốc cắm dưới mặt đất; không gắn cây cỏ theo máy quay. Người và đồ có `y` mà không có cánh hay chỗ đỡ là lỗi | engine, `check.py` chặn + soi mắt ở cú máy thấp, cú có `rise`/`fall` |

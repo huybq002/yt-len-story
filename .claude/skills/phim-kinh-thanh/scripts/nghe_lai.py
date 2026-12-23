@@ -9,16 +9,27 @@ for f in (P, f'{B}/timeline.json', f'{B}/audio.wav'):
 if os.path.getmtime(P) > os.path.getmtime(f'{B}/timeline.json'): print('⚠️  phim.json mới hơn bản tiếng: chạy lại python3 tools/audio.py', ten)
 def loi(vo):
     """[(người nói, lời)] theo đúng thứ tự; gộp phần liền nhau cùng người, như tools/audio.py"""
-    out = []
+    out = []; ngat = False
     for p in vo.split('|'):
         who = 'narrator'
+        if not p.strip(): ngat = True   # cú máy không lời (hush): tiếng ngắt thành dòng mới
         for q in re.split(r'(\[[^\]]+\])', p):
             if re.fullmatch(r'\[[^\]]+\]', q): who = 'narrator' if q == '[ke]' else '+'.join(w.strip() for w in q[1:-1].split('+')); continue
             if not q.strip(): continue
-            if out and out[-1][0] == who: out[-1][1] += ' ' + q.strip()
+            if out and out[-1][0] == who and not ngat: out[-1][1] += ' ' + q.strip()
             else: out.append([who, q.strip()])
+            ngat = False
     return out
-def gon(s): return re.sub(r'[^\w ]', '', unicodedata.normalize('NFC', s).lower().replace('-', ' '))
+SO = 'không một hai ba bốn năm sáu bảy tám chín'.split()
+def doc_so(m):   # máy hay chép "99" thay cho "chín mươi chín"
+    k = int(m[0])
+    if k > 999: return m[0]
+    t, c, d = k // 100, k // 10 % 10, k % 10; o = [SO[t], 'trăm'] if t else []
+    if c: o += ['mười'] if c == 1 else [SO[c], 'mươi']
+    elif t and d: o.append('linh')
+    if d or not o: o.append('mốt' if d == 1 and c > 1 else 'lăm' if d == 5 and c else SO[d])
+    return ' '.join(o)
+def gon(s): return re.sub(r'\d+', doc_so, re.sub(r'[^\w ]', '', unicodedata.normalize('NFC', s).lower().replace('-', ' ')))
 M = WhisperModel(os.environ.get('ASR', 'medium'), device='cpu', compute_type='int8', cpu_threads=int(os.environ.get('LUONG', 4)))
 T = json.load(open(f'{B}/timeline.json')); F = json.load(open(P)); n = xau = 0
 x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f'{B}/audio.wav', '-ar', '16000', '-ac', '1', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32)
@@ -27,6 +38,7 @@ for s in T['scenes']:
     if chon and s['id'] not in chon: continue
     L, K = s['lines'], loi(vo.get(s['id'], '')); t0 = s['start']
     khop = [l['who'] for l in L] == [w for k, _ in K for w in k.split('+')]  # đồng thanh: mỗi người một dòng, chỉ nghe một lần
+    if not tat and all(w == 'narrator' for w, _ in K): continue   # cảnh chỉ có người kể: không có gì để nghe
     if L and not khop: print(f"⚠️  {s['id']}: không ghép được lời với tiếng, bỏ qua"); xau += 1; continue
     i = 0
     for who, chu in K:

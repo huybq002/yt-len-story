@@ -46,7 +46,7 @@ Khuôn mặt: `skin` · `hair` + `hairStyle` (`curly short long bun pigtails bal
 
 `{"id", "set", "time", "weather", "seed", "music", "actors", "props", "shots", "transition"}`
 
-- `set`: `bethlehem` (phố đá đêm) `doorway` (cửa quán, `open:true` mở cửa) `village countryside meadow hill garden forest snow desert beach sea river mountain clouds underwater moon room stable cave`. `countryside` = làng quê Việt (nhà tranh, tre, lúa). `room` nhận thêm `wall`, `floor`, `curtain`, `bare:true`. `sea`: nhân vật cần đứng trên `boat` (đặt `y` 0.35).
+- `set`: `bethlehem` (phố đá đêm) `doorway` (cửa quán, `open:true` mở cửa) `village countryside meadow hill garden forest snow desert beach sea river mountain clouds underwater moon room stable cave`. `countryside` = làng quê Việt (nhà tranh, tre, lúa). `room` nhận thêm `wall`, `floor`, `curtain`, `bare:true`. `mountain` nhận `bare:true`: núi đá khô vùng Kinh Thánh, không tuyết, không thông. `sea`: nhân vật cần đứng trên `boat` (đặt `y` 0.35).
 - `time`: `day dawn sunset dusk night storm`. `weather`: `none dust snow rain leaves petals fireflies bubbles sparkle`.
 - `hill` nhận `town:true`: thành phố xa trên đồi.
 - `seed`: đổi số để bố cục cây cối khác đi. `transition:"cut"`: cắt thẳng sang cảnh *này*.
@@ -56,7 +56,7 @@ Khuôn mặt: `skin` · `hair` + `hairStyle` (`curly short long bun pigtails bal
 **`actors`**: `{"who","at":[x,z],"y":0,"do","mood","face","hold","ride","scale"}`
 - `face`: `camera left right left-front right-front away`, id nhân vật/đạo cụ, hoặc số độ.
 - `look`: hướng nhìn (mắt đi trước, đầu theo sau): id, `camera up down none` hoặc `[x,y,z]`.
-- `hold`: `baby` (bế em bé, đi với `do:"cradle"`), tên đạo cụ hoặc `{"type":"flower","color":"#fff","scale":1}`; `"none"` để buông. `ride`: id con thú đang cưỡi.
+- `hold`: `baby` (bế em bé, đi với `do:"cradle"`), `lamb` (chiên vắt qua hai vai), tên đạo cụ hoặc `{"type":"flower","color":"#fff","scale":1}`; `"none"` để buông. `ride`: id con thú đang cưỡi.
 
 **`mood`**: `happy joy calm neutral sad cry angry scared surprised sleepy peaceful worried sly awe tender tired determined laugh`.
 

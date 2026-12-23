@@ -16,7 +16,7 @@ Các dòng "dễ kể sai" đã đối chiếu với World English Bible (bible-
 | Giô-na | Giô-na 1–4 | sea, underwater, beach | im lặng trong bụng cá |
 | Giáng sinh | Lu-ca 1–2; Ma-thi-ơ 1–2 | đã có `phim/giang-sinh` | máng cỏ |
 | Người Sa-ma-ri nhân lành | Lu-ca 10:25-37 | desert, doorway | người lạ dừng lại |
-| Con chiên lạc | Lu-ca 15:1-7 | hill, mountain | vác chiên trên vai |
+| Con chiên lạc | Lu-ca 15:1-7 | hill, mountain (`bare:true`) | vác chiên trên vai (`hold:"lamb"`); mẫu: `phim/con-chien-lac` |
 | Người con trở về | Lu-ca 15:11-32 | village, countryside | người cha chạy ra |
 | Bão yên trên biển hồ | Mác 4:35-41 | sea (time `storm`) | biển lặng đột ngột |
 | Năm cái bánh hai con cá | Giăng 6:1-15 và ba sách kia | meadow, hill | cậu bé đưa giỏ |

@@ -4,7 +4,7 @@ python3 tools/mau.py <tình huống>    in JSON của cảnh mẫu
 python3 tools/mau.py kich-ban <phim> tạo khung phim/<phim>/kich-ban.md"""
 import json, os, sys
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-G, T = 'giang-sinh', 'tho-bong-so-bong-toi'
+G, T, L = 'giang-sinh', 'tho-bong-so-bong-toi', 'con-chien-lac'
 M = {
  'mo-dau-so-hai': (T, 'phong-ngu', 'mở phim: một nhân vật, một nỗi sợ, mặt đổi dần từ sợ sang quyết tâm'),
  'su-la-hien-ra': (G, 'truyen-tin', 'im lặng nín thở → nhân vật kỳ lạ hiện ra → sợ → nghe → đáp lời'),
@@ -25,6 +25,10 @@ M = {
  'dong-ca': (G, 'thien-binh', 'năm nhân vật xếp hai hàng so le cùng hát'),
  'dang-qua': (G, 'dang-le', 'năm người quanh nhân vật chính, không ai che ai'),
  'nhin-len-troi': (G, 'sao-dan-duong', 'từ sau lưng nhìn lên, rồi thấy mặt ngước lên'),
+ 'giang-day-ngoai-troi': (L, 'hoi', 'người thầy đứng giữa sau, người ngồi nghe và người phản đối hai bên'),
+ 'tim-kiem': (L, 'tim', 'toàn cảnh nhỏ bé → cận mệt mỏi → im lặng, thấy thứ cần tìm → cận mừng rỡ'),
+ 'vac-ve-nha': (L, 'thay', 'quỳ xuống ôm, vác lên vai, đi về'),
+ 'xom-gieng-chung-vui': (L, 've', 'người về giữa phố, hai người hai bên ngạc nhiên rồi reo vui'),
  'ket-tran-day-hy-vong': (T, 'ngoi-sao', 'hai bạn cùng nhìn lên, máy nâng, reo vui'),
  'ket-am-ap': (G, 'em-ma-nu-en', 'cận → hai người → máy nâng dần lên bầu trời, chào người xem'),
 }

@@ -47,7 +47,9 @@ Bản dịch tiếng Việt hiện đại còn bản quyền: diễn lại bằn
 
 Lấy sẵn từ `assets/nhan-vat.json` (chép khối cần dùng vào `cast`). Đây là dàn đã dựng thành phim; dùng lại để Ma-ri của phim này trông giống Ma-ri của phim khác.
 
-`maria`/`maria0` (đang mang thai), `giuse`, `be`, `thiensu`, `ts2`–`ts5` (thiên sứ nhỏ), `muc1`–`muc3` (người chăn chiên: cao, già, cậu bé), `nha1`–`nha3` (nhà thông thái), `herot` (vua), `sugia` (sứ giả), `lua`, `cuu1`, `cuu2`, `lacda`.
+`maria`/`maria0` (đang mang thai), `giuse`, `be`, `thiensu`, `ts2`–`ts5` (thiên sứ nhỏ), `muc1`–`muc3` (người chăn chiên: cao, già, cậu bé), `nha1`–`nha3` (nhà thông thái), `herot` (vua), `sugia` (sứ giả), `lua`, `cuu1`, `cuu2`, `lacda`, `giesu` (Chúa Giê-xu người lớn).
+
+Người chăn vác chiên: `"hold": "lamb"` (chiên vắt qua hai vai), đừng tự ghép bằng `build`; người đứng cạnh cách ít nhất 1.5 vì đầu chiên ló ra; cú `medium` đặt `"dist": 1.42` để không cắt mất đầu chiên.
 
 Vai mới: đổi `shape`, màu áo, râu tóc, một món nhận diện; da ngăm và nâu như người vùng Trung Đông. Hào quang (`halo`) chỉ dành cho thiên sứ, trừ khi người dùng muốn khác.
 
@@ -58,7 +60,8 @@ Giọng VieNeu đã thử với tên Kinh Thánh:
 | thiên sứ, vai uy nghi | Thiền Tâm Đức | 1 (vốn đã chậm) |
 | Đức Maria (người dùng đã nghe và chọn, giữ cho mọi phim) | Mỹ Duyên | .88 |
 | phụ nữ khác | Trúc Ly, Quỳnh Anh, Ngọc Linh | .86 |
-| đàn ông | Quốc Tuấn, Minh Đức | .92 |
+| Chúa Giê-xu | Minh Đức hoặc Đức Trí (chờ người dùng chọn) | .9 |
+| đàn ông | Quốc Tuấn | .92 |
 | ông già | Phạm Tuyên, pitch −1.5 | .93 |
 | cậu bé | Đoan Trang, pitch +3 | .92 |
 | thiên sứ nhỏ | Ngọc Huyền; Đoan Trang, pitch +1 | .86 |

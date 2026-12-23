@@ -19,5 +19,6 @@
   "herot": {"type": "human", "shape": "beo", "skin": "#d09a72", "robe": "#5a2a6a", "coat": "#8a2434", "trim": "#e3b04a", "hair": "#2a1a14", "beard": "#2a1a14", "hat": "crown", "nose": "#c08560"},
   "sugia": {"type": "human", "shape": "cao", "skin": "#d9a07a", "robe": "#9a3a34", "cape": "#e0d2b4", "belt": "#7a4a2a", "hair": "#5a3a22", "hairStyle": "short", "voice": {"vieneu": "Minh Đức", "pitch": 0, "speed": 0.92}},
   "ts4": {"type": "human", "shape": "nho", "height": 0.8, "skin": "#7a4a34", "robe": "#f2e6c8", "belt": "#e3b04a", "hair": "#1c1210", "halo": true, "wings": true, "nose": "#98603e", "hairStyle": "curly", "voice": {"vieneu": "Đoan Trang", "pitch": 1, "speed": 0.86}},
-  "ts5": {"type": "human", "shape": "nho", "height": 0.8, "skin": "#f0c4a2", "robe": "#dfe8f6", "belt": "#e3b04a", "hair": "#d9a648", "hairStyle": "long", "halo": true, "wings": true}
+  "ts5": {"type": "human", "shape": "nho", "height": 0.8, "skin": "#f0c4a2", "robe": "#dfe8f6", "belt": "#e3b04a", "hair": "#d9a648", "hairStyle": "long", "halo": true, "wings": true},
+  "giesu": {"type": "human", "shape": "cao", "skin": "#cd9168", "robe": "#f1e9da", "sash": "#a8323a", "trim": "#c9a05a", "hair": "#5a3420", "hairStyle": "long", "beard": "#5a3420", "nose": "#bd7850", "voice": {"vieneu": "Minh Đức", "pitch": 0, "speed": 0.9, "luot": 1}}
 }

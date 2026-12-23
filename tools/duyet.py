@@ -33,7 +33,8 @@ if __name__ == '__main__':
         D = doc(n); o = [DAU.format(F['title'].replace('\n', ' '), n), '| ' + ' | '.join(COT) + ' |', '|' + '---|' * len(COT)]; moi = 0
         for s in F['scenes']:
             i, h = s['id'], dau(F, s); r = D.get(i)
-            if not r or r[1] != h: r = [i, h] + [''] * 6 + ['không' if not bao(n, i) else '']; moi += 1
+            if not r or r[1] != h: r = [i, h] + [''] * 6 + ['không' if not bao(n, i) else '']
+            moi += not r[2]
             o.append('| ' + ' | '.join(r) + ' |')
         open(f'{R}/phim/{n}/duyet.md', 'w').write('\n'.join(o) + '\n'); print(f'phim/{n}/duyet.md: {moi} cảnh cần duyệt'); sys.exit()
     E = kiem(n); [print('❌', e) for e in E]; print('Duyệt hình:', f'CHƯA XONG ({len(E)} mục)' if E else 'ĐẠT'); sys.exit(bool(E))
