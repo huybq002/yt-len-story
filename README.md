@@ -58,3 +58,7 @@ Quy trình không dựa vào model mạnh: hình, giọng, nhạc do máy dựng
 - `phim/giang-sinh`: Chúa giáng sinh theo Lu-ca và Ma-thi-ơ.
 - `phim/nguoi-sa-ma-ri`: người Sa-ma-ri nhân lành theo Lu-ca 10:25-37.
 - `phim/con-chien-lac`: dụ ngôn con chiên lạc theo Lu-ca 15:1-7.
+
+## Lệnh tắt
+
+Gõ `kinh-thánh` (hoặc `/kinh-thanh`), có thể kèm tên truyện: tự research, viết kịch bản và dựng video.

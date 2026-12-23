@@ -3,6 +3,7 @@
 Engine làm phim hoạt hình len (three.js + giọng đọc + nhạc tự phối). Người dùng nói tiếng Việt.
 
 - Người dùng đưa một ý tưởng truyện/video → dùng skill `lam-phim`, làm trọn đến MP4, không hỏi lại những gì tự quyết được.
+- Người dùng chỉ gõ `kinh-thánh` hoặc `kinh-thanh` (có thể kèm tên truyện) → dùng skill `kinh-thanh`: tự chọn truyện, research, viết kịch bản, dựng video.
 - Truyện Kinh Thánh → skill `phim-kinh-thanh` (lớp riêng đặt trên `lam-phim`).
 - **Trước khi viết và trước khi giao phim: đọc `docs/luat-tu-gop-y.md`** (các lỗi người dùng từng phải nhắc). Người dùng góp ý sửa thêm điều gì thì sửa xong ghi thêm luật vào đó, kèm kiểm tra tự động nếu máy kiểm được.
 - Luôn research trước khi viết hay sửa kịch bản: ghi vào `phim/<slug>/nguon.md`, `tools/check.py` chặn phim chưa có.
