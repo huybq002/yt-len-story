@@ -60,7 +60,7 @@ Giọng VieNeu đã thử với tên Kinh Thánh:
 | thiên sứ, vai uy nghi | Thiền Tâm Đức | 1 (vốn đã chậm) |
 | Đức Maria (người dùng đã nghe và chọn, giữ cho mọi phim) | Mỹ Duyên | .88 |
 | phụ nữ khác | Trúc Ly, Quỳnh Anh, Ngọc Linh | .86 |
-| Chúa Giê-xu | Minh Đức hoặc Đức Trí (chờ người dùng chọn) | .9 |
+| Chúa Giê-xu (người dùng đã nghe và chọn, giữ cho mọi phim) | Đức Trí | .9 |
 | đàn ông | Quốc Tuấn | .92 |
 | ông già | Phạm Tuyên, pitch −1.5 | .93 |
 | cậu bé | Đoan Trang, pitch +3 | .92 |

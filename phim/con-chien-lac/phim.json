@@ -1,0 +1,1363 @@
+{
+ "title": "Con chiên lạc",
+ "format": "9:16",
+ "narrator": "ke-chuyen-nu",
+ "music": "am-ap",
+ "logline": "Dụ ngôn con chiên lạc, Lu-ca 15:1-7",
+ "noi": {
+  "doi-giang": [
+   "hoi",
+   "troi"
+  ],
+  "suon-nui": [
+   "tim",
+   "thay"
+  ]
+ },
+ "cast": {
+  "giesu": {
+   "type": "human",
+   "shape": "cao",
+   "skin": "#cd9168",
+   "robe": "#f1e9da",
+   "sash": "#a8323a",
+   "trim": "#c9a05a",
+   "hair": "#5a3420",
+   "hairStyle": "long",
+   "beard": "#5a3420",
+   "nose": "#bd7850",
+   "voice": {
+    "vieneu": "Đức Trí",
+    "pitch": 0,
+    "speed": 0.9,
+    "luot": 1
+   }
+  },
+  "chan": {
+   "type": "human",
+   "shape": "thuong",
+   "skin": "#b87a54",
+   "robe": "#76533a",
+   "veil": "#b8483a",
+   "band": "#2e2220",
+   "open": 0.95,
+   "hair": "#2e1c14",
+   "beard": "#2e1c14",
+   "nose": "#a8683f",
+   "voice": {
+    "vieneu": "Quốc Tuấn",
+    "pitch": 0,
+    "speed": 0.92
+   }
+  },
+  "biet": {
+   "type": "human",
+   "shape": "gay",
+   "skin": "#d09a72",
+   "robe": "#2f3f6a",
+   "coat": "#d9cfb8",
+   "belt": "#c9a05a",
+   "veil": "#e9e2d0",
+   "band": "#2f3f6a",
+   "open": 0.95,
+   "hair": "#8a827a",
+   "beard": "#9a928a",
+   "longBeard": true,
+   "nose": "#c08560"
+  },
+  "thue": {
+   "type": "human",
+   "shape": "beo",
+   "skin": "#c98d64",
+   "robe": "#8a5a2a",
+   "coat": "#4a6a5a",
+   "belt": "#e0b04a",
+   "hair": "#241610",
+   "hairStyle": "curly",
+   "beard": "#241610",
+   "nose": "#b87850"
+  },
+  "ban1": {
+   "type": "human",
+   "shape": "lun",
+   "skin": "#cf9670",
+   "robe": "#b0703a",
+   "veil": "#3f6480",
+   "band": "#e0cc9c",
+   "open": 0.95,
+   "hair": "#b8b2aa",
+   "beard": "#c9c4bc",
+   "longBeard": true,
+   "nose": "#c07c58"
+  },
+  "ban2": {
+   "type": "human",
+   "shape": "nho",
+   "height": 0.94,
+   "robe": "#8a4a6a",
+   "hair": "#3a2218",
+   "veil": "#e8c98a",
+   "open": 1.0
+  },
+  "lac": {
+   "type": "sheep",
+   "height": 0.72,
+   "color": "#f6f0e2"
+  },
+  "cuu1": {
+   "type": "sheep"
+  },
+  "cuu2": {
+   "type": "sheep",
+   "height": 0.85
+  },
+  "cuu3": {
+   "type": "sheep",
+   "height": 0.95
+  },
+  "cuu4": {
+   "type": "sheep",
+   "height": 0.8
+  },
+  "cuu5": {
+   "type": "sheep",
+   "height": 0.9
+  },
+  "cuu6": {
+   "type": "sheep",
+   "height": 0.75
+  }
+ },
+ "scenes": [
+  {
+   "id": "hoi",
+   "set": "hill",
+   "time": "day",
+   "seed": 4,
+   "musicGain": 0.8,
+   "vo": "Người ta xầm xì: sao ông ấy lại ăn chung với kẻ có tội? | Chúa Giê-xu liền kể: | [giesu] Ai có trăm con chiên, lạc một con, mà chẳng đi tìm?",
+   "actors": [
+    {
+     "who": "giesu",
+     "at": [
+      0,
+      -0.6
+     ],
+     "face": 0,
+     "mood": "calm",
+     "look": "biet"
+    },
+    {
+     "who": "biet",
+     "at": [
+      1.15,
+      0.35
+     ],
+     "face": -14,
+     "mood": "angry",
+     "look": "giesu"
+    },
+    {
+     "who": "thue",
+     "at": [
+      -1.1,
+      0.3
+     ],
+     "face": 34,
+     "do": "sit",
+     "mood": "worried",
+     "look": "biet"
+    }
+   ],
+   "props": [
+    {
+     "type": "rock",
+     "at": [
+      -1.3,
+      0.1
+     ],
+     "scale": 0.9
+    },
+    {
+     "type": "bread",
+     "at": [
+      -0.45,
+      0.6
+     ]
+    },
+    {
+     "type": "rock",
+     "at": [
+      -0.45,
+      0.6
+     ],
+     "scale": 0.55
+    },
+    {
+     "type": "bush",
+     "at": [
+      2.3,
+      -2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "giesu",
+       "biet",
+       "thue"
+      ],
+      "move": "push",
+      "side": 4,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "biet",
+       "do": "point",
+       "at": 0.05
+      },
+      {
+       "who": "thue",
+       "mood": "sad",
+       "look": "down",
+       "at": 0.45
+      }
+     ],
+     "sfx": [
+      {
+       "name": "suspense",
+       "at": 0,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "push",
+      "side": -8
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "mood": "tender",
+       "look": "thue"
+      },
+      {
+       "who": "thue",
+       "place": [
+        -3.4,
+        -1
+       ]
+      },
+      {
+       "who": "giesu",
+       "do": "hand-heart",
+       "mood": "happy",
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "giesu",
+       "biet",
+       "thue"
+      ],
+      "move": "push",
+      "side": -6,
+      "dist": 0.95,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "talk",
+       "look": "biet"
+      },
+      {
+       "who": "thue",
+       "place": [
+        -1.1,
+        0.3
+       ],
+       "snap": true
+      },
+      {
+       "who": "biet",
+       "do": "idle",
+       "mood": "neutral",
+       "at": 0.3
+      },
+      {
+       "who": "thue",
+       "mood": "awe",
+       "look": "giesu",
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lac",
+   "set": "meadow",
+   "time": "sunset",
+   "seed": 7,
+   "musicGain": 0.85,
+   "vo": "Có người kia nuôi một trăm con chiên. | Rồi một con đi lạc. | Anh để chín mươi chín con ngoài đồng, | đi tìm con lạc cho bằng được.",
+   "actors": [
+    {
+     "who": "chan",
+     "at": [
+      0.2,
+      -0.3
+     ],
+     "face": -10,
+     "hold": "stick",
+     "mood": "happy",
+     "look": "cuu1"
+    },
+    {
+     "who": "lac",
+     "at": [
+      1.15,
+      0.45
+     ],
+     "face": 60
+    },
+    {
+     "who": "cuu1",
+     "at": [
+      -1.35,
+      -0.4
+     ],
+     "face": 40
+    },
+    {
+     "who": "cuu2",
+     "at": [
+      -0.7,
+      -1.5
+     ],
+     "face": 10
+    },
+    {
+     "who": "cuu3",
+     "at": [
+      1.0,
+      -1.9
+     ],
+     "face": -20
+    },
+    {
+     "who": "cuu4",
+     "at": [
+      1.5,
+      -1.0
+     ],
+     "face": -50
+    },
+    {
+     "who": "cuu5",
+     "at": [
+      -2.0,
+      -1.6
+     ],
+     "face": 30
+    },
+    {
+     "who": "cuu6",
+     "at": [
+      -1.2,
+      0.65
+     ],
+     "face": 55
+    }
+   ],
+   "props": [
+    {
+     "type": "rock",
+     "at": [
+      -2.3,
+      0.2
+     ]
+    },
+    {
+     "type": "bush",
+     "at": [
+      2.6,
+      -2.4
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "wide",
+      "on": "all",
+      "move": "push",
+      "side": 4
+     },
+     "act": [
+      {
+       "who": "chan",
+       "do": "point",
+       "at": 0.3
+      }
+     ],
+     "sfx": [
+      {
+       "name": "baa",
+       "at": 0.1
+      },
+      {
+       "name": "baa",
+       "at": 0.6,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "lac",
+      "move": "push",
+      "side": -6,
+      "dist": 1.15
+     },
+     "act": [
+      {
+       "who": "lac",
+       "do": "walk",
+       "to": [
+        2.7,
+        -0.3
+       ],
+       "in": 3
+      },
+      {
+       "who": "chan",
+       "place": [
+        -1.6,
+        -1.0
+       ],
+       "snap": true
+      }
+     ],
+     "sfx": [
+      {
+       "name": "baa",
+       "at": 0.45,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "chan",
+      "move": "push",
+      "side": 6
+     },
+     "act": [
+      {
+       "who": "chan",
+       "place": [
+        0.2,
+        0.2
+       ],
+       "snap": true,
+       "face": 6,
+       "mood": "happy",
+       "hold": "none",
+       "do": "idle",
+       "look": "left"
+      },
+      {
+       "who": "chan",
+       "mood": "surprised",
+       "look": "right",
+       "at": 0.35
+      },
+      {
+       "who": "chan",
+       "mood": "sad",
+       "at": 0.6
+      },
+      {
+       "who": "lac",
+       "place": [
+        5,
+        -3
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.35
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "chan",
+      "move": "pull",
+      "side": -8
+     },
+     "act": [
+      {
+       "who": "chan",
+       "place": [
+        -0.3,
+        -0.5
+       ],
+       "snap": true,
+       "mood": "determined",
+       "look": "none",
+       "face": 30,
+       "hold": "stick"
+      },
+      {
+       "who": "chan",
+       "do": "walk",
+       "to": [
+        0.6,
+        1.0
+       ],
+       "at": 0.3
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tim",
+   "set": "mountain",
+   "time": "sunset",
+   "seed": 9,
+   "musicGain": 0.75,
+   "transition": "cut",
+   "vo": "Anh tìm khắp dốc đá, | hết bụi này đến bụi khác, | | cho đến khi tìm thấy.",
+   "actors": [
+    {
+     "who": "chan",
+     "at": [
+      -1.2,
+      -2.1
+     ],
+     "face": 25,
+     "hold": "stick",
+     "mood": "determined"
+    },
+    {
+     "who": "lac",
+     "at": [
+      1.2,
+      -0.9
+     ],
+     "face": -35,
+     "mood": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "rock",
+     "at": [
+      -2.0,
+      -0.2
+     ],
+     "scale": 1.6
+    },
+    {
+     "type": "rock",
+     "at": [
+      2.2,
+      -1.6
+     ],
+     "scale": 2
+    },
+    {
+     "type": "bush",
+     "at": [
+      1.75,
+      -0.55
+     ],
+     "scale": 0.9
+    },
+    {
+     "type": "bush",
+     "at": [
+      0.65,
+      -1.4
+     ],
+     "scale": 1.1
+    },
+    {
+     "type": "rock",
+     "at": [
+      -0.4,
+      -2.6
+     ],
+     "scale": 1.8
+    },
+    {
+     "type": "light",
+     "at": [
+      0,
+      1.4
+     ],
+     "y": 1.8,
+     "i": 2.2,
+     "d": 8,
+     "color": "#ffd9a0"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "epic",
+      "on": "chan",
+      "move": "pan-right",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "chan",
+       "do": "walk",
+       "to": [
+        -0.45,
+        -0.1
+       ],
+       "in": 6
+      },
+      {
+       "who": "lac",
+       "place": [
+        5,
+        -3
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "name": "wind-gust",
+       "at": 0.1,
+       "gain": 0.7
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "chan",
+      "move": "push",
+      "side": 8
+     },
+     "act": [
+      {
+       "who": "chan",
+       "place": [
+        -0.2,
+        0.1
+       ],
+       "snap": true,
+       "face": 8,
+       "mood": "worried",
+       "hold": "none",
+       "look": "left"
+      },
+      {
+       "who": "chan",
+       "mood": "tired",
+       "look": "right",
+       "at": 0.55
+      }
+     ],
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "hush": true,
+     "dur": 1.8,
+     "camera": {
+      "size": "full",
+      "on": "lac",
+      "move": "push",
+      "side": -8,
+      "angle": "high"
+     },
+     "act": [
+      {
+       "who": "lac",
+       "place": [
+        0.5,
+        0.1
+       ],
+       "snap": true
+      },
+      {
+       "who": "chan",
+       "place": [
+        -4,
+        -2
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "name": "baa",
+       "at": 0.25
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "chan",
+      "move": "push",
+      "side": -4
+     },
+     "post": 0.3,
+     "act": [
+      {
+       "who": "lac",
+       "place": [
+        5,
+        -3
+       ]
+      },
+      {
+       "who": "chan",
+       "place": [
+        -0.2,
+        0.1
+       ],
+       "snap": true,
+       "face": 14,
+       "mood": "surprised",
+       "look": "right"
+      },
+      {
+       "who": "chan",
+       "mood": "joy",
+       "at": 0.55
+      }
+     ],
+     "sfx": [
+      {
+       "name": "swell",
+       "at": 0.1,
+       "gain": 0.8
+      }
+     ]
+    }
+   ],
+   "bare": true
+  },
+  {
+   "id": "thay",
+   "set": "mountain",
+   "time": "dusk",
+   "seed": 9,
+   "musicGain": 1.0,
+   "transition": "cut",
+   "vo": "Tìm được rồi, anh mừng rỡ | vác chiên lên vai, | đi một mạch về nhà.",
+   "actors": [
+    {
+     "who": "chan",
+     "at": [
+      -0.55,
+      0.1
+     ],
+     "face": 22,
+     "do": "kneel",
+     "mood": "joy",
+     "look": "lac"
+    },
+    {
+     "who": "lac",
+     "at": [
+      0.6,
+      0.45
+     ],
+     "face": -60,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "rock",
+     "at": [
+      -2.0,
+      -0.2
+     ],
+     "scale": 1.6
+    },
+    {
+     "type": "rock",
+     "at": [
+      2.2,
+      -1.6
+     ],
+     "scale": 2
+    },
+    {
+     "type": "bush",
+     "at": [
+      1.75,
+      -0.55
+     ],
+     "scale": 0.9
+    },
+    {
+     "type": "bush",
+     "at": [
+      0.65,
+      -1.4
+     ],
+     "scale": 1.1
+    },
+    {
+     "type": "rock",
+     "at": [
+      -0.4,
+      -2.6
+     ],
+     "scale": 1.8
+    },
+    {
+     "type": "light",
+     "at": [
+      0.2,
+      1.5
+     ],
+     "y": 1.6,
+     "i": 3,
+     "d": 8,
+     "color": "#ffd9a0"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "chan",
+       "lac"
+      ],
+      "move": "push",
+      "side": 4
+     },
+     "act": [
+      {
+       "who": "chan",
+       "mood": "tender",
+       "at": 0.3
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0
+      },
+      {
+       "name": "baa",
+       "at": 0.4,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "chan",
+      "move": "push",
+      "side": -5,
+      "dist": 1.42,
+      "angle": "low"
+     },
+     "act": [
+      {
+       "who": "lac",
+       "place": [
+        5,
+        -3
+       ]
+      },
+      {
+       "who": "chan",
+       "place": [
+        0,
+        0.2
+       ],
+       "snap": true,
+       "face": 4,
+       "do": "idle",
+       "hold": "lamb",
+       "mood": "happy",
+       "look": "camera"
+      },
+      {
+       "who": "chan",
+       "mood": "joy",
+       "at": 0.4
+      }
+     ],
+     "sfx": [
+      {
+       "name": "shimmer",
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "chan",
+      "move": "pull",
+      "side": 8
+     },
+     "post": 0.3,
+     "act": [
+      {
+       "who": "chan",
+       "place": [
+        -0.9,
+        -0.9
+       ],
+       "snap": true,
+       "face": 35,
+       "mood": "happy",
+       "look": "none"
+      },
+      {
+       "who": "chan",
+       "do": "walk",
+       "to": [
+        0.5,
+        0.7
+       ],
+       "in": 4
+      }
+     ],
+     "sfx": [
+      {
+       "name": "baa",
+       "at": 0.5,
+       "gain": 0.5
+      }
+     ]
+    }
+   ],
+   "bare": true
+  },
+  {
+   "id": "ve",
+   "set": "village",
+   "time": "dusk",
+   "seed": 3,
+   "musicGain": 1.05,
+   "vo": "Đến nhà, anh gọi bạn bè, hàng xóm: | [chan] Hãy chung vui với tôi! | [chan] Tôi đã tìm được con chiên lạc!",
+   "actors": [
+    {
+     "who": "chan",
+     "at": [
+      0,
+      -1.9
+     ],
+     "face": 0,
+     "hold": "lamb",
+     "mood": "joy"
+    },
+    {
+     "who": "ban1",
+     "at": [
+      -1.25,
+      0.1
+     ],
+     "face": 16,
+     "mood": "calm",
+     "look": "chan"
+    },
+    {
+     "who": "ban2",
+     "at": [
+      1.35,
+      0.25
+     ],
+     "face": -28,
+     "mood": "calm",
+     "look": "chan"
+    }
+   ],
+   "props": [
+    {
+     "type": "light",
+     "at": [
+      0,
+      1.4
+     ],
+     "y": 1.9,
+     "i": 3.2,
+     "d": 8,
+     "color": "#ffd9a0"
+    },
+    {
+     "type": "lantern",
+     "at": [
+      -1.8,
+      0.5
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "chan",
+       "ban1",
+       "ban2"
+      ],
+      "move": "push",
+      "side": 0,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "chan",
+       "do": "walk",
+       "to": [
+        0,
+        -0.35
+       ],
+       "in": 2.6
+      },
+      {
+       "who": "ban1",
+       "mood": "surprised",
+       "at": 0.5
+      },
+      {
+       "who": "ban2",
+       "mood": "surprised",
+       "at": 0.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.1
+      },
+      {
+       "name": "door-open",
+       "at": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "chan",
+      "move": "push",
+      "side": 6,
+      "dist": 1.42
+     },
+     "act": [
+      {
+       "who": "chan",
+       "place": [
+        0,
+        0.15
+       ],
+       "snap": true,
+       "face": 6,
+       "look": "camera"
+      },
+      {
+       "who": "ban1",
+       "place": [
+        -3.4,
+        -2
+       ]
+      },
+      {
+       "who": "ban2",
+       "place": [
+        3.4,
+        -1
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "name": "baa",
+       "at": 0.6,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "chan",
+       "ban1",
+       "ban2"
+      ],
+      "move": "pull",
+      "side": -5,
+      "fg": false
+     },
+     "post": 0.6,
+     "act": [
+      {
+       "who": "ban1",
+       "place": [
+        -1.5,
+        0.2
+       ],
+       "snap": true
+      },
+      {
+       "who": "ban2",
+       "place": [
+        1.72,
+        0.35
+       ],
+       "snap": true
+      },
+      {
+       "who": "chan",
+       "look": "ban1"
+      },
+      {
+       "who": "ban1",
+       "do": "cheer",
+       "mood": "joy",
+       "at": 0.45
+      },
+      {
+       "who": "ban2",
+       "do": "clap",
+       "mood": "laugh",
+       "at": 0.55
+      }
+     ],
+     "sfx": [
+      {
+       "name": "clap",
+       "at": 0.6
+      },
+      {
+       "name": "laugh",
+       "at": 0.65,
+       "gain": 0.6
+      },
+      {
+       "name": "drum",
+       "at": 0.55,
+       "gain": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "troi",
+   "set": "hill",
+   "time": "sunset",
+   "seed": 4,
+   "weather": "sparkle",
+   "musicGain": 1.0,
+   "vo": "[giesu] Trên trời cũng vậy: một người tội lỗi ăn năn, | [giesu] còn vui hơn chín mươi chín người không cần ăn năn. |",
+   "actors": [
+    {
+     "who": "giesu",
+     "at": [
+      0.6,
+      -0.4
+     ],
+     "face": -14,
+     "mood": "tender",
+     "look": "thue"
+    },
+    {
+     "who": "thue",
+     "at": [
+      -0.7,
+      0.35
+     ],
+     "face": 22,
+     "do": "sit",
+     "mood": "sad",
+     "look": "giesu"
+    }
+   ],
+   "props": [
+    {
+     "type": "rock",
+     "at": [
+      -1.3,
+      0.1
+     ],
+     "scale": 0.9
+    },
+    {
+     "type": "bread",
+     "at": [
+      -0.45,
+      0.6
+     ]
+    },
+    {
+     "type": "rock",
+     "at": [
+      -0.45,
+      0.6
+     ],
+     "scale": 0.55
+    },
+    {
+     "type": "bush",
+     "at": [
+      2.3,
+      -2
+     ]
+    },
+    {
+     "type": "light",
+     "at": [
+      0,
+      1.6
+     ],
+     "y": 1.8,
+     "i": 2,
+     "d": 7,
+     "color": "#ffd9a0"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "push",
+      "side": 6
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "talk",
+       "mood": "happy",
+       "at": 0.15
+      },
+      {
+       "who": "giesu",
+       "look": "camera",
+       "at": 0.55
+      },
+      {
+       "who": "giesu",
+       "look": "thue",
+       "at": 0.85
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "giesu",
+       "thue"
+      ],
+      "move": "push",
+      "side": -4,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "idle",
+       "mood": "tender",
+       "look": "thue"
+      },
+      {
+       "who": "thue",
+       "mood": "tender",
+       "at": 0.2
+      },
+      {
+       "who": "thue",
+       "do": "hand-heart",
+       "mood": "happy",
+       "at": 0.55
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "dur": 2.6,
+     "camera": {
+      "size": "epic",
+      "on": [
+       "giesu",
+       "thue"
+      ],
+      "move": "rise",
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "look": "up",
+       "at": 0.2
+      },
+      {
+       "who": "thue",
+       "look": "up",
+       "mood": "peaceful",
+       "at": 0.3
+      }
+     ],
+     "sfx": [
+      {
+       "name": "bell",
+       "at": 0.2
+      },
+      {
+       "name": "choir",
+       "at": 0.1,
+       "gain": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
