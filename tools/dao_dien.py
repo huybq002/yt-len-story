@@ -44,7 +44,7 @@ def kiem(F):
             q = [w for w in on if w in gan and w in ng]
             if len(q) >= 3 and co[j] in ('full', 'medium') and max(gan[w][1] for w in q) - min(gan[w][1] for w in q) < .15: W.append(f'{b}: {len(q)} người đứng thành hàng ngang, đẩy một người lên trước hoặc lùi sau 0.4–0.6')
             for w, v in gan.items():
-                if v[2] > .15 and w in C and not C[w].get('wings') and C[w].get('type') not in NHO and s.get('set') not in ('clouds', 'sea', 'underwater', 'moon') and not any(x['who'] == w and x.get('do') in ('fly', 'swim', 'sleep', 'lie', 'lie-sleep', 'sit-chair') for x in s['actors']): E.append(f'{b}: {w} ở độ cao y={v[2]} mà không có cánh hay chỗ ngồi, sẽ treo lơ lửng')
+                if v[2] > .15 and w in C and not C[w].get('wings') and C[w].get('type') not in NHO and s.get('set') not in ('clouds', 'sea', 'underwater', 'moon') and not any(x['who'] == w and x.get('do') in ('fly', 'swim', 'sleep', 'lie', 'lie-sleep', 'sit-chair') for x in s['actors']) and not any(q.get('type') == 'sycamore' and abs(v[2] - 1.14) < .06 and .4 <= v[0] - q['at'][0] <= 1.3 and abs(v[1] - q['at'][1] - .22) < .25 for q in s.get('props', [])): E.append(f'{b}: {w} ở độ cao y={v[2]} mà không có cánh hay chỗ ngồi, sẽ treo lơ lửng')
         for x in s.get('actors', []):
             d = C.get(x['who'], {})
             if d.get('veil') and isinstance(x.get('face'), (int, float)) and 60 < abs(x['face']) < 120 and x.get('do') != 'knock': W.append(f'{a}: {x["who"]} đội khăn mà xoay {x["face"]}°, khăn che mất mặt (nên trong ±45)')
