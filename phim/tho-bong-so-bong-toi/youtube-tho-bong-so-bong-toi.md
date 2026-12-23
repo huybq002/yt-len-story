@@ -1,6 +1,6 @@
 # Đăng YouTube: Thỏ Bông sợ bóng tối
 
-**Tệp đăng:** `tho-bong-so-bong-toi.mp4` (dọc 1080×1920, 48 giây, đăng được dạng Shorts) · **Ảnh bìa:** `thumbnail.jpg` (Thỏ Bông cầm đèn, chưa lộ đồi sao)
+**Tệp đăng:** `tho-bong-so-bong-toi.mp4` (dọc 1080×1920, 48 giây, đăng được dạng Shorts) · **Ảnh bìa:** `anh-bia-tho-bong-so-bong-toi.jpg` (Thỏ Bông cầm đèn, chưa lộ đồi sao)
 
 ## Tiêu đề
 **Dùng:** Thỏ Bông sợ tối, nhưng ngoài rừng có ai đang khóc… 🌙

@@ -1,6 +1,6 @@
 # Đăng YouTube: Câu chuyện Giáng sinh
 
-**Tệp đăng:** `giang-sinh.mp4` (dọc 1080×1920, 2 phút 56 giây, đăng được dạng Shorts) · **Ảnh bìa:** `thumbnail.jpg` (Ma-ri và Giô-sép giữa phố đêm, chưa lộ cảnh máng cỏ)
+**Tệp đăng:** `giang-sinh.mp4` (dọc 1080×1920, 2 phút 56 giây, đăng được dạng Shorts) · **Ảnh bìa:** `anh-bia-giang-sinh.jpg` (Ma-ri và Giô-sép giữa phố đêm, chưa lộ cảnh máng cỏ)
 
 ## Tiêu đề
 **Dùng:** Đêm Giáng sinh đầu tiên: không còn một chỗ trọ nào 🌟

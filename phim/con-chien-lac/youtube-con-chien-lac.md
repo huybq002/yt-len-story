@@ -1,6 +1,6 @@
 # Đăng YouTube: Con chiên lạc
 
-**Tệp đăng:** `con-chien-lac.mp4` (dọc 1080×1920, 58 giây, đăng được dạng Shorts) · **Ảnh bìa:** `thumbnail.jpg` (anh chăn chiên đang đi tìm, chưa lộ lúc tìm thấy)
+**Tệp đăng:** `con-chien-lac.mp4` (dọc 1080×1920, 58 giây, đăng được dạng Shorts) · **Ảnh bìa:** `anh-bia-con-chien-lac.jpg` (anh chăn chiên đang đi tìm, chưa lộ lúc tìm thấy)
 
 ## Tiêu đề
 **Dùng:** Có 99 con rồi, sao vẫn đi tìm 1 con? 🐑

@@ -1,6 +1,6 @@
 # Tài liệu đăng YouTube
 
-**Khi nào làm:** mỗi khi người dùng duyệt một video ("video OK"), viết ngay `phim/<slug>/youtube.md` và trích ảnh bìa `phim/<slug>/thumbnail.jpg`, không đợi hỏi. Video mới gửi lần đầu để xem và góp ý thì **chưa** làm.
+**Khi nào làm:** mỗi khi người dùng duyệt một video ("video OK"), viết ngay `phim/<slug>/youtube-<slug>.md` và trích ảnh bìa `phim/<slug>/anh-bia-<slug>.jpg` (tên tệp luôn kèm tên phim, để tải về không lẫn), không đợi hỏi. Video mới gửi lần đầu để xem và góp ý thì **chưa** làm.
 
 ## Luật của người dùng
 - Viết nội dung hướng đến tăng CTR, lượt xem và tương tác.
@@ -14,7 +14,7 @@ Búp bê len thủ công. Ảnh bìa luôn lấy từ khung hình thật của p
 
 ("Chuyện Len" là tên tạm; người dùng đổi tên kênh thì sửa ở đây.)
 
-## Mỗi tệp `youtube.md` gồm
+## Mỗi tệp `youtube-<slug>.md` gồm
 1. Tệp đăng và ảnh bìa.
 2. Một tiêu đề chính (dưới 70 ký tự) và hai tiêu đề thử.
 3. Mô tả: hai dòng đầu là câu hỏi hoặc câu gợi tò mò; kèm đoạn Kinh Thánh nếu có.
