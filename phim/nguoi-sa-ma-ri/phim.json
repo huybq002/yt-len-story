@@ -223,7 +223,6 @@
       0.3
      ],
      "face": 30,
-     "do": "sit",
      "mood": "calm",
      "look": "giesu"
     }
@@ -1315,7 +1314,6 @@
       -6
      ],
      "face": 16,
-     "do": "sit",
      "mood": "tired"
     }
    ],
@@ -1982,7 +1980,6 @@
       0.3
      ],
      "face": 30,
-     "do": "sit",
      "mood": "calm",
      "look": "giesu"
     }

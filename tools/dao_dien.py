@@ -48,6 +48,8 @@ def kiem(F):
         for x in s.get('actors', []):
             d = C.get(x['who'], {})
             if d.get('veil') and isinstance(x.get('face'), (int, float)) and 60 < abs(x['face']) < 120 and x.get('do') != 'knock': W.append(f'{a}: {x["who"]} đội khăn mà xoay {x["face"]}°, khăn che mất mặt (nên trong ±45)')
+        for x in [*s.get('actors', []), *[y for h in H for y in h.get('act', [])]]:
+            if x.get('do') == 'sit' and not x.get('y'): W.append(f'{a}: {x["who"]} ngồi bệt ("sit") sẽ lún xuống đất, mất nửa người dưới; cho đứng, hoặc đặt lên ghế đá có "y" rồi soi lại')
         for p in s.get('props', []):
             if isinstance(p, dict) and p.get('type') in ('tree', 'pine', 'palm', 'bush', 'stump', 'flower', 'house', 'table', 'chair', 'rock', 'grass', 'fern', 'campfire', 'well', 'fence', 'manger') and p.get('y', 0) > .1 and not p.get('float'): E.append(f'{a}: đạo cụ {p["type"]} có y={p["y"]}, sẽ treo khỏi mặt đất')
     if S:
