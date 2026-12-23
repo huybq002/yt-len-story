@@ -7,6 +7,7 @@ Engine làm phim hoạt hình len (three.js + giọng đọc + nhạc tự phố
 - **Trước khi viết và trước khi giao phim: đọc `docs/luat-tu-gop-y.md`** (các lỗi người dùng từng phải nhắc). Người dùng góp ý sửa thêm điều gì thì sửa xong ghi thêm luật vào đó, kèm kiểm tra tự động nếu máy kiểm được.
 - Luôn research trước khi viết hay sửa kịch bản: ghi vào `phim/<slug>/nguon.md`, `tools/check.py` chặn phim chưa có.
 - Mặc định: một người kể chuyện (edge-tts) và nhân vật nói lời của mình bằng VieNeu-TTS (thẻ `[id]` trong `vo`).
+- Người dùng **duyệt** một video ("video OK") → viết tài liệu đăng YouTube theo `docs/dang-youtube.md`. Bản gửi lần đầu để góp ý thì chưa làm.
 - `engine/` máy dựng hình · `tools/` lệnh · `phim/<slug>/` từng phim (nguồn, kịch bản, `phim.json`, MP4) · `build/` tạm, không commit · `docs/ngon-ngu-phim.md` cú pháp `phim.json`.
 - **Không biết làm gì tiếp: `python3 tools/buoc.py <slug>`** (báo bước và lệnh kế tiếp). Các cửa kiểm tra (`check.py`, `duyet.py`) không được bỏ qua, nới ngưỡng hay điền cho có.
 - Mọi cảnh bắt đầu từ công thức: `python3 tools/mau.py`; bảng tra: `docs/cach-dao-dien.md`.

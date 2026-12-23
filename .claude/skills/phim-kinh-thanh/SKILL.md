@@ -97,3 +97,7 @@ Ngoài danh sách của `lam-phim`, soi thêm:
 - [ ] `nghe-lai.sh` không còn câu `NGHỜ` chưa xem.
 - [ ] Tổng dưới 180 giây, file dưới 100 MB. Phim gần 3 phút thì dựng với `MAXRATE=3800k bash tools/dung-phim.sh <slug>`. Không có GPU mất khoảng 2 giờ; chạy nền, bị ngắt thì chạy lại đúng lệnh.
 - [ ] Trong tin gửi người dùng: đoạn Kinh Thánh đã dùng, chi tiết bỏ, chi tiết thêm vào.
+
+## Sau khi người dùng duyệt
+
+Người dùng nói video OK → làm tài liệu đăng YouTube theo `docs/dang-youtube.md`. Video gửi lần đầu để xem và góp ý thì chưa làm.

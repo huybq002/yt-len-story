@@ -69,3 +69,7 @@ Người dùng chỉ đưa ý tưởng: **tự quyết mọi thứ còn lại, k
 ## Khi thiếu đồ
 
 Đạo cụ chưa có: ghép bằng `{"type":"build","parts":[...]}` ngay trong JSON. Cần nhân vật/bối cảnh/động tác mới dùng lại nhiều lần: thêm hàm vào `engine/{cast,sets,props,actions}.js` theo đúng kiểu sẵn có, chạy `node tools/render.mjs catalog` để cập nhật danh mục, rồi ghi vào `docs/ngon-ngu-phim.md`.
+
+## Sau khi người dùng duyệt
+
+Người dùng nói video OK → làm tài liệu đăng YouTube theo `docs/dang-youtube.md`. Video gửi lần đầu để xem và góp ý thì chưa làm.
