@@ -12,7 +12,7 @@ Mở `build/dang-chua/soi/<cảnh>.jpg` (mỗi hàng một cú máy: đầu, gi�
 | le-vat | 38d681fe | cổng đồng và bậc bán nguyệt / hai ông bà nhìn nhau / Thánh Giu-se cúi nhìn lồng chim | đạt | đạt | đạt | đạt | đạt | không |
 | den-den | 72fe6b9e | cụ từ xa đi tới sau lưng gia đình / cụ dừng, mắt mở to / im lặng, cận mặt cụ / Đức Mẹ quay nhìn cụ | đạt | đạt | đạt | đạt | đạt | không |
 | bong | a85253ee | Đức Mẹ trao con / cụ ẵm Hài Nhi / im lặng, cụ nhắm mắt / cụ cười rạng rỡ | đạt | đạt | đạt | đạt | đạt | không |
-| loi-ca | f44562ee | cụ ẵm con hát, một mình trong nắng / cận mặt cụ vui / cụ giữa hai ông bà / toàn cảnh sân / cụ cạnh Thánh Giu-se | đạt | đạt | đạt | đạt | đạt | không |
+| loi-ca | f44562ee | cụ ẵm con hát, một mình trong nắng / cận mặt cụ vui sướng / cụ giữa hai ông bà / toàn cảnh sân Đền Thờ rực sáng / cụ cạnh Thánh Giu-se | đạt | đạt | đạt | đạt | đạt | không |
 | chuc-phuc | 03691917 | Đức Mẹ ngạc nhiên cạnh Thánh Giu-se / cụ nhìn hai ông bà / cụ nhìn xuống, mặt lo dần | đạt | đạt | đạt | đạt | đạt | không |
 | guom | 29780cc4 | sân lúc chiều tà, cụ nói với Đức Mẹ / cận mặt cụ buồn / tay cụ đặt lên ngực, Đức Mẹ lo / cận Đức Mẹ buồn rồi nhắm mắt ôm con | đạt | đạt | đạt | đạt | đạt | không |
 | an-na | da2414f1 | bà cụ chắp tay trước cổng đồng / cận, mặt buồn dần / tay lên ngực, nhắm mắt | đạt | đạt | đạt | đạt | đạt | không |
