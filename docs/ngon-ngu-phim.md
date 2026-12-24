@@ -48,6 +48,7 @@ Khuôn mặt: `skin` · `hair` + `hairStyle` (`curly short long bun pigtails bal
 
 - `set`: `bethlehem` (phố đá đêm) `doorway` (cửa quán, `open:true` mở cửa) `village countryside meadow hill garden forest snow desert beach sea river mountain clouds underwater moon room stable cave`. **Xứ Do Thái thời Chúa Giê-su**: `stone-home` (trong nhà đá: hốc đèn dầu, chiếu cói, cửa vòm; nhận `wall`, `floor`, `bare:true`), `nazareth` (làng nhà đá mái bằng trên đồi, ô-liu), `jerusalem` (phố chợ, tường thành, Đền Thờ ở xa), `temple-gate` (cổng đồng, mười lăm bậc bán nguyệt), `temple` (sân Đền Thờ). `countryside` = làng quê Việt (nhà tranh, tre, lúa). `room` nhận thêm `wall`, `floor`, `curtain`, `bare:true`. `mountain` nhận `bare:true`: núi đá khô vùng Kinh Thánh, không tuyết, không thông; thêm `path:true`: đường mòn hai mép đá cuội chạy từ xa về phía máy (lòng đường x −1.2…1.2). `sea`: nhân vật cần đứng trên `boat` (đặt `y` 0.35).
 - `time`: `day dawn sunset dusk night storm`. `weather`: `none dust snow rain leaves petals fireflies bubbles sparkle`.
+- `jordan`: sông Gio-đan (bờ cát, lau sậy, đồi khô); `wade:true` cho nước tràn tới chân máy quay, người đứng `y` 0 là đang lội dưới sông.
 - `hill` nhận `town:true`: thành phố xa trên đồi.
 - `seed`: đổi số để bố cục cây cối khác đi. `transition:"cut"`: cắt thẳng sang cảnh *này*.
 - `ambient`: tự chọn theo bối cảnh; ghi đè bằng `wind rain fire waves stream birds crickets bubbles drips rumble town` hoặc `[]`.
@@ -91,3 +92,7 @@ Khuỷu tay tự gập theo `do`; người phụ đứng yên tự nhìn quanh v
 **`act`**: `[{"who","at":0–1 thời điểm trong cú máy,"do","mood","face","hold","to":[x,z]|id,"in":giây đi,"y","look","place":[x,z] (nhảy tới ngay),"snap":true (xoay `face` tức thì)}]`. Trạng thái giữ nguyên sang cú máy sau trong cùng cảnh; sang cảnh mới phải đặt lại.
 
 **`sfx`**: `["knock", {"name":"thunder","at":0.5,"gain":0.8}]` — `knock thunder whoosh pop boing splash thud bell big-bell shimmer magic creak door-slam heartbeat crash chop clap chirp rooster croak meow bark moo baa growl howl neigh hoot quack squeak oink wind-gust coins drum fireworks slide-whistle ding suspense laugh cloth straw breath sigh coo bray choir harp harp-down swell boom camel door-open latch footstep`. Bước chân và tiếng nền tự thêm.
+- Đổ nước (phép rửa): cho người đổ `"hold": {"type":"bowl","pour":true,"two":false,"yaw":<hướng mặt + 10>}` rồi `"do":"pour"`; người chịu phép rửa `"do":"kneel"` kèm `"to"`, `"y": -0.45`, `"in": 1.4` để ngập dần xuống nước (bối cảnh `wade`), sau đó `"to"` về `"y": 0` để lên khỏi nước.
+- Bồ câu Thánh Thần: `{"type":"dove","spirit":true}` (giấu chân, sải cánh chữ V, có quầng sáng). Lính La Mã đội `"hat":"helmet"`.
+- Người tóc dài quay nghiêng quá 30° là tóc che mặt: để `face` trong khoảng ±28 và lệch máy (`side`) về phía mắt nhìn.
+

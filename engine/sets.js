@@ -51,6 +51,12 @@ function cobbles(sc, w, d, cs = ['#8b7b72', '#6f6a74', '#9a8a78', '#5f5a62']) { 
 function flags(sc, w, d, cs) { const L = [], h = .82; let r = 0; for (let z = -d / 2; z < d / 2; z += h, r++) for (let x = -w / 2 - (r % 2) * .55; x < w / 2; ) { const q = rnd(.85, 1.45), c = new THREE.Color(cs[Math.floor(rnd(0, cs.length))]).multiplyScalar(rnd(.92, 1.08)); L.push(vcol(new RoundedBoxGeometry(q - .035, .12, h - .035, 2, .025).translate(x + q / 2, -.078 + rnd(-.004, .004), z), c)); x += q; } sc.add(felt(mergeGeometries(L), '#ffffff', { vc: true, fuzz: 7000, len: .014, rep: [.5, .5], lump: 0, bump: 1.1 }), at(new THREE.Mesh(new THREE.PlaneGeometry(60, 60), mat('#6a5c48')), 0, -.09, 0, -PI / 2)); }
 // nước bằng các cuộn len xanh
 function water(sc, x0, x1, z0, z1, cs = ['#3f7fae', '#5596c0', '#326b98', '#6fadd0'], y = -.04) { const R = []; let i = 0; for (let z = z0; z < z1; z += .24, i++) { const n = 26, p = []; for (let k = 0; k <= n; k++) p.push([x0 + (x1 - x0) * k / n, Math.sin(k * 1.35 + i * 1.7) * .035, Math.sin(k * .8 + i) * .05]); const m = tube(p, .15, cs[i % cs.length], { fuzz: 1100, len: .03, rep: [(x1 - x0) * 2, .5] }); m.scale.y = .7; m.position.set(0, y, z); sc.add(m); R.push(m); } return t => R.forEach((m, i) => { m.position.x = Math.sin(t * .9 + i * .9) * .12; m.position.y = y + Math.sin(t * 1.4 + i * .7) * .025; }); }
+// lau sậy: gốc cắm dưới mặt đất, không để hở
+function reeds(sc, fl, list, c, nau) { const L = [], C = new THREE.Color();
+  for (const [x, z, k] of list) for (let i = 0; i < 13; i++) { const dx = rnd(-.24, .24), dz = rnd(-.14, .14), h = rnd(.55, 1.15) * k, y = fl(x + dx, z + dz) - .1, q = rnd(-.2, .2);
+    L.push(vcol(new THREE.CylinderGeometry(.007, .018, h, 5).translate(0, h / 2, 0).rotateZ(q).translate(x + dx, y, z + dz), C.set(c).multiplyScalar(rnd(.75, 1.3))));
+    if (i % 4 == 0) L.push(vcol(new THREE.CapsuleGeometry(.028, .13, 4, 8).translate(0, h, 0).rotateZ(q).translate(x + dx, y, z + dz), C.set(nau))); }
+  const m = new THREE.Mesh(mergeGeometries(L), mat('#ffffff', { vc: true })); m.castShadow = m.receiveShadow = true; sc.add(m); }
 function place(sc, fl, list) { const T = []; for (const [p, x, z, k = 1, r = 0] of list) { const g = makeProp(p); g.scale.multiplyScalar(k); sc.add(at(g, x, fl(x, z), z, 0, r)); if (g.tick) T.push(g.tick); } return T; }
 let btx; export function beam(sc, a, b, w, c, op) {
   if (!btx) { const n = 128, d = new Float32Array(n * n * 4); for (let i = 0; i < n * n; i++) { const x = (i % n + .5) / n * 2 - 1, y = ((i / n | 0) + .5) / n, v = Math.pow(Math.max(0, 1 - x * x), 2) * (.72 + .28 * Math.sin(x * 19) * Math.sin(x * 7 + 1)) * Math.min(1, y * 3) * Math.min(1, (1 - y) * 2.2); d.set([v, v, v, 1], i * 4); } btx = new THREE.DataTexture(d, n, n, THREE.RGBAFormat, THREE.FloatType); btx.minFilter = btx.magFilter = THREE.LinearFilter; btx.needsUpdate = true; }
@@ -88,6 +94,16 @@ export const SETS = {
   beach(sc, T, o) { ground(sc, tint('#e2c48c', T, .5), .12, { len: .035 }); const w = water(sc, -13, 13, -17, -1.8); clouds(sc, T.cloud); sc.add(at(tube(Array.from({ length: 20 }, (_, i) => [-13 + i * 1.37, 0, Math.sin(i * 1.3) * .14]), .09, '#f6f2ea', { fuzz: 2500, len: .06 }), 0, .02, -1.62)); return { floor: (x, z) => gh(x, z, .12), ticks: [w, ...place(sc, flat, [['palm', -2.5, -1.0, 1.25], ['rock', 2.4, -1.2, 1], ['rock', 2.9, -.7, .6]])] }; },
   sea(sc, T, o) { const w = water(sc, -13, 13, -17, 6.5, undefined, -.12); clouds(sc, T.cloud, 7); return { floor: flat, ticks: [w] }; },
   river(sc, T, o) { const fl0 = ground(sc, tint('#6f9a5c', T), .4), w = water(sc, -13, 13, -3.6, -1.2, undefined, .03), fl = fl0; hills(sc, ['#5a8a62', '#4a7a60'].map(c => tint(c, T)), 3.2); mist(sc, T); clouds(sc, T.cloud); tufts(sc, (x, z) => z < -1 && z > -3.8 ? -5 : fl(x, z), 900, tint('#6a9a58', T), { fl: 50, g: tint('#6f9a5c', T) }); return { floor: fl, ticks: [w, ...place(sc, fl, [['tree', -2.8, -4.8, 1.2], ['tree', 3, -5.4, 1.1], ['rock', -1.8, -.9, .7], ['rock', 1.9, -.8, .9], ['bush', 2.6, -.5, .9]])] }; },
+  // sông Gio-đan: bờ cát, lau sậy mọc ven nước, đồi khô xứ Giu-đê. wade: nước tràn tới chân máy quay, người đứng ở y 0 là đang lội dưới sông
+  jordan(sc, T, o) { const fl = ground(sc, tint('#c2a56e', T), .35), z0 = o.wade ? -6.6 : -5.4, z1 = o.wade ? 12 : -1.7, y = o.wade ? .2 : -.03;
+    const w = water(sc, -14, 14, z0, z1, ['#47848f', '#549499', '#3d7684', '#66a3a4'].map(c => tint(c, T, .55)), y);
+    hills(sc, ['#bd9c6c', '#a88a62'].map(c => tint(c, T)), 3.1, 9, { trees: 0 }); mist(sc, T); clouds(sc, T.cloud, 5);
+    const bo = o.wade ? [[-2.3, -6.9, 1.3], [-.9, -7.1, 1], [1.2, -6.8, 1.2], [2.7, -7, 1.4], [-4, -6.8, 1.2], [4.3, -7.2, 1.1], [-2.5, -2.4, .9], [2.55, -1.9, 1]] : [[-2.3, -1.65, 1], [2.45, -1.75, 1.15], [-3.4, -2, 1.2], [3.6, -1.9, 1], [-2.6, -5.7, 1.3], [-.8, -5.9, .9], [1.1, -5.7, 1.1], [2.9, -5.9, 1.3], [-4.6, -5.8, 1.2]];
+    reeds(sc, o.wade ? fl : fl, bo, tint('#7f9a4a', T), tint('#7a4e2a', T));
+    tufts(sc, (x, z) => z > z0 - .1 && z < z1 + .1 ? -5 : fl(x, z), 420, tint('#8f9a52', T), { fl: 0, g: tint('#c2a56e', T) });
+    const L = [['palm', -3.6, -7.6, 1.15], ['palm', 4.1, -8.4, 1.3], ['bush', -1.6, -7.8, 1], ['bush', 2.1, -8, .9]];
+    if (!o.wade) L.push(['rock', -2.0, -1.0, .75], ['rock', 2.15, -.7, .85], ['rock', 2.7, -1.2, .5], ['bush', -3, -.4, .9], ['palm', -5, -.9, 1.2]);
+    return { floor: fl, ticks: [w, ...place(sc, fl, L)] }; },
   mountain(sc, T, o) { if (o.bare) {   // núi đá khô (xứ Giu-đê): không tuyết, không thông
       const fl = ground(sc, tint('#b09a6e', T), .8); for (const [x, z, r, h, c] of [[-5.5, -13, 5.5, 4.6, '#b0946a'], [4, -15, 7, 6, '#a3875f'], [10, -12, 5, 4, '#b89c72'], [-12, -12, 5, 4.2, '#a3875f'], [-1, -19, 9, 7.6, '#b89c72']]) sc.add(at(ball(1, tint(c, T), { s: [r, h, r * .7], fuzz: 5000, len: .06, lump: .16, lf: 1.1 }), x, -.6, z));
       // đường mòn chạy từ xa về phía máy, rộng 2,7; hai mép là đá cuội

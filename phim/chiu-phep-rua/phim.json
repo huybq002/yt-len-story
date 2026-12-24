@@ -1,0 +1,2389 @@
+{
+ "title": "Gio-an làm phép rửa cho Chúa Giê-su",
+ "ending": "",
+ "format": "9:16",
+ "narrator": "ke-chuyen-nu",
+ "music": "am-ap",
+ "outro": 2.4,
+ "y-tuong": "Chúa Giê-su chịu phép rửa theo Mát-thêu 3, Mác 1, Lu-ca 3, Gio-an 1, kể bằng búp bê len",
+ "noi": {
+  "hoang": [
+   "cho",
+   "ao"
+  ],
+  "song": [
+   "rao",
+   "hoi",
+   "thue",
+   "hoixac",
+   "quaidep",
+   "xephang",
+   "chien",
+   "ket"
+  ],
+  "loi-nuoc": [
+   "rua",
+   "can",
+   "phep-rua",
+   "troi-mo"
+  ]
+ },
+ "cast": {
+  "gioan": {
+   "type": "human",
+   "shape": "gay",
+   "skin": "#b87a54",
+   "robe": "#a8804e",
+   "belt": "#4a2a16",
+   "hair": "#2e1c10",
+   "hairStyle": "long",
+   "beard": "#2e1c10",
+   "longBeard": true,
+   "nose": "#a8683f",
+   "voice": {
+    "vieneu": "Quốc Tuấn",
+    "pitch": 0,
+    "speed": 0.92
+   }
+  },
+  "giesu": {
+   "type": "human",
+   "shape": "cao",
+   "skin": "#cd9168",
+   "robe": "#f1e9da",
+   "sash": "#a8323a",
+   "trim": "#c9a05a",
+   "hair": "#5a3420",
+   "hairStyle": "long",
+   "beard": "#5a3420",
+   "nose": "#bd7850",
+   "voice": {
+    "vieneu": "Đức Trí",
+    "pitch": 0,
+    "speed": 0.9,
+    "luot": 1
+   }
+  },
+  "dan1": {
+   "type": "human",
+   "shape": "cao",
+   "skin": "#b87a54",
+   "robe": "#4f6d8c",
+   "belt": "#d8b25a",
+   "hair": "#2a1812",
+   "beard": "#2a1812",
+   "nose": "#a8683f",
+   "voice": {
+    "vieneu": "Thái Sơn",
+    "pitch": 0,
+    "speed": 0.92
+   }
+  },
+  "dan2": {
+   "type": "human",
+   "shape": "nho",
+   "height": 0.94,
+   "skin": "#cf9670",
+   "robe": "#8c4f3c",
+   "veil": "#d8b25a",
+   "open": 1.0,
+   "hair": "#3a2218"
+  },
+  "dan3": {
+   "type": "human",
+   "shape": "beo",
+   "skin": "#c88c60",
+   "robe": "#5d7a4c",
+   "sash": "#e0c080",
+   "hair": "#8a817a",
+   "beard": "#b8b2aa",
+   "nose": "#b87850"
+  },
+  "cau": {
+   "type": "human",
+   "shape": "gay",
+   "height": 0.58,
+   "skin": "#d09a72",
+   "robe": "#f2ecdd",
+   "sash": "#c8483c",
+   "hair": "#6a3a22",
+   "hairStyle": "long",
+   "nose": "#c08560",
+   "eyeSize": 1.1
+  },
+  "thue": {
+   "type": "human",
+   "shape": "beo",
+   "skin": "#c88c60",
+   "robe": "#6a5a88",
+   "sash": "#d8b25a",
+   "hair": "#2a1812",
+   "beard": "#2a1812",
+   "hat": "turban",
+   "hatColor": "#c9a86a",
+   "nose": "#b87850",
+   "voice": {
+    "vieneu": "Xuân Vĩnh",
+    "pitch": 0,
+    "speed": 0.92
+   }
+  },
+  "linh": {
+   "type": "human",
+   "shape": "cao",
+   "skin": "#c99068",
+   "robe": "#9c3b2e",
+   "belt": "#5a4a3a",
+   "cape": "#6e2a22",
+   "hair": "#3a2218",
+   "hat": "helmet",
+   "nose": "#b87850",
+   "voice": {
+    "vieneu": "Hải Đăng",
+    "pitch": 0,
+    "speed": 0.92
+   }
+  },
+  "thayte": {
+   "type": "human",
+   "shape": "beo",
+   "skin": "#e0ac86",
+   "robe": "#f3ecdc",
+   "coat": "#e9dcc0",
+   "sash": "#c9962e",
+   "trim": "#c9962e",
+   "hair": "#d8d4cc",
+   "beard": "#e2ded6",
+   "longBeard": true,
+   "hat": "turban",
+   "hatColor": "#fbf6ea",
+   "nose": "#cf9068",
+   "voice": {
+    "vieneu": "Phạm Tuyên",
+    "pitch": -1.5,
+    "speed": 0.93
+   }
+  },
+  "levi": {
+   "type": "human",
+   "shape": "gay",
+   "skin": "#c99068",
+   "robe": "#dfe6ea",
+   "sash": "#3c6ea0",
+   "trim": "#3c6ea0",
+   "hair": "#4a2a1a",
+   "beard": "#4a2a1a",
+   "nose": "#b87850",
+   "veil": "#f2efe6",
+   "band": "#3c6ea0",
+   "open": 1.0
+  },
+  "boCau": {
+   "type": "dove",
+   "spirit": true
+  },
+  "troi": {
+   "type": "human",
+   "height": 0.02,
+   "voice": {
+    "vieneu": "Thiền Tâm Đức",
+    "pitch": 0,
+    "speed": 1
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "cho",
+   "set": "desert",
+   "time": "dawn",
+   "seed": 3,
+   "vo": "Giữa hoang địa đầy gió cát, có người đang chờ. | Cả đời ông chỉ để đón một người, | mà ông chưa biết mặt.",
+   "actors": [
+    {
+     "who": "gioan",
+     "at": [
+      0,
+      0
+     ],
+     "face": 8,
+     "mood": "tired",
+     "look": "right"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "wide",
+      "on": "gioan",
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "look-around",
+       "at": 0.2
+      }
+     ],
+     "sfx": [
+      {
+       "name": "wind-gust",
+       "at": 0.05,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "gioan",
+      "move": "push",
+      "side": 10
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "look": "camera",
+       "mood": "determined",
+       "at": 0.4
+      }
+     ],
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.2,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "gioan",
+      "move": "pull",
+      "side": -8,
+      "angle": "high"
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "look-up",
+       "mood": "tender",
+       "look": "up"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "wind-gust",
+       "at": 0.3,
+       "gain": 0.4
+      }
+     ]
+    }
+   ],
+   "music": "bi-an",
+   "musicGain": 0.6
+  },
+  {
+   "id": "ao",
+   "set": "desert",
+   "time": "day",
+   "seed": 3,
+   "vo": "Ông là Gio-an, con bà Ê-li-sa-bét, người bà con của Đức Mẹ. | Áo ông dệt bằng lông lạc đà, lưng thắt dây da. | Ông chỉ ăn châu chấu và mật ong rừng.",
+   "actors": [
+    {
+     "who": "gioan",
+     "at": [
+      0,
+      0.1
+     ],
+     "face": -6,
+     "mood": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": "gioan",
+      "move": "push",
+      "side": -8
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "hand-heart",
+       "at": 0.3
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.1,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "gioan",
+      "move": "orbit-right",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "idle",
+       "mood": "calm"
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "gioan",
+      "move": "push",
+      "side": 8
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "eat",
+       "mood": "happy",
+       "at": 0.1
+      }
+     ],
+     "sfx": [
+      {
+       "name": "chirp",
+       "at": 0.5,
+       "gain": 0.4
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "pot",
+     "at": [
+      1.05,
+      0.25
+     ],
+     "scale": 0.8,
+     "color": "#c98a3a"
+    },
+    {
+     "type": "dry-grass",
+     "at": [
+      -1.3,
+      -0.2
+     ]
+    }
+   ],
+   "music": "am-ap",
+   "musicGain": 0.7
+  },
+  {
+   "id": "rao",
+   "set": "jordan",
+   "time": "day",
+   "seed": 5,
+   "vo": "Rồi bên sông Gio-đan, ông cất tiếng: | [gioan] Hãy sám hối, vì Nước Trời đã đến gần! | Đúng như ngôn sứ I-sai-a từng nói: | có tiếng người hô trong hoang địa, hãy dọn đường cho Chúa.",
+   "actors": [
+    {
+     "who": "gioan",
+     "at": [
+      0,
+      -0.3
+     ],
+     "face": 4,
+     "mood": "determined"
+    },
+    {
+     "who": "dan1",
+     "at": [
+      -1.55,
+      0.55
+     ],
+     "face": 60,
+     "mood": "calm",
+     "look": "gioan"
+    },
+    {
+     "who": "dan2",
+     "at": [
+      1.5,
+      0.7
+     ],
+     "face": -60,
+     "mood": "calm",
+     "look": "gioan"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "gioan",
+       "dan1",
+       "dan2"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "idle"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "wind-gust",
+       "at": 0.1,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "gioan",
+      "move": "push",
+      "side": -10,
+      "angle": "low"
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "point-up",
+       "at": 0.2
+      }
+     ],
+     "sfx": [
+      {
+       "name": "swell",
+       "at": 0.1,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "dan2",
+      "move": "push",
+      "side": -48
+     },
+     "act": [
+      {
+       "who": "dan2",
+       "mood": "surprised",
+       "at": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "gioan",
+      "move": "rise",
+      "side": 8
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "talk",
+       "mood": "joy"
+      }
+     ],
+     "post": 0.2
+    }
+   ],
+   "music": "hung-trang",
+   "musicGain": 0.55
+  },
+  {
+   "id": "keo",
+   "set": "jerusalem",
+   "time": "day",
+   "seed": 44,
+   "vo": "Vì thế, tiếng ấy vang đến Giê-ru-sa-lem. | Người ta bỏ phố, bỏ chợ, | từ khắp miền Giu-đê kéo xuống sông tìm ông.",
+   "actors": [
+    {
+     "who": "dan1",
+     "at": [
+      -0.75,
+      -1.6
+     ],
+     "face": "camera",
+     "mood": "happy"
+    },
+    {
+     "who": "dan2",
+     "at": [
+      0.7,
+      -1.0
+     ],
+     "face": "camera",
+     "mood": "happy"
+    },
+    {
+     "who": "dan3",
+     "at": [
+      0.1,
+      -3.0
+     ],
+     "face": "camera",
+     "mood": "calm"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "dan1",
+       "dan2"
+      ],
+      "move": "push",
+      "side": 0,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "dan2",
+       "look": "dan1"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "chirp",
+       "at": 0.2,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "dan1",
+       "dan2"
+      ],
+      "move": "push",
+      "side": 8,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "dan1",
+       "do": "point",
+       "mood": "happy",
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "dan1",
+       "dan2",
+       "dan3"
+      ],
+      "move": "pull",
+      "side": 0,
+      "fg": false
+     },
+     "act": [
+      {
+       "who": "dan1",
+       "do": "walk",
+       "to": [
+        -0.75,
+        0.5
+       ]
+      },
+      {
+       "who": "dan2",
+       "do": "walk",
+       "to": [
+        0.7,
+        0.8
+       ]
+      },
+      {
+       "who": "dan3",
+       "do": "walk",
+       "to": [
+        0.1,
+        -1.2
+       ]
+      }
+     ],
+     "post": 0.3
+    }
+   ],
+   "music": "phieu-luu",
+   "musicGain": 0.55
+  },
+  {
+   "id": "rua",
+   "set": "jordan",
+   "time": "day",
+   "seed": 5,
+   "vo": "Từng người lội xuống nước, thú nhận tội lỗi của mình. | Gio-an múc nước đổ lên đầu họ. | Lòng ai cũng nhẹ.",
+   "actors": [
+    {
+     "who": "gioan",
+     "at": [
+      -0.66,
+      -0.05
+     ],
+     "face": 50,
+     "mood": "tender",
+     "hold": {
+      "type": "bowl",
+      "pour": true,
+      "two": false,
+      "yaw": 70,
+      "arc": 0.34,
+      "fill": "#bfe6f2",
+      "scale": 1.15
+     },
+     "look": "dan3",
+     "y": 0.14
+    },
+    {
+     "who": "dan3",
+     "at": [
+      0.36,
+      0.2
+     ],
+     "face": -35,
+     "mood": "worried",
+     "do": "hand-heart"
+    },
+    {
+     "who": "dan2",
+     "at": [
+      1.5,
+      -1.1
+     ],
+     "face": -30,
+     "mood": "calm",
+     "do": "pray",
+     "look": "gioan"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "gioan",
+       "dan3"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "dan3",
+       "do": "nod",
+       "mood": "sad",
+       "at": 0.4
+      }
+     ],
+     "sfx": [
+      {
+       "name": "splash",
+       "at": 0.2,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "gioan",
+       "dan3"
+      ],
+      "move": "push",
+      "side": -12
+     },
+     "act": [
+      {
+       "who": "dan3",
+       "do": "kneel",
+       "mood": "peaceful",
+       "to": [
+        0.3,
+        0.2
+       ],
+       "y": -0.45,
+       "in": 0.9
+      },
+      {
+       "who": "gioan",
+       "do": "pour",
+       "at": 0.15
+      }
+     ],
+     "sfx": [
+      {
+       "name": "splash",
+       "at": 0.45,
+       "gain": 0.8
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "dan3",
+      "move": "push",
+      "side": 10
+     },
+     "act": [
+      {
+       "who": "dan3",
+       "do": "idle",
+       "mood": "happy",
+       "at": 0.05,
+       "look": "up",
+       "to": [
+        0.4,
+        0.2
+       ],
+       "y": 0,
+       "in": 1.2
+      },
+      {
+       "who": "gioan",
+       "do": "idle",
+       "at": 0
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.3,
+       "gain": 0.5
+      }
+     ]
+    }
+   ],
+   "wade": true,
+   "weather": "sparkle",
+   "music": "am-ap",
+   "musicGain": 0.7
+  },
+  {
+   "id": "hoi",
+   "set": "jordan",
+   "time": "day",
+   "seed": 5,
+   "vo": "Nhưng xuống nước thôi chưa đủ: | [dan1] Thưa thầy, chúng tôi phải làm gì? | [gioan] Ai có hai áo thì chia cho người không có. | [gioan] Ai có gì ăn, cũng hãy chia như vậy.",
+   "actors": [
+    {
+     "who": "gioan",
+     "at": [
+      0.75,
+      -0.2
+     ],
+     "face": -26,
+     "mood": "tender",
+     "look": "dan1"
+    },
+    {
+     "who": "dan1",
+     "at": [
+      -0.75,
+      0.25
+     ],
+     "face": 30,
+     "mood": "worried",
+     "look": "gioan"
+    },
+    {
+     "who": "dan2",
+     "at": [
+      -1.95,
+      -1.0
+     ],
+     "face": 35,
+     "mood": "calm",
+     "look": "gioan"
+    },
+    {
+     "who": "cau",
+     "at": [
+      1.75,
+      0.55
+     ],
+     "face": -40,
+     "mood": "calm",
+     "look": "gioan"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "gioan",
+       "dan1"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "sfx": [
+      {
+       "name": "chirp",
+       "at": 0.1,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "dan1",
+      "move": "push",
+      "side": 26
+     },
+     "act": [
+      {
+       "who": "dan1",
+       "do": "hand-heart"
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "gioan",
+      "move": "push",
+      "side": -30
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "give",
+       "mood": "happy",
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "dan1",
+       "dan2"
+      ],
+      "move": "pull",
+      "side": 8
+     },
+     "act": [
+      {
+       "who": "dan1",
+       "mood": "happy",
+       "do": "nod",
+       "at": 0.3
+      }
+     ],
+     "post": 0.2
+    }
+   ],
+   "music": "am-ap",
+   "musicGain": 0.65
+  },
+  {
+   "id": "thue",
+   "set": "jordan",
+   "time": "day",
+   "seed": 5,
+   "vo": "Người thu thuế cũng đến: | [thue] Thưa thầy, còn chúng tôi? | [gioan] Đừng thu quá mức đã định. | [linh] Còn binh lính chúng tôi thì sao? | [gioan] Đừng hà hiếp ai, hãy bằng lòng với đồng lương.",
+   "actors": [
+    {
+     "who": "gioan",
+     "at": [
+      0,
+      -0.7
+     ],
+     "face": 0,
+     "mood": "calm"
+    },
+    {
+     "who": "thue",
+     "at": [
+      -1.1,
+      0.3
+     ],
+     "face": 38,
+     "mood": "worried",
+     "hold": "coins",
+     "look": "gioan"
+    },
+    {
+     "who": "linh",
+     "at": [
+      1.15,
+      0.2
+     ],
+     "face": -38,
+     "mood": "calm",
+     "look": "gioan"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "thue",
+       "gioan",
+       "linh"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "thue",
+       "do": "idle",
+       "look": "gioan"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "coins",
+       "at": 0.3,
+       "gain": 0.7
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "thue",
+      "move": "push",
+      "side": 20
+     },
+     "act": [
+      {
+       "who": "thue",
+       "do": "shrug",
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "gioan",
+      "move": "push",
+      "side": 14
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "look": "thue",
+       "mood": "determined"
+      },
+      {
+       "who": "thue",
+       "place": [
+        -4,
+        -2
+       ],
+       "snap": true
+      },
+      {
+       "who": "linh",
+       "place": [
+        4,
+        -2
+       ],
+       "snap": true
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "linh",
+      "move": "push",
+      "side": -20
+     },
+     "act": [
+      {
+       "who": "linh",
+       "do": "hand-heart",
+       "mood": "worried",
+       "at": 0.2
+      },
+      {
+       "who": "linh",
+       "place": [
+        1.15,
+        0.2
+       ],
+       "snap": true,
+       "face": -38
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "thue",
+       "gioan",
+       "linh"
+      ],
+      "move": "pull",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "look": "linh",
+       "do": "talk",
+       "mood": "tender"
+      },
+      {
+       "who": "thue",
+       "mood": "peaceful",
+       "do": "nod",
+       "at": 0.4
+      },
+      {
+       "who": "linh",
+       "mood": "peaceful",
+       "at": 0.6
+      },
+      {
+       "who": "thue",
+       "place": [
+        -0.95,
+        0.35
+       ],
+       "snap": true,
+       "face": 38
+      }
+     ],
+     "post": 0.2
+    }
+   ],
+   "music": "vui",
+   "musicGain": 0.5
+  },
+  {
+   "id": "hoixac",
+   "set": "jordan",
+   "time": "day",
+   "seed": 5,
+   "vo": "Nhưng Giê-ru-sa-lem sai tư tế và thầy Lê-vi đến chất vấn: | [thayte] Ông là ai? Có phải Đấng Ki-tô không? | [gioan] Không phải đâu. | [gioan] Tôi chỉ là tiếng người hô trong hoang địa.",
+   "actors": [
+    {
+     "who": "gioan",
+     "at": [
+      0.8,
+      0.1
+     ],
+     "face": -28,
+     "mood": "calm",
+     "look": "thayte"
+    },
+    {
+     "who": "thayte",
+     "at": [
+      -0.7,
+      0
+     ],
+     "face": 42,
+     "mood": "sly",
+     "look": "gioan"
+    },
+    {
+     "who": "levi",
+     "at": [
+      -1.65,
+      -0.8
+     ],
+     "face": 40,
+     "mood": "calm",
+     "look": "gioan"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "gioan",
+       "thayte"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "sfx": [
+      {
+       "name": "suspense",
+       "at": 0.1,
+       "gain": 0.45
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "thayte",
+      "move": "push",
+      "side": 22
+     },
+     "act": [
+      {
+       "who": "thayte",
+       "do": "point",
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "gioan",
+      "move": "push",
+      "side": -32
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "shake",
+       "mood": "calm",
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "gioan",
+      "move": "rise",
+      "side": -30
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "hand-heart",
+       "mood": "peaceful"
+      }
+     ],
+     "post": 0.3
+    }
+   ],
+   "music": "hoi-hop",
+   "musicGain": 0.45
+  },
+  {
+   "id": "quaidep",
+   "set": "jordan",
+   "time": "sunset",
+   "seed": 5,
+   "vo": "Vì thế ông nói: [gioan] Tôi rửa anh em bằng nước. | [gioan] Nhưng Đấng đến sau tôi cao trọng hơn tôi. | [gioan] Cúi xuống cởi quai dép cho Người, tôi cũng không đáng. | [gioan] Người sẽ rửa anh em trong Thánh Thần.",
+   "actors": [
+    {
+     "who": "gioan",
+     "at": [
+      0,
+      0
+     ],
+     "face": 0,
+     "mood": "tender"
+    },
+    {
+     "who": "dan1",
+     "at": [
+      -1.6,
+      0.6
+     ],
+     "face": 55,
+     "mood": "calm",
+     "look": "gioan",
+     "do": "kneel"
+    },
+    {
+     "who": "dan2",
+     "at": [
+      1.55,
+      0.65
+     ],
+     "face": -55,
+     "mood": "calm",
+     "look": "gioan",
+     "do": "kneel"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": "gioan",
+      "move": "push",
+      "side": 6
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "talk"
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "gioan",
+       "dan1",
+       "dan2"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "point-up",
+       "mood": "awe",
+       "at": 0.3
+      }
+     ],
+     "sfx": [
+      {
+       "name": "swell",
+       "at": 0.2,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "gioan",
+      "move": "push",
+      "side": -8
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "hand-heart",
+       "mood": "peaceful",
+       "look": "down"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.3,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "wide",
+      "on": "gioan",
+      "move": "rise",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "bless",
+       "mood": "joy",
+       "look": "up"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "choir",
+       "at": 0.1,
+       "gain": 0.35
+      }
+     ],
+     "post": 0.5
+    }
+   ],
+   "music": "bi-an",
+   "musicGain": 0.55,
+   "fx": "warm"
+  },
+  {
+   "id": "nazareth",
+   "set": "nazareth",
+   "time": "dawn",
+   "seed": 9,
+   "vo": "Đúng lúc ấy, ở làng Na-da-rét, | người thợ mộc Giê-su, chừng ba mươi tuổi, | gác đồ nghề lại. | Người lên đường xuống sông Gio-đan.",
+   "actors": [
+    {
+     "who": "giesu",
+     "at": [
+      -0.45,
+      0
+     ],
+     "face": 35,
+     "mood": "tender",
+     "hold": "none",
+     "look": "down"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "wide",
+      "on": "giesu",
+      "move": "push",
+      "side": 0
+     },
+     "sfx": [
+      {
+       "name": "rooster",
+       "at": 0.1,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "push",
+      "side": 12
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "chop",
+       "at": 0.1
+      }
+     ],
+     "sfx": [
+      {
+       "name": "knock",
+       "at": 0.35,
+       "gain": 0.5
+      },
+      {
+       "name": "knock",
+       "at": 0.6,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "giesu",
+      "move": "push",
+      "side": -6
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "idle",
+       "look": "camera",
+       "mood": "calm",
+       "at": 0.1
+      },
+      {
+       "who": "giesu",
+       "do": "look-up",
+       "mood": "tender",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "wide",
+      "on": "giesu",
+      "move": "rise",
+      "side": 6
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "walk",
+       "to": [
+        1.6,
+        1.1
+       ],
+       "face": 50,
+       "look": "none"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.2,
+       "gain": 0.6
+      }
+     ],
+     "post": 0.4
+    }
+   ],
+   "props": [
+    {
+     "type": "table",
+     "at": [
+      0.55,
+      -0.35
+     ],
+     "scale": 0.8
+    },
+    {
+     "type": "build",
+     "at": [
+      0.55,
+      -0.35
+     ],
+     "parts": [
+      {
+       "shape": "box",
+       "size": [
+        0.72,
+        0.06,
+        0.16
+       ],
+       "color": "#b98550",
+       "at": [
+        0,
+        0.66,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        0.07,
+        0.07
+       ],
+       "color": "#7a4e2a",
+       "at": [
+        0.12,
+        0.72,
+        0.08
+       ]
+      }
+     ]
+    }
+   ],
+   "music": "am-ap",
+   "musicGain": 0.65,
+   "fx": "warm"
+  },
+  {
+   "id": "xephang",
+   "set": "jordan",
+   "time": "day",
+   "seed": 5,
+   "vo": "Nắng gắt. Chẳng ai nhận ra Người. | Người đứng giữa dân chúng, chờ đến lượt mình. | | Rồi Gio-an ngẩng lên.",
+   "actors": [
+    {
+     "who": "giesu",
+     "at": [
+      0.15,
+      0.1
+     ],
+     "face": -20,
+     "mood": "peaceful"
+    },
+    {
+     "who": "dan1",
+     "at": [
+      -1.0,
+      0.55
+     ],
+     "face": -55,
+     "mood": "calm"
+    },
+    {
+     "who": "dan2",
+     "at": [
+      1.25,
+      -0.55
+     ],
+     "face": -50,
+     "mood": "calm"
+    },
+    {
+     "who": "gioan",
+     "at": [
+      -2.0,
+      -0.9
+     ],
+     "face": 28,
+     "mood": "tender",
+     "look": "dan1"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "dan1",
+       "giesu",
+       "dan2"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "sfx": [
+      {
+       "name": "chirp",
+       "at": 0.2,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "push",
+      "side": -30
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "look": "down",
+       "mood": "peaceful"
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "giesu",
+      "move": "push",
+      "side": -28
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "look": "gioan",
+       "mood": "tender",
+       "at": 0.4
+      }
+     ],
+     "dur": 1.9,
+     "hush": true
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "gioan",
+      "move": "push",
+      "side": 30
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "look": "giesu",
+       "mood": "surprised",
+       "at": 0.3
+      },
+      {
+       "who": "dan1",
+       "place": [
+        -4,
+        -3
+       ],
+       "snap": true
+      }
+     ],
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.3,
+       "gain": 0.8
+      }
+     ],
+     "post": 0.3
+    }
+   ],
+   "music": "bi-an",
+   "musicGain": 0.5
+  },
+  {
+   "id": "can",
+   "set": "jordan",
+   "time": "day",
+   "seed": 5,
+   "vo": "Nhưng Gio-an sững người. | [gioan] Chính tôi mới cần được Ngài làm phép rửa, | [gioan] sao Ngài lại đến với tôi? | [giesu] Bây giờ cứ thế đã. | [giesu] Chúng ta nên chu toàn mọi điều công chính.",
+   "actors": [
+    {
+     "who": "gioan",
+     "at": [
+      -0.72,
+      0
+     ],
+     "face": 28,
+     "mood": "surprised",
+     "look": "giesu"
+    },
+    {
+     "who": "giesu",
+     "at": [
+      0.72,
+      0.1
+     ],
+     "face": -28,
+     "mood": "peaceful",
+     "look": "gioan"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "gioan",
+       "giesu"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "surprised"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "splash",
+       "at": 0.3,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "gioan",
+      "move": "push",
+      "side": 30
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "hand-heart",
+       "mood": "worried",
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "gioan",
+      "move": "push",
+      "side": 28
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "shake",
+       "mood": "worried"
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "push",
+      "side": -30
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "mood": "tender",
+       "do": "comfort"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.2,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "giesu",
+      "move": "push",
+      "side": -28
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "mood": "happy",
+       "do": "idle",
+       "at": 0.3
+      },
+      {
+       "who": "gioan",
+       "mood": "tender",
+       "do": "nod"
+      }
+     ],
+     "post": 0.5
+    }
+   ],
+   "wade": true,
+   "music": "am-ap",
+   "musicGain": 0.55
+  },
+  {
+   "id": "phep-rua",
+   "set": "jordan",
+   "time": "day",
+   "seed": 5,
+   "vo": "Gio-an vâng lời. | Tay ông run run đổ dòng nước xuống. | | Vừa lên khỏi nước, Đức Giê-su cầu nguyện.",
+   "actors": [
+    {
+     "who": "gioan",
+     "at": [
+      -0.66,
+      -0.05
+     ],
+     "face": 55,
+     "mood": "tender",
+     "hold": {
+      "type": "bowl",
+      "pour": true,
+      "two": false,
+      "yaw": 70,
+      "arc": 0.34,
+      "fill": "#bfe6f2",
+      "scale": 1.15
+     },
+     "look": "giesu",
+     "y": 0.14
+    },
+    {
+     "who": "giesu",
+     "at": [
+      0.34,
+      0.12
+     ],
+     "face": -25,
+     "mood": "peaceful",
+     "do": "pray"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "gioan",
+       "giesu"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "nod",
+       "at": 0.3
+      },
+      {
+       "who": "giesu",
+       "do": "kneel",
+       "at": 0.2,
+       "to": [
+        0.28,
+        0.12
+       ],
+       "y": -0.48,
+       "in": 1.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "gioan",
+       "giesu"
+      ],
+      "move": "push",
+      "side": -6,
+      "dist": 0.82
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "pour",
+       "at": 0.05
+      }
+     ],
+     "sfx": [
+      {
+       "name": "splash",
+       "at": 0.4,
+       "gain": 1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "push",
+      "side": 6,
+      "shift": [
+       -0.25,
+       0.1
+      ],
+      "dist": 1.05
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "kneel",
+       "mood": "peaceful"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "splash",
+       "at": 0.05,
+       "gain": 0.6
+      }
+     ],
+     "dur": 2.0,
+     "hush": true
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "giesu"
+      ],
+      "move": "rise",
+      "side": -6,
+      "dist": 0.9
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "pray",
+       "mood": "peaceful",
+       "look": "up",
+       "at": 0.05,
+       "to": [
+        0.36,
+        0.12
+       ],
+       "y": 0,
+       "in": 1.6
+      },
+      {
+       "who": "gioan",
+       "do": "kneel",
+       "hold": "none",
+       "at": 0.1
+      }
+     ],
+     "post": 0.3
+    }
+   ],
+   "wade": true,
+   "weather": "sparkle",
+   "music": "am-ap",
+   "musicGain": 0.5,
+   "fx": "warm"
+  },
+  {
+   "id": "troi-mo",
+   "set": "jordan",
+   "time": "day",
+   "seed": 5,
+   "vo": "Bỗng trời mở ra. | Thánh Thần ngự xuống trên Người, dưới hình chim bồ câu. | | [troi] Đây là Con yêu dấu của Ta, | [troi] Ta hài lòng về Người.",
+   "actors": [
+    {
+     "who": "giesu",
+     "at": [
+      0.35,
+      0.1
+     ],
+     "face": -10,
+     "mood": "peaceful",
+     "do": "pray",
+     "look": "up"
+    },
+    {
+     "who": "gioan",
+     "at": [
+      -0.85,
+      -0.1
+     ],
+     "face": 45,
+     "mood": "awe",
+     "look": "up",
+     "do": "look-up"
+    },
+    {
+     "who": "boCau",
+     "at": [
+      0.35,
+      0.05
+     ],
+     "face": 32,
+     "mood": "calm",
+     "y": 5.2,
+     "do": "fly",
+     "scale": 1.5
+    },
+    {
+     "who": "troi",
+     "at": [
+      0,
+      -9
+     ],
+     "face": 0,
+     "mood": "calm"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "wide",
+      "on": "giesu",
+      "move": "rise",
+      "side": 0,
+      "angle": "eye"
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "surprised",
+       "mood": "awe",
+       "at": 0.2
+      }
+     ],
+     "sfx": [
+      {
+       "name": "boom",
+       "at": 0.05,
+       "gain": 0.5
+      },
+      {
+       "name": "choir",
+       "at": 0.2,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "giesu",
+      "move": "push",
+      "side": 0,
+      "angle": "eye"
+     },
+     "act": [
+      {
+       "who": "boCau",
+       "do": "fly",
+       "to": [
+        0.35,
+        0.1
+       ],
+       "y": 2.3,
+       "in": 2.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "shimmer",
+       "at": 0.1,
+       "gain": 0.7
+      },
+      {
+       "name": "coo",
+       "at": 0.7,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "push",
+      "side": 0,
+      "shift": [
+       0,
+       0.3
+      ],
+      "dist": 1.18
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "mood": "joy",
+       "look": "up"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.1,
+       "gain": 0.7
+      }
+     ],
+     "dur": 2.2,
+     "hush": true
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "gioan",
+       "giesu"
+      ],
+      "move": "push",
+      "side": 8
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "kneel",
+       "mood": "awe"
+      },
+      {
+       "who": "giesu",
+       "mood": "happy",
+       "do": "look-up"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "swell",
+       "at": 0.1,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "pull",
+      "side": -6,
+      "shift": [
+       0,
+       0.34
+      ],
+      "dist": 1.3
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "hand-heart",
+       "mood": "tender",
+       "look": "camera",
+       "at": 0.2
+      }
+     ],
+     "sfx": [
+      {
+       "name": "bell",
+       "at": 0.6,
+       "gain": 0.5
+      }
+     ],
+     "post": 0.6
+    }
+   ],
+   "wade": true,
+   "weather": "sparkle",
+   "props": [
+    {
+     "type": "glory",
+     "at": [
+      0.3,
+      -3.4
+     ],
+     "y": 3.0,
+     "scale": 1.3
+    }
+   ],
+   "music": "hung-trang",
+   "musicGain": 0.45,
+   "fx": "holy"
+  },
+  {
+   "id": "chien",
+   "set": "jordan",
+   "time": "dawn",
+   "seed": 5,
+   "vo": "Hôm sau, Đức Giê-su đi tới, ông nói: | [gioan] Đây là Chiên Thiên Chúa, Đấng xóa bỏ tội trần gian. | [gioan] Tôi đã thấy, và tôi xin làm chứng: | [gioan] Người là Con Thiên Chúa.",
+   "actors": [
+    {
+     "who": "gioan",
+     "at": [
+      -0.9,
+      0.2
+     ],
+     "face": 28,
+     "mood": "awe",
+     "look": "giesu"
+    },
+    {
+     "who": "giesu",
+     "at": [
+      0.9,
+      -1.4
+     ],
+     "face": -18,
+     "mood": "happy",
+     "look": "gioan"
+    },
+    {
+     "who": "dan1",
+     "at": [
+      -2.3,
+      -0.9
+     ],
+     "face": 50,
+     "mood": "calm",
+     "look": "giesu"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "gioan",
+       "giesu"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "walk",
+       "to": [
+        0.65,
+        -0.1
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.1,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "gioan",
+      "move": "push",
+      "side": 32
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "point",
+       "mood": "joy",
+       "at": 0.15
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "push",
+      "side": -28
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "mood": "tender",
+       "do": "idle"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.2,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "gioan",
+       "giesu",
+       "dan1"
+      ],
+      "move": "rise",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "hand-heart",
+       "mood": "happy"
+      },
+      {
+       "who": "dan1",
+       "do": "bow",
+       "mood": "awe",
+       "at": 0.3
+      }
+     ],
+     "post": 0.3
+    }
+   ],
+   "music": "am-ap",
+   "musicGain": 0.65,
+   "fx": "warm"
+  },
+  {
+   "id": "ket",
+   "set": "jordan",
+   "time": "sunset",
+   "seed": 5,
+   "vo": "Vậy là ông đã gặp được. | Về sau, ông còn nói: | [gioan] Người phải lớn lên, còn tôi phải nhỏ lại.",
+   "actors": [
+    {
+     "who": "gioan",
+     "at": [
+      -0.75,
+      0.35
+     ],
+     "face": 20,
+     "mood": "peaceful",
+     "look": "giesu"
+    },
+    {
+     "who": "giesu",
+     "at": [
+      0.6,
+      -0.5
+     ],
+     "face": -12,
+     "mood": "happy",
+     "look": "gioan"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "gioan",
+       "giesu"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "sfx": [
+      {
+       "name": "wind-gust",
+       "at": 0.2,
+       "gain": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "gioan",
+      "move": "push",
+      "side": 18
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "look": "camera",
+       "mood": "happy",
+       "at": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "gioan",
+       "giesu"
+      ],
+      "move": "rise",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "bow",
+       "mood": "peaceful",
+       "look": "camera"
+      },
+      {
+       "who": "giesu",
+       "do": "bless",
+       "mood": "tender",
+       "at": 0.3
+      }
+     ],
+     "sfx": [
+      {
+       "name": "choir",
+       "at": 0.1,
+       "gain": 0.35
+      },
+      {
+       "name": "bell",
+       "at": 0.7,
+       "gain": 0.5
+      }
+     ],
+     "post": 1.0
+    }
+   ],
+   "music": "am-ap",
+   "musicGain": 0.7,
+   "fx": "warm"
+  }
+ ]
+}

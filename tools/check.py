@@ -7,8 +7,8 @@ def has(v, L, at):
 def keys(d, ok, at):
     for k in d:
         if k not in ok: has(k, ok, at + ' khóa')
-SPEC = 'type stand shape belly name desc height voice subColor skin robe outfit pants coat belt sash scarf apron buttons cape sleeve gloves shoe trim hair hairStyle beard longBeard brow cheek nose noseSize eyes eyeSize glasses veil open band hat hatColor hatTrim halo wings fur color face'.split()
-MOOD = 'happy joy calm neutral sad cry angry scared surprised sleepy peaceful worried sly awe tender tired determined laugh'.split(); HAT = 'non-la santa gnome beanie crown turban straw wide witch bow flowers bang'.split(); HAIR = 'curly short long bun pigtails bald part'.split(); VOICE = 'ke-chuyen-nu ke-chuyen-nam nu nam be-gai be-trai ba-cu ong-cu thu-nho thu-lon tien quai-vat thanh-nien'.split()
+SPEC = 'type stand shape belly name desc height voice subColor skin robe outfit pants coat belt sash scarf apron buttons cape sleeve gloves shoe trim hair hairStyle beard longBeard brow cheek nose noseSize eyes eyeSize glasses veil open band hat hatColor hatTrim halo wings fur color spirit face'.split()
+MOOD = 'happy joy calm neutral sad cry angry scared surprised sleepy peaceful worried sly awe tender tired determined laugh'.split(); HAT = 'non-la santa gnome beanie crown turban straw wide witch bow flowers bang helmet'.split(); HAIR = 'curly short long bun pigtails bald part'.split(); VOICE = 'ke-chuyen-nu ke-chuyen-nam nu nam be-gai be-trai ba-cu ong-cu thu-nho thu-lon tien quai-vat thanh-nien'.split()
 keys(F, 'chu title ending format narrator music musicSeed mix noi cast scenes outro tag logline y-tuong moral'.split(), 'phim')
 for k in ('title', 'cast', 'scenes'):
     if k not in F: sys.exit(f'Thiếu "{k}"')
@@ -33,7 +33,7 @@ def prop(p, at):
     if t == 'build' and not (isinstance(p, dict) and p.get('parts')): E.append(at + ': build cần "parts"')
 ids = set(); used = set()
 for i, s in enumerate(F['scenes']):
-    a = f'cảnh {s.get("id", i + 1)}'; 'fx' in s and has(s['fx'], ['holy', 'solemn', 'warm'], a + '.fx'); keys(s, 'id vo fx open town musicGain set time weather seed music ambient transition sky light wall floor curtain colors bare path lamps actors props shots note'.split(), a)
+    a = f'cảnh {s.get("id", i + 1)}'; 'fx' in s and has(s['fx'], ['holy', 'solemn', 'warm'], a + '.fx'); keys(s, 'id vo fx open town musicGain set time weather seed music ambient transition sky light wall floor curtain colors bare path wade lamps actors props shots note'.split(), a)
     if not re.match(r'^[a-z0-9-]+$', s.get('id', '')): E.append(f'{a}: id chỉ gồm chữ thường không dấu, số, gạch nối')
     if s.get('id') in ids: E.append(f'{a}: trùng id')
     ids.add(s.get('id')); has(s.get('set'), C['sets'], a + '.set'); has(s.get('time', 'day'), C['times'], a + '.time'); 'weather' in s and has(s['weather'], C['weather'], a + '.weather'); 'music' in s and mus(s['music'], a + '.music')
