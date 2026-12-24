@@ -89,7 +89,7 @@ export const G = (...c) => { const g = new THREE.Group(); c.forEach(x => x && g.
 export const ball = (r, c, o = {}) => felt(new THREE.SphereGeometry(r, 36, 26).scale(...(o.s ?? [1, 1, 1])), c, o);
 export const box = (w, h, d, c, o = {}) => felt(new RoundedBoxGeometry(w, h, d, 4, Math.min(w, h, d) * (o.r ?? .25)), c, { rep: [Math.max(w, d) * .9, h * .9], ...o });
 const prof = pts => { const q = new THREE.SplineCurve(pts.map(p => new THREE.Vector2(...p))).getPoints(26); q.forEach(v => { v.x = Math.max(0, v.x); }); return pts[0][1] > pts[pts.length - 1][1] ? q.reverse() : q; };   // luôn đi từ dưới lên để mặt ngoài quay ra
-export const lathe = (pts, c, o = {}) => felt(new THREE.LatheGeometry(prof(pts), 44, o.ps ?? 0, o.pl ?? 6.2832), c, o);
+export const lathe = (pts, c, o = {}) => { const g = new THREE.LatheGeometry(prof(pts), o.bend ? 66 : 44, o.ps ?? 0, o.pl ?? 6.2832); if (o.bend) { o.bend(g); g.computeVertexNormals(); } return felt(g, c, o); };
 export const cap = (r, l, c, o = {}) => felt(new THREE.CapsuleGeometry(r, l, 8, 22, 6), c, { rep: [r * 7, (l + 2 * r) * 2.2], ...o });
 export const tube = (pts, r, c, o = {}) => felt(mergeGeometries([new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map(p => V(...p))), 28, r, 9), ...[pts[0], pts[pts.length - 1]].map(p => new THREE.SphereGeometry(r, 9, 7).translate(...p))]), c, { lump: 0, rep: [pts.length * 1.2, .5], fuzz: 200, ...o });
 // cụm xoăn: nhiều viên len nhỏ gộp lại

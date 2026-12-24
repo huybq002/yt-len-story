@@ -53,7 +53,7 @@ for i, s in enumerate(F['scenes']):
         if isinstance(p, str) or 'at' not in p: W.append(f'{a}: đạo cụ {p} chưa có "at"')
     if not s.get('shots'): E.append(a + ': chưa có shots'); continue
     for j, h in enumerate(s['shots']):
-        b = f'{a} cú máy {j + 1}'; keys(h, 'break hush musicGain camera say act sfx dur pre post steps note'.split(), b); c = h.get('camera', {}); keys(c, 'fg size angle move on over side tilt shift fov dist blur'.split(), b + '.camera'); has(c.get('size', 'medium'), C['sizes'], b + '.size'); has(c.get('angle', 'eye'), C['angles'], b + '.angle'); has(c.get('move', 'push'), C['moves'], b + '.move')
+        b = f'{a} cú máy {j + 1}'; keys(h, 'break hush musicGain camera say act sfx dur pre post steps note'.split(), b); c = h.get('camera', {}); keys(c, 'fg size angle move on over side tilt shift fov dist blur fit'.split(), b + '.camera'); has(c.get('size', 'medium'), C['sizes'], b + '.size'); has(c.get('angle', 'eye'), C['angles'], b + '.angle'); has(c.get('move', 'push'), C['moves'], b + '.move')
         for o in ([c['on']] if isinstance(c.get('on'), str) else [q for q in c.get('on', []) if isinstance(q, str)]): o == 'all' or has(o.split('.')[0], list(tgt), b + '.on')
         if c.get('angle') == 'over': has(c.get('over'), list(on), b + '.over')
         for l in h.get('say', []): keys(l, 'who text mood wait gap gain'.split(), b + '.say'); has(l.get('who'), ['narrator', *on], b + '.say.who'); 'mood' in l and has(l['mood'], MOOD, b + '.mood'); len(l['text'].split()) > 32 and W.append(f'{b}: câu dài {len(l["text"].split())} từ, nên tách'); re.search(r'\w', l['text']) or E.append(b + ': câu rỗng')

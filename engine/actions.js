@@ -1,5 +1,5 @@
 // Động tác: mỗi hàm chỉnh tư thế P theo thời gian t; k = độ mạnh 0..1 (vào/ra mượt).
-export const pose = () => ({ arm: [[.05, .3, 0], [.05, .3, 0]], look: 0, nod: 0, headTilt: 0, lean: 0, twist: 0, tilt: 0, squash: 0, walk: 0, phase: 0, sit: 0, lie: 0, eat: 0, air: 0, flap: 0, joy: 0, y: 0, roll: 0, close: 0, dx: 0 });
+export const pose = () => ({ arm: [[.05, .3, 0], [.05, .3, 0]], look: 0, nod: 0, headTilt: 0, lean: 0, twist: 0, tilt: 0, squash: 0, walk: 0, phase: 0, sit: 0, floor: 0, kneel: 0, lie: 0, eat: 0, air: 0, flap: 0, joy: 0, y: 0, roll: 0, close: 0, dx: 0 });
 const L = (a, b, k) => a + (b - a) * k, s = Math.sin, abs = Math.abs;
 const A = (P, i, x, z, k, y = 0) => { const a = P.arm[i]; a[0] = L(a[0], x, k); a[1] = L(a[1], z, k); a[2] = L(a[2], y, k); };
 const both = (P, x, z, k) => { A(P, 0, x, z, k); A(P, 1, x, z, k); };
@@ -21,7 +21,7 @@ export const ACTIONS = {
   cry: (P, t, k) => { both(P, 2.05, -.5 + s(t * 7) * .06, k); P.nod += .24 * k; P.y += s(t * 13) * .008 * k; P.close = Math.max(P.close, k); },
   sad: (P, t, k) => { P.nod += .32 * k; P.lean += .07 * k; both(P, .08, .1, k); }, shiver: (P, t, k) => { both(P, 1.05, -.45, k); P.dx += s(t * 38) * .013 * k; P.nod += .1 * k; P.squash += .02 * k; },
   nod: (P, t, k) => { P.nod += (.12 + s(t * 7) * .16) * k; }, shake: (P, t, k) => { P.look += s(t * 7.5) * .38 * k; },
-  sit: (P, t, k) => { P.sit = k; P.y -= .3 * k; both(P, .55, .05, k * .8); }, kneel: (P, t, k) => { P.y -= .26 * k; }, 'sit-chair': (P, t, k) => { P.sit = k; P.y += .12 * k; both(P, .55, .05, k * .8); },
+  sit: (P, t, k) => { P.sit = Math.max(P.sit, k); P.floor += k; both(P, .55, .05, k * .8); }, kneel: (P, t, k) => { P.kneel += k; }, 'sit-chair': (P, t, k) => { P.sit = k; P.y += .12 * k; both(P, .55, .05, k * .8); },
   sleep: (P, t, k) => { P.close = Math.max(P.close, k); P.nod += (.3 + s(t * 1.6) * .04) * k; P.squash += s(t * 1.6) * .012 * k; P.lie = k; both(P, .1, .12, k); },
   lie: (P, t, k) => { P.roll = k; P.lie = k; both(P, .1, .12, k); }, 'lie-sleep': (P, t, k) => { P.roll = k; P.lie = k; P.close = Math.max(P.close, k); P.squash += s(t * 1.6) * .014 * k; both(P, .7, -.3, k); },
   'look-up': (P, t, k) => { P.nod -= .42 * k; }, 'look-down': (P, t, k) => { P.nod += .38 * k; }, 'look-around': (P, t, k) => { P.look += s(t * 1.9) * .75 * k; }, 'look-left': (P, t, k) => { P.look -= .7 * k; }, 'look-right': (P, t, k) => { P.look += .7 * k; },

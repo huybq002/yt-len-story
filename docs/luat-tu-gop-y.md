@@ -12,13 +12,16 @@ Mỗi dòng là một lỗi đã từng bị chê và phải sửa. Đọc hết
 | Mặt nhân vật bị che, tay dính vào miệng (Giô-sép trong chuồng) | Khung xem thử: thấy trọn mặt người chính, không ai hay con vật nào chắn mặt hay em bé | `render.mjs` cảnh báo + soi mắt |
 | Đầu con lừa dính vào đầu Giô-sép ở cảnh cuối | Thú lớn (lừa, lạc đà) vươn cổ ra trước chừng 0,8: đặt cách người ít nhất 1,5, quay đầu ra chỗ trống; cảnh đông người thì để thú ngoài khung. Soi ở đầu và cuối mỗi cú máy (`U=.1,.9`) | `check.py` chặn khi quá gần, `soi.sh` báo "xuyên vào đầu" + soi mắt |
 | (tự soi, phim Con chiên lạc) Đồ cầm ghép bằng nhiều khối trông rời từng mảnh | Đồ quan trọng của truyện phải là đạo cụ liền khối trong `engine/props.js`; chưa có thì báo người dùng, đừng ghép tạm cho khoảnh khắc chính | soi mắt |
-| Người phụ nữ "mất chân" ở cảnh đầu phim Người Sa-ma-ri (ngồi bệt nên lún vào đất) | Không dùng `do: "sit"` trên đất: người nghe cứ cho đứng. Soi cột "chạm đất" phải thấy được gấu áo và bàn chân của từng người | `check.py` cảnh báo + soi mắt |
+| Người phụ nữ "mất chân" ở cảnh đầu phim Người Sa-ma-ri (ngồi bệt nên lún vào đất) | `sit` và `kneel` phải là tư thế thật (áo chùng xuống, xòe trên đất), không hạ cả người. Vẫn soi cột "chạm đất" | engine (`poseMorphs` trong `cast.js`) + soi mắt |
 | Tên nhân vật sai: "Xa-chê" thay vì "Gia-kêu" | Truyện Kinh Thánh viết tên theo phiên âm Công giáo Việt Nam trong lời kể, lời thoại, tên phim và tài liệu đăng | `check.py` chặn các tên viết kiểu khác |
 | Kịch bản chỉ tóm ý chính, thiếu tình tiết; Chúa Giê-su đi một mình | Tra đoạn trước, sau, sách song song và bối cảnh rồi kể chi tiết; có đủ mười hai tông đồ đi cùng | Bảng chi tiết trong `nguon.md` có cột nguồn |
 | Mí mắt lồi, đốm trắng lúc mắt mở một nửa | Soi mắt ở lúc mở hẳn, mở nửa, chớp, cúi đầu mỗi khi đụng tới `engine/cast.js` | soi mắt |
 | Cùng một nơi mà mỗi lúc một khung cảnh (chuồng lúc sinh, nhà lúc dâng lễ) | Lập danh sách nơi chốn trước; cùng nơi thì cùng `set`, `seed`, màu. Khai trong khóa `noi` | `check.py` chặn |
 | Cỏ, hoa treo lơ lửng | Mọi thứ mọc hay đứng trên đất phải lấy độ cao từ `S.floor(x, z)`, gốc cắm dưới mặt đất; không gắn cây cỏ theo máy quay. Người và đồ có `y` mà không có cánh hay chỗ đỡ là lỗi | engine, `check.py` chặn + soi mắt ở cú máy thấp, cú có `rise`/`fall` |
 | Video cũ gửi nhầm là bản mới | Chỉ gửi bản vừa dựng xong và đã kiểm tra | soi giờ tệp |
+| Người phụ bị mép khung cắt ngang mặt | Người không phải chủ thể thì vào trọn hoặc ra hẳn; không thu khung làm cụt đầu chủ thể | engine (`fit` trong `stage.js`, tắt bằng `camera.fit: false`) + soi mắt |
+| Khăn trùm che mặt khi nhìn nghiêng, đè lên em bé | Cửa khăn rộng ra từ ngang mặt trở xuống, thân khăn có nếp và viền gấu | engine (`cast.js`) + soi mắt |
+| Sân Đền Thờ trông như đường sỏi | Nơi trang trọng thì lát đá phiến, không dùng đá cuội | engine (`sets.js`, `flags`) |
 
 Bước 7 của skill (`tools/soi.sh` + `duyet.md`) bắt soi từng cảnh theo các cột này trước khi dựng.
 

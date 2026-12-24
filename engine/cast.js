@@ -79,6 +79,7 @@ export function doll(o = {}) {
   if (o.cape) torso.add(lathe([[.26, 1.12], [.4, .95], [.5, .6], [.6, .2]], o.cape, { ps: 1.1, pl: 2 * PI - 2.2, side: THREE.DoubleSide, fuzz: 3600, lump: .03 }));
   if (sp?.shell) torso.add(at(ball(.44, sp.shell, { s: [1, 1.1, .5], fuzz: 2200 }), 0, .66, -.3), ...[[0, .72], [-.2, .9], [.2, .9], [-.2, .5], [.2, .5]].map(([x, y]) => at(ball(.12, '#b98a52', { s: [1, 1, .3], fuzz: 300 }), x, y, -.51 + Math.abs(x) * .15)));
   const tail = sp && tailOf(sp); if (tail) torso.add(tail);
+  const legs = pants ? root.children.filter(c => c !== body) : [];
   const feet = [-1, 1].map(s => at(ball(.13, o.shoe ?? (sp ? skin : '#5a3822'), { s: [1, .75, 1.35], fuzz: 500 }), s * .19, .09, .1)); root.add(...feet);
   const arms = [-1, 1].map(s => {
     const a = G(lathe([[0, .06], [.1, .03], [.115, -.12], [.135, -.33], [.13, -.42], [0, -.42]].reverse().reverse(), o.sleeve ?? o.coat ?? robe, { fuzz: 1300 }), at(ball(.092, o.gloves ?? skin, { fuzz: 450, len: .02 + fr * .015 }), 0, -.475, 0), at(ball(.04, o.gloves ?? skin, { s: [.8, 1.25, .8], fuzz: 120, len: .016 }), -s * .072, -.44, .05, .25, 0, s * .5));
@@ -128,7 +129,10 @@ export function doll(o = {}) {
     const hc2 = hc ?? '#8a5230', T = []; for (let i = 0; i < 17; i++) for (const s of [-1, 1]) { const b = .1 + i * .092, p = []; for (let k = 0; k <= 7; k++) { const u = k / 7, a = s * (.02 + u * (1.45 - i * .02)), el = 1.02 - b * .28 + Math.sin(u * 1.57) * -.95 * (1 - i * .03), th = PI / 2 - el, q = V(Math.sin(a) * Math.sin(th), Math.cos(th), (Math.cos(a) - i * .085) * Math.sin(th)).normalize().multiplyScalar(.505 + .01 * (i % 3)); p.push(V(q.x, q.y * .95, q.z * .97)); } T.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(p), 16, .03, 6)); }
     H.add(felt(mergeGeometries(T), hc2, { fuzz: 2200, len: .025, lump: 0, rep: [2, .4] }));
     const op = o.open ?? 1, pr = [[0, .59], [.2, .565], [.42, .42], [.56, .16], [.58, -.12], [.55, -.42], [.6, -.75], [.66, -1.02]], cv = new THREE.SplineCurve(pr.map(p => new THREE.Vector2(...p))).getPoints(9);
-    H.add(lathe(pr, o.veil, { ps: op, pl: 2 * PI - 2 * op, side: THREE.DoubleSide, fuzz: 5200, lump: .022 }), ...[-1, 1].map(s => tube(cv.map(p => [s * p.x * Math.sin(op), p.y, p.x * Math.cos(op)]), .032, o.veil, { fuzz: 700 })), felt(new THREE.SphereGeometry(.6, 30, 10, 0, 2 * PI, 0, .82).rotateX(-.3).scale(1, .97, .95), o.veil, { fuzz: 1500, side: THREE.DoubleSide }));
+    // cửa khăn mở rộng ở ngang mặt trở xuống (nhìn nghiêng vẫn thấy mặt, không đè lên đồ bế); thân khăn có nếp rủ
+    const sm = x => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); }, mo2 = y => op + .34 * sm((.45 - y) / .3);
+    const bend = g => { const P = g.attributes.position; for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i), r = Math.hypot(x, z); let a = Math.atan2(x, z); if (a < 0) a += 2 * PI; const u = (a - op) / (2 * PI - 2 * op), b = mo2(y) + u * (2 * PI - 2 * mo2(y)), q = r * (1 + .05 * Math.sin(u * 2 * PI * 6) * sm((.15 - y) / .6)); P.setXYZ(i, Math.sin(b) * q, y, Math.cos(b) * q); } };
+    H.add(lathe(pr, o.veil, { ps: op, pl: 2 * PI - 2 * op, side: THREE.DoubleSide, fuzz: 5200, lump: .022, bend }), ...[-1, 1].map(s => tube(cv.map(p => [s * p.x * Math.sin(mo2(p.y)), p.y, p.x * Math.cos(mo2(p.y))]), .032, o.veil, { fuzz: 700 })), tube(Array.from({ length: 25 }, (_, i) => { const u = i / 24, b = mo2(-1.02) + u * (2 * PI - 2 * mo2(-1.02)), q = .66 * (1 + .05 * Math.sin(u * 2 * PI * 6)); return [Math.sin(b) * q, -1.01, Math.cos(b) * q]; }), .022, '#' + new THREE.Color(o.veil).multiplyScalar(.7).getHexString(), { fuzz: 500 }), felt(new THREE.SphereGeometry(.6, 30, 10, 0, 2 * PI, 0, .82).rotateX(-.3).scale(1, .97, .95), o.veil, { fuzz: 1500, side: THREE.DoubleSide }));
     if (o.band) H.add(at(ring(.555, .03, o.band), 0, .2, 0, PI / 2 + .12));
   }
   hats(H, o);
@@ -140,7 +144,9 @@ export function doll(o = {}) {
   // [mày xoay (+ = giận), mày cao, miệng, mí (−.9 mở to … 1.2 khép), cỡ mắt, lòng trắng, má nhô, kiểu nhắm mắt]
   const MOOD = { happy: [-.05, .02, 'smile', -.6, 1, 0, .012], joy: [-.15, .055, 'grin', -.8, 1, 0, .03, 'happy'], calm: [0, 0, 'soft', -.45, 1, 0, 0], neutral: [0, 0, 'flat', -.4, 1, 0, 0], sad: [-.6, .02, 'sad', .02, 1, 0, 0], cry: [-.7, .015, 'sad', 0, 1, 0, .01, 'shut'], angry: [.7, -.045, 'flat', .05, 1, 0, 0], scared: [-.6, .075, 'wavy', -.95, .86, 1, 0], surprised: [-.08, .11, 'o', -.95, 1.12, 1, 0], awe: [-.28, .1, 'o', -.95, 1.14, .9, .008], sleepy: [-.15, -.01, 'flat', .45, 1, 0, 0], peaceful: [-.08, .015, 'soft', 0, 1, 0, .01, 'shut'], tender: [-.22, .02, 'smile', .06, 1, 0, .014], worried: [-.5, .035, 'wavy', -.5, 1, 0, 0], tired: [-.35, -.005, 'flat', .28, 1, 0, 0], sly: [.4, -.02, 'smirk', .1, 1, 0, .01], determined: [.42, -.03, 'flat', -.2, 1, 0, 0], laugh: [-.2, .06, 'grin', -.5, 1, 0, .034, 'happy'] };
   let cur = MOOD.calm, mouth = 'soft', shutK = null, crying = false, gx = 0, gy = 0;
+  let posed = null;
   return {
+    poses() { posed ??= poseMorphs(torso); },
     root, body, head, arms, feet, wings, kind: 'doll', bw, bh, H: 1.02 * bh + .98 * hh * hs2, W: .95 * Math.max(bw, hw),
     mood(n, prev, k = 1) { const a = MOOD[prev] ?? MOOD[n] ?? MOOD.calm, b = MOOD[n] ?? MOOD.calm; cur = b.map((v, i) => typeof v == 'number' ? a[i] + (v - a[i]) * k : k > .5 ? v : a[i]); mouth = cur[2]; shutK = (k > .5 ? b : a)[7]; crying = n == 'cry';
       brows.forEach((q, i) => { q.rotation.z = (i ? 1 : -1) * cur[0]; q.position.y = q.userData.y + cur[1]; }); cheeks.forEach(q => { q.position.y = q.userData.y + cur[6]; q.scale.setScalar(1 + cur[6] * 5); }); tears.visible = crying; },
@@ -156,12 +162,30 @@ export function doll(o = {}) {
     apply(P, t, k) {
       arms.forEach((a, i) => a.rotation.set(-P.arm[i][0], P.arm[i][2] ?? 0, (i ? 1 : -1) * P.arm[i][1]));
       const f = Math.floor(t * 12 + .01), w = P.walk, p = P.phase * 2 * PI;
-      feet.forEach((q, i) => { const a = p + i * PI; q.position.set((i ? 1 : -1) * .19 * bw, .08 + Math.max(0, Math.cos(a)) * .05 * w + (P.sit ? .02 : 0), .1 * bw + Math.sin(a) * .13 * bw * w + P.sit * .36); q.rotation.x = -P.sit * .9 + P.air * .6; });
-      body.position.y = Math.abs(Math.sin(p)) * .035 * w - P.sit * .02; body.rotation.set(P.lean + .04 * w, P.twist, Math.sin(p) * .045 * w + P.tilt); body.scale.set(1 + P.squash * .5, 1 - P.squash + Math.sin(t * 1.9 + k) * .006, 1 + P.squash * .5);
+      feet.forEach((q, i) => { const a = p + i * PI; q.position.set((i ? 1 : -1) * .19 * bw, .08 + Math.max(0, Math.cos(a)) * .05 * w + (P.sit ? .02 : 0), .1 * bw + Math.sin(a) * .13 * bw * w + P.sit * .36 + P.floor * .4 - P.kneel * .34); q.rotation.x = -P.sit * .9 + P.air * .6; });
+      const drop = (KNEEL.drop * P.kneel + FLOOR.drop * P.floor) * bh; posed?.forEach(m => { m.morphTargetInfluences[0] = P.kneel; m.morphTargetInfluences[1] = P.floor; }); torso.position.y = drop; legs.forEach(l => l.visible = P.kneel + P.floor < .5);
+      body.position.y = Math.abs(Math.sin(p)) * .035 * w - (P.floor ? 0 : P.sit * .02) - drop; body.rotation.set(P.lean + .04 * w, P.twist, Math.sin(p) * .045 * w + P.tilt); body.scale.set(1 + P.squash * .5, 1 - P.squash + Math.sin(t * 1.9 + k) * .006, 1 + P.squash * .5);
       head.rotation.set(P.nod + (hash(f + k * 57) - .5) * .012 + Math.sin(t * 1.3 + k * 2) * .02, P.look + (hash(f + k * 31) - .5) * .014 + Math.sin(t * .9 + k) * .03, P.headTilt - Math.sin(p) * .03 * w);
       wings.forEach((w, i) => { w.rotation.y = (i ? 1 : -1) * (.15 + Math.sin(t * (3.4 + P.flap * 6)) * (.16 + P.flap * .25)); }); if (tail) tail.rotation.y = Math.sin(t * 3 + k) * .12;
     },
   };
+}
+
+// quỳ / ngồi bệt: phần áo dưới thắt lưng chùng xuống và xòe ra, thân trên hạ theo (không lún cả người xuống đất)
+const WAIST = .7, KNEEL = { c: .4, flare: .24, lap: .1 }, FLOOR = { c: .56, flare: .34, lap: .5 };
+for (const q of [KNEEL, FLOOR]) q.drop = WAIST * q.c;
+function poseMorphs(torso) {
+  const out = [], v = new THREE.Vector3(), w = new THREE.Vector3();
+  torso.traverse(m => {
+    if (!m.isMesh) return; const rel = new THREE.Matrix4(); for (let q = m; q !== torso; q = q.parent) { q.updateMatrix(); rel.premultiply(q.matrix); } const inv = rel.clone().invert(), P = m.geometry.attributes.position;
+    m.geometry.morphAttributes.position = [KNEEL, FLOOR].map(k => { const a = new Float32Array(P.count * 3); for (let i = 0; i < P.count; i++) {
+      v.fromBufferAttribute(P, i); w.copy(v).applyMatrix4(rel);
+      if (w.y < WAIST) { const u = 1 - Math.max(0, w.y) / WAIST, s = 1 + k.flare * u; w.x *= s; w.z *= s + (w.z > 0 ? k.lap * u : 0); if (w.y > 0) w.y *= 1 - k.c; } else w.y -= k.drop;
+      w.applyMatrix4(inv).sub(v).toArray(a, i * 3); }
+      return new THREE.Float32BufferAttribute(a, 3); });
+    m.geometry.morphTargetsRelative = true; m.updateMorphTargets(); out.push(m);
+  });
+  return out;
 }
 
 // ---------- thú bốn chân ----------
