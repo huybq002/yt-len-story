@@ -21,7 +21,7 @@ function fiberTex(bump, soft) {
   reseed(11);
   for (let i = 0; i < 5200; i++) {
     const x = rnd(0, 512), y = rnd(0, 512), a = rnd(0, 6.28), l = rnd(12, 46), k = rnd(-.9, .9), v = rnd() < .5 ? soft ? rnd(165, 200) : rnd(110, 175) : rnd(215, 255);
-    g.strokeStyle = `rgba(${v},${v},${v},${(bump ? .5 : .32) * (soft ? .5 : 1)})`; g.lineWidth = rnd(.7, soft ? 1.3 : 1.9);
+    g.strokeStyle = `rgba(${v},${v},${v},${(bump ? .5 : .22) * (soft ? .5 : 1)})`; g.lineWidth = rnd(.7, soft ? 1.3 : 1.9);
     for (const ox of [-512, 0, 512]) for (const oy of [-512, 0, 512]) {
       if (x + ox < -50 || x + ox > 562 || y + oy < -50 || y + oy > 562) continue;
       g.beginPath(); g.moveTo(x + ox, y + oy);
@@ -32,37 +32,46 @@ function fiberTex(bump, soft) {
   if (!bump) t.colorSpace = THREE.SRGBColorSpace; return t;
 }
 export const texA = fiberTex(false), texB = fiberTex(true), sofA = fiberTex(false, 1), sofB = fiberTex(true, 1);   // sof*: da mặt mịn
-export const uRim = { value: new THREE.Color(.5, .6, .9) };
+export const uRim = { value: new THREE.Color(.5, .6, .9) }, uH = { value: 1920 };   // uH: chiều cao khung hình (điểm ảnh)
 const cache = {};
 function rimmed(m, fz) {
   m.onBeforeCompile = s => {
-    s.uniforms.uRim = uRim;
+    s.uniforms.uRim = uRim; s.uniforms.uH = uH;
     s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nuniform vec3 uRim;')
       .replace('#include <opaque_fragment>', `float rf=pow(1.-saturate(dot(normalize(vViewPosition),normal)),2.6);
        outgoingLight+=(diffuseColor.rgb*.8+.06)*rf*uRim;\n#include <opaque_fragment>`);
-    if (fz) s.fragmentShader = s.fragmentShader.replace('#include <normal_fragment_begin>', 'float faceDirection=1.; vec3 normal=normalize(vNormal); vec3 nonPerturbedNormal=normal;');
+    if (!fz) return;
+    // Sợi len luôn quay mặt về máy quay và không bao giờ mảnh hơn ~1.5 điểm ảnh: sợi ở xa thì to ra nhưng nhạt đi (vFade), nên không nhấp nháy thành nhiễu
+    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec3 dir; attribute vec2 hw; uniform float uH; varying float vFade;')
+      .replace('#include <project_vertex>', `vec4 mvPosition=modelViewMatrix*vec4(transformed,1.); vec3 wd=normalize(mat3(modelViewMatrix)*dir);
+       vec3 sd=cross(wd,normalize(mvPosition.xyz)); sd/=max(length(sd),.15); float sc=length(modelViewMatrix[0].xyz),px=-2.*mvPosition.z/(projectionMatrix[1][1]*uH),w0=max(abs(hw.x)*sc,1e-6),w1=max(w0,px*.75);
+       vFade=w0/w1; vColor.rgb*=mix(.9,hw.y,vFade); vFade*=mix(1.,.3,smoothstep(.25,.75,abs(dot(normalize(mat3(modelViewMatrix)*normal),normalize(mvPosition.xyz)))));   // mặt trước chỉ lờ mờ, viền dáng mới bông
+       mvPosition.xyz+=sd*w1*sign(hw.x); gl_Position=projectionMatrix*mvPosition;`);
+    s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vFade;').replace('*rf*uRim;', '*rf*uRim*.35; diffuseColor.a=min(.8,vFade);')
+      .replace('#include <normal_fragment_begin>', 'float faceDirection=1.; vec3 normal=normalize(vNormal); vec3 nonPerturbedNormal=normal;');
   }; m.customProgramCacheKey = () => 'felt' + !!fz; return m;
 }
 export function mat(color, o = {}) {
   const k = color + JSON.stringify(o);
-  return cache[k] ??= rimmed(new THREE.MeshStandardMaterial({ color, map: o.soft ? sofA : texA, bumpMap: o.soft ? sofB : texB, bumpScale: o.bump ?? 1.7, roughness: 1, side: o.side ?? THREE.FrontSide, vertexColors: !!o.vc }));
+  return cache[k] ??= rimmed(new THREE.MeshStandardMaterial({ color, map: o.soft ? sofA : texA, bumpMap: o.soft ? sofB : texB, bumpScale: (o.bump ?? 1.7) * .65, roughness: 1, side: o.side ?? THREE.FrontSide, vertexColors: !!o.vc }));
 }
-const fuzzMat = rimmed(new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }), true);
+const fuzzMat = rimmed(new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide, alphaToCoverage: true }), true);
 
 function fuzz(mesh, color, n, len, wid, vc) {
   const S = new MeshSurfaceSampler(mesh).build(), p = V(), nn = V(), cc = new THREE.Color(), base = new THREE.Color(color);
-  const pos = [], nor = [], col = [], idx = [], t = V(), b = V(), d = V(), q = V();
+  const pos = [], nor = [], col = [], dir = [], hw = [], idx = [], t = V(), b = V(), d = V(), q = V();
   for (let i = 0; i < n; i++) {
     S.sample(p, nn, cc); nn.normalize();
-    t.set(rnd(-1, 1), rnd(-1, 1), rnd(-1, 1)).cross(nn).normalize(); b.crossVectors(nn, t);
-    const L = len * rnd(.4, 1.5), lean = rnd(.8, 2.6), w = wid * rnd(.7, 1.3), v = rnd(.72, 1.02), o = pos.length / 3;
+    // len chải: các sợi gần nhau ngả cùng một hướng (trường hướng mượt + lệch chút ít), không đâm loạn như vết xước
+    t.set(Math.sin(p.y * 5.1 + p.z * 3.7) + rnd(-.55, .55), -1.1 + rnd(-.55, .55), Math.sin(p.x * 4.3 - p.y * 2.9) + rnd(-.55, .55)); t.addScaledVector(nn, -t.dot(nn)); if (t.lengthSq() < 1e-4) t.set(nn.y, -nn.x, .01); t.normalize(); b.crossVectors(nn, t);
+    const L = len * rnd(.55, 1.15), lean = rnd(.8, 2), w = wid * rnd(.8, 1.3), v = rnd(.84, .97), o = pos.length / 3;
     const c = vc ? cc : base;
-    const fly = rnd() < .03 ? 1.4 : 1, cu = rnd(-1.3, 1.3), LL = L * fly;
+    const cu = rnd(-.9, .9), LL = L;
     for (let k = 0; k < 4; k++) {
       const u = k / 3; q.copy(p).addScaledVector(nn, LL * (u * .95 - .42 * u * u)).addScaledVector(t, LL * lean * (u * .35 + u * u * .4)).addScaledVector(b, LL * cu * u * u * .8);
       for (const s of k == 3 ? [0] : [-1, 1]) {
-        const ww = w * s * (1 - u * .55); pos.push(q.x + b.x * ww, q.y + b.y * ww, q.z + b.z * ww);
-        nor.push(nn.x, nn.y, nn.z); const vv = v * (.86 + .2 * u); col.push(c.r * vv, c.g * vv, c.b * vv);
+        pos.push(q.x, q.y, q.z); nor.push(nn.x, nn.y, nn.z); col.push(c.r, c.g, c.b); hw.push(s ? w * s * (1 - u * .55) : 1e-7, v * (.86 + .2 * u));
+        dir.push(nn.x * (.95 - .84 * u) + t.x * lean * (.35 + .8 * u) + b.x * cu * 1.6 * u, nn.y * (.95 - .84 * u) + t.y * lean * (.35 + .8 * u) + b.y * cu * 1.6 * u, nn.z * (.95 - .84 * u) + t.z * lean * (.35 + .8 * u) + b.z * cu * 1.6 * u);
       }
     }
     idx.push(o, o + 1, o + 2, o + 1, o + 3, o + 2, o + 2, o + 3, o + 4, o + 3, o + 5, o + 4, o + 4, o + 5, o + 6);
@@ -70,6 +79,7 @@ function fuzz(mesh, color, n, len, wid, vc) {
   const g = new THREE.BufferGeometry();
   g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3));
   g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.setIndex(idx);
+  g.setAttribute('dir', new THREE.Float32BufferAttribute(dir, 3)); g.setAttribute('hw', new THREE.Float32BufferAttribute(hw, 2));
   const m = new THREE.Mesh(g, fuzzMat); m.receiveShadow = true; return m;
 }
 export function felt(geo, color, o = {}) {
@@ -81,7 +91,7 @@ export function felt(geo, color, o = {}) {
   geo.computeBoundingBox(); const s = geo.boundingBox.getSize(V()), r = o.rep ?? [Math.max(s.x, s.z) * 3.2, s.y * 1.4];
   const U = geo.attributes.uv; if (U) for (let i = 0; i < U.count; i++) U.setXY(i, U.getX(i) * r[0], U.getY(i) * r[1]);
   const m = new THREE.Mesh(geo, mat(color, { side: o.side, vc: o.vc, bump: o.bump, soft: o.soft })); m.castShadow = m.receiveShadow = true;
-  if (o.fuzz !== 0) m.add(fuzz(m, color, (o.fuzz ?? 1500) * 3.3, (o.len ?? .035) * .7, (o.wid ?? .0022) * .55, o.vc));
+  if (o.fuzz !== 0) m.add(fuzz(m, color, (o.fuzz ?? 1500) * 3.3, (o.len ?? .035) * (o.soft ? .2 : .55), (o.wid ?? .0022) * .7, o.vc));
   return m;
 }
 export const at = (m, x, y, z, rx = 0, ry = 0, rz = 0) => { m.position.set(x, y, z); m.rotation.set(rx, ry, rz); return m; };

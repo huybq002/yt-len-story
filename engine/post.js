@@ -1,5 +1,5 @@
 // Hậu kỳ: bóng tiếp xúc (SSAO), quầng sáng, xóa phông kiểu mô hình thu nhỏ, màu phim.
-import { THREE } from './felt.js';
+import { THREE, uH } from './felt.js';
 const vs = 'varying vec2 v; void main(){ v=uv; gl_Position=vec4(position.xy,0.,1.); }';
 const sh = (fs, u) => new THREE.ShaderMaterial({ vertexShader: vs, fragmentShader: fs, uniforms: u, depthTest: false, depthWrite: false });
 const U = v => ({ value: v });
@@ -30,7 +30,7 @@ const fin = sh(`varying vec2 v; uniform sampler2D t,dep,bm; uniform vec2 px; uni
 let W, H, R, rt, rc, aoT, q, qc, qs, blurA, blurB, last;
 export const newScene = () => { last = -1; };
 export function setup(w, h) {
-  W = w; H = h; R = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true }); R.setSize(W, H); document.body.appendChild(R.domElement);
+  W = w; H = h; uH.value = h; R = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true }); R.setSize(W, H); document.body.appendChild(R.domElement);
   R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.shadowMap.autoUpdate = false; R.toneMapping = THREE.NoToneMapping; R.outputColorSpace = THREE.LinearSRGBColorSpace;
   const o = { type: THREE.HalfFloatType }; rt = new THREE.WebGLRenderTarget(W, H, { ...o, samples: 4, depthTexture: new THREE.DepthTexture(W, H, THREE.UnsignedIntType) });
   rc = new THREE.WebGLRenderTarget(W, H, o); aoT = new THREE.WebGLRenderTarget(W >> 1, H >> 1, o); blurA = new THREE.WebGLRenderTarget(W >> 2, H >> 2, o); blurB = blurA.clone();
