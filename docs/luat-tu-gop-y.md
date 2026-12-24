@@ -26,6 +26,8 @@ Mỗi dòng là một lỗi đã từng bị chê và phải sửa. Đọc hết
 | (tự soi, phim Dâng Chúa) Người đón em bé mà tay đưa lên trước mũi | `reach` là với lên cao; đón hay trao vật thì cả hai người dùng `give` | soi mắt |
 | Sân Đền Thờ trông như đường sỏi | Nơi trang trọng thì lát đá phiến, không dùng đá cuội | engine (`sets.js`, `flags`) |
 | "nhân vật cứ bị nhiễu hình ảnh do lông của len" | Sợi len không được mảnh hơn ~1.5 điểm ảnh (xa thì to ra và nhạt đi), chải cùng hướng, mặt trước lờ mờ, chỉ viền dáng mới bông; không cho đầu rung ngẫu nhiên theo từng nhịp | `fuzz()` và `rimmed()` trong `engine/felt.js` |
+| (cùng lời góp ý, tự soi thấy thêm) viền đầu lấm tấm chấm sẫm | Da mặt (`soft`) không mọc sợi: lông ngắn 1–2 điểm ảnh chỉ thành hạt; giữ vân len là đủ | `felt()` trong `engine/felt.js` |
+| (tự soi thấy) hàng đốm trắng nhấp nháy trên bậc thềm | Điểm sáng vô hạn phải chặn ngay ở vật liệu, không để tới bước xóa phông; soi phim thành phẩm ở **cỡ thật, nhiều khung liền nhau**, bảng ảnh thu nhỏ không thấy được | `rimmed()` trong `engine/felt.js`, `cmp` trong `engine/post.js` |
 
 Bước 7 của skill (`tools/soi.sh` + `duyet.md`) bắt soi từng cảnh theo các cột này trước khi dựng.
 

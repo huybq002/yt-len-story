@@ -39,7 +39,8 @@ function rimmed(m, fz) {
     s.uniforms.uRim = uRim; s.uniforms.uH = uH;
     s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nuniform vec3 uRim;')
       .replace('#include <opaque_fragment>', `float rf=pow(1.-saturate(dot(normalize(vViewPosition),normal)),2.6);
-       outgoingLight+=(diffuseColor.rgb*.8+.06)*rf*uRim;\n#include <opaque_fragment>`);
+       outgoingLight+=(diffuseColor.rgb*.8+.06)*rf*uRim;
+       if(!(dot(outgoingLight,vec3(1.))<24.)) outgoingLight=diffuseColor.rgb*.4;   // điểm cháy vô hạn / NaN: chặn ngay ở đây, để lọt thì xóa phông thổi thành cụm đốm trắng\n#include <opaque_fragment>`);
     if (!fz) return;
     // Sợi len luôn quay mặt về máy quay và không bao giờ mảnh hơn ~1.5 điểm ảnh: sợi ở xa thì to ra nhưng nhạt đi (vFade), nên không nhấp nháy thành nhiễu
     s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec3 dir; attribute vec2 hw; uniform float uH; varying float vFade;')
@@ -91,7 +92,7 @@ export function felt(geo, color, o = {}) {
   geo.computeBoundingBox(); const s = geo.boundingBox.getSize(V()), r = o.rep ?? [Math.max(s.x, s.z) * 3.2, s.y * 1.4];
   const U = geo.attributes.uv; if (U) for (let i = 0; i < U.count; i++) U.setXY(i, U.getX(i) * r[0], U.getY(i) * r[1]);
   const m = new THREE.Mesh(geo, mat(color, { side: o.side, vc: o.vc, bump: o.bump, soft: o.soft })); m.castShadow = m.receiveShadow = true;
-  if (o.fuzz !== 0) m.add(fuzz(m, color, (o.fuzz ?? 1500) * 3.3, (o.len ?? .035) * (o.soft ? .2 : .55), (o.wid ?? .0022) * .7, o.vc));
+  if (o.fuzz !== 0 && !o.soft) m.add(fuzz(m, color, (o.fuzz ?? 1500) * 3.3, (o.len ?? .035) * .55, (o.wid ?? .0022) * .7, o.vc));   // da mặt (soft) không mọc sợi: lông ngắn 1-2 điểm ảnh chỉ thành hạt lấm tấm, vân len là đủ
   return m;
 }
 export const at = (m, x, y, z, rx = 0, ry = 0, rz = 0) => { m.position.set(x, y, z); m.rotation.set(rx, ry, rz); return m; };

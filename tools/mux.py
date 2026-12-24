@@ -14,11 +14,11 @@ for i in range(1, len(S)):
 f.append(f"[{p}]scale={W}:{H}:flags=lanczos,hqdn3d=2:2:4:4,fade=in:0:8,fade=out:st={T['total'] - .8:.2f}:d=0.8" + (f",subtitles={B}/sub.ass:fontsdir=node_modules/@expo-google-fonts/eb-garamond" if F.get('chu') else '') + '[o]')   # mặc định không in chữ lên hình; "chu": true để có tên phim + phụ đề
 X = ['-map', '[o]', '-c:v', 'libx264', '-crf', '21', '-maxrate', os.environ.get('MAXRATE', '8M'), '-bufsize', '16M', '-preset', 'medium', '-pix_fmt', 'yuv420p']; A = ['-c:a', 'aac', '-b:a', '256k']; Z = ['-movflags', '+faststart', '-t', str(T['total'])]
 if hinh:
-    crf = 21.; toi_da = 88e6   # GitHub chỉ nhận tệp < 100 MB (còn phải thêm tiếng ~6 MB): nặng quá thì nén lại từ khung, CRF tăng đúng phần dư
+    crf = 21.; toi_da = 88e6   # GitHub chỉ nhận tệp < 100 MB (còn phải thêm tiếng ~6 MB): nặng quá thì nén lại từ khung, CRF +3,3 thì nhẹ đi một nửa (đo ở phim dang-chua)
     for lan in range(4):
         X[X.index('-crf') + 1] = f'{crf:.2f}'; subprocess.run(a + ['-filter_complex', ';'.join(f)] + X + Z + [B + '/hinh.mp4'], check=True); nang = os.path.getsize(B + '/hinh.mp4'); print(f'CRF {crf:.2f}: {nang / 1e6:.0f} MB', flush=True)
         if nang <= toi_da: break
-        crf += max(.5, 6 * math.log2(nang / toi_da) + .2); X[X.index('-preset') + 1] = 'slow'
+        crf += max(.5, 3.5 * math.log2(nang / toi_da) + .2); X[X.index('-preset') + 1] = 'slow'
     else: sys.exit('Hình vẫn quá nặng sau 4 lần nén')
     print(B + '/hinh.mp4', os.path.getsize(B + '/hinh.mp4') // 10**6, 'MB'); sys.exit()
 if tieng: subprocess.run(a + ['-i', B + '/hinh.mp4', '-i', B + '/audio.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy'] + A + Z + [out], check=True)

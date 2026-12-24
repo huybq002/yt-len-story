@@ -14,7 +14,7 @@ const ao = sh(`varying vec2 v; uniform sampler2D dep; uniform vec2 px,pr; unifor
   vec3 r=P(v+vec2(e.x,0.))-p,l=p-P(v-vec2(e.x,0.)),u=P(v+vec2(0.,e.y))-p,d=p-P(v-vec2(0.,e.y)); vec3 n=normalize(cross(abs(r.z)<abs(l.z)?r:l,abs(u.z)<abs(d.z)?u:d));
   float o=0.,a0=h(gl_FragCoord.xy)*6.283; for(int i=0;i<16;i++){ float s=(float(i)+.5)/16.,a=float(i)*2.39996+a0; float R=mix(.04,.42,s*s); vec2 q=v+vec2(cos(a),sin(a))*R/(-p.z)/pr*.5; vec3 w=P(q)-p; float D=length(w); o+=max(0.,dot(n,w)/(D+.001)-.12)*smoothstep(.75,.1,D); }
   gl_FragColor=vec4(vec3(clamp(1.-o/16.*2.3,0.,1.)),1.); }`, { dep: U(), px: U(), pr: U(), nr: U(.1), fr: U(120) });
-const cmp = sh(`varying vec2 v; uniform sampler2D t,a; uniform vec2 px; void main(){ float o=0.; for(int i=-2;i<=2;i++)for(int j=-2;j<=2;j++)o+=texture2D(a,v+vec2(i,j)*px*2.).r; o/=25.; vec3 c=texture2D(t,v).rgb; float l=dot(c,vec3(.33));
+const cmp = sh(`varying vec2 v; uniform sampler2D t,a; uniform vec2 px; void main(){ float o=0.; for(int i=-2;i<=2;i++)for(int j=-2;j<=2;j++)o+=texture2D(a,v+vec2(i,j)*px*2.).r; o/=25.; vec3 c=texelFetch(t,ivec2(gl_FragCoord.xy),0).rgb; float l=dot(c,vec3(.33));   // đọc đúng một điểm ảnh, không pha điểm cháy bên cạnh
  if(!(l>=0.&&l<9.)){ vec3 s=vec3(0.); float n=0.; for(int i=0;i<16;i++){ float a=float(i)*.785,r=i<8?4.:9.; vec3 q=texture2D(t,v+vec2(cos(a),sin(a))*px*r).rgb; float m=dot(q,vec3(.33)); if(m>=0.&&m<9.){ s+=q; n+=1.; } } c=n>0.?s/n:vec3(0.); l=dot(c,vec3(.33)); }   // xóa điểm ảnh hỏng (NaN / cháy)
  o=mix(o,1.,smoothstep(.9,1.8,l)); gl_FragColor=vec4(c*mix(vec3(.30,.16,.17),vec3(1.),o),1.); }`, { t: U(), a: U(), px: U() });
 // DOF kiểu mô hình thu nhỏ + bloom + màu phim + hạt + tối góc
