@@ -862,7 +862,7 @@
    "music": "bi-an"
   },
   {
-   "id": "loi-hua",
+   "id": "loi-hua", "fx": "warm",
    "set": "room",
    "bare": true,
    "wall": "#c3a27c",
@@ -1170,7 +1170,7 @@
    "music": "am-ap"
   },
   {
-   "id": "bong",
+   "id": "bong", "fx": "holy",
    "set": "temple",
    "time": "day",
    "seed": 41,
@@ -1349,7 +1349,7 @@
    "music": "am-ap"
   },
   {
-   "id": "loi-ca",
+   "id": "loi-ca", "fx": "holy",
    "set": "temple",
    "time": "day",
    "seed": 41,
@@ -1539,7 +1539,7 @@
    "music": "am-ap"
   },
   {
-   "id": "chuc-phuc",
+   "id": "chuc-phuc", "fx": "holy",
    "set": "temple",
    "time": "day",
    "seed": 41,
@@ -1672,7 +1672,7 @@
    "music": "am-ap"
   },
   {
-   "id": "guom",
+   "id": "guom", "fx": "solemn",
    "set": "temple",
    "time": "sunset",
    "seed": 41,

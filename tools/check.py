@@ -33,7 +33,7 @@ def prop(p, at):
     if t == 'build' and not (isinstance(p, dict) and p.get('parts')): E.append(at + ': build cần "parts"')
 ids = set(); used = set()
 for i, s in enumerate(F['scenes']):
-    a = f'cảnh {s.get("id", i + 1)}'; keys(s, 'id vo open town musicGain set time weather seed music ambient transition sky light wall floor curtain colors bare path lamps actors props shots note'.split(), a)
+    a = f'cảnh {s.get("id", i + 1)}'; 'fx' in s and has(s['fx'], ['holy', 'solemn', 'warm'], a + '.fx'); keys(s, 'id vo fx open town musicGain set time weather seed music ambient transition sky light wall floor curtain colors bare path lamps actors props shots note'.split(), a)
     if not re.match(r'^[a-z0-9-]+$', s.get('id', '')): E.append(f'{a}: id chỉ gồm chữ thường không dấu, số, gạch nối')
     if s.get('id') in ids: E.append(f'{a}: trùng id')
     ids.add(s.get('id')); has(s.get('set'), C['sets'], a + '.set'); has(s.get('time', 'day'), C['times'], a + '.time'); 'weather' in s and has(s['weather'], C['weather'], a + '.weather'); 'music' in s and mus(s['music'], a + '.music')

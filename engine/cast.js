@@ -83,7 +83,7 @@ export function doll(o = {}) {
   const feet = [-1, 1].map(s => at(ball(.13, o.shoe ?? (sp ? skin : '#5a3822'), { s: [1, .75, 1.35], fuzz: 500 }), s * .19, .09, .1)); root.add(...feet);
   const arms = [-1, 1].map(s => {
     const a = G(lathe([[0, .06], [.1, .03], [.115, -.12], [.135, -.33], [.13, -.42], [0, -.42]].reverse().reverse(), o.sleeve ?? o.coat ?? robe, { fuzz: 1300 }), at(ball(.092, o.gloves ?? skin, { fuzz: 450, len: .02 + fr * .015 }), 0, -.475, 0), at(ball(.04, o.gloves ?? skin, { s: [.8, 1.25, .8], fuzz: 120, len: .016 }), -s * .072, -.44, .05, .25, 0, s * .5));
-    a.position.set(s * .29 * bw, 1.0 * bh, .02); a.userData.hand = at(G(), 0, -.5, .03); a.add(a.userData.hand); body.add(a); return a;
+    a.position.set(s * .29 * bw, 1.0 * bh, .02); a.userData.hand = at(G(), 0, -.5, .03); a.add(a.userData.hand); a.userData.elbow = elbowRig(a); body.add(a); return a;
   });
   // ---- đầu, mặt
   head.position.y = 1.02 * bh; body.add(head); const H = at(G(), 0, .46 * hh * hs2, 0); H.scale.set(hw * hs2, hh * hs2, hw * hs2); head.add(H);
@@ -155,12 +155,12 @@ export function doll(o = {}) {
       const per = 2.9 + (k % 3) * .6, ph = (t + k * 1.37) % per, blink = ph < .13 ? 1 : ph < .22 || ph > per - .05 ? .4 : 0, shut = close > .5 || shutK == 'shut' || blink == 1, hap = shutK == 'happy' && close < .5; lids.visible = shut && !hap; happy.visible = hap; eyes.visible = !shut && !hap;
       const bow = Math.max(0, pitch - .1) * .8; // cúi đầu: máy nhìn từ trên xuống nên mí phải mở thêm, không thì thành lườm
       for (const g of gaze) { const e = cur[4]; g.pup.position.set(gx * .02, gy * .017, cur[5] > .15 ? .013 : .003); g.pup.scale.setScalar(cur[5] > .4 ? .84 * Math.max(1, e) : e); g.white.visible = cur[5] > .15 && !blink; g.white.scale.set(e * (.9 + cur[5] * .2), 1.15 * e * (.9 + cur[5] * .2), .5); const h = blink ? .32 : cur[5] > .15 ? 1 : Math.max(.45, Math.min(1, .66 - .65 * (cur[3] - gy * .1) + bow)); g.cut.set(h, g.s * cur[0] * .3); const hs = Math.min(1, .35 + .65 * h); g.hl.visible = h > .4; g.h2.visible = h > .75; g.hl.scale.setScalar(hs); g.hl.position.y = Math.min(.023, .061 * h * .92 - .0135 * hs - .013) * g.k; }
-      const open = talk > .12, v = open ? .45 + Math.min(1, talk) * .95 : .95; for (const n in M) if (n != 'open') M[n].visible = !open && n == mouth; M.open.visible = open || mouth == 'o'; mo.scale.set(open ? 1.15 - v * .2 : .95, v, 1); if (H.userData.jaw) H.userData.jaw.rotation.x = PI / 2 + .25 + (open ? v * .5 : ['o', 'grin'].includes(mouth) ? .5 : 0);
+      const open = talk > .12, v = open ? .45 + Math.min(1, talk) * .95 : .95; for (const n in M) if (n != 'open') M[n].visible = !open && n == mouth; M.open.visible = open || mouth == 'o'; const [mx, my2] = open ? [[1.2, .8], [.7, 1.15], [1, 1], [1.4, .6], [.85, .9]][Math.floor(hash(Math.floor(t * 9) + k * 17) * 5)] : [1, 1]; mo.scale.set((open ? 1.15 - v * .2 : .95) * mx, v * my2, 1);   // khẩu hình đổi giữa tròn, dẹt, rộng if (H.userData.jaw) H.userData.jaw.rotation.x = PI / 2 + .25 + (open ? v * .5 : ['o', 'grin'].includes(mouth) ? .5 : 0);
       tears.children.forEach((q, i) => { const u = (t * .8 + i * .43) % 1, p = onFace((i ? 1 : -1) * .2, -.07 - u * .2, 1.03); q.position.set(...p); q.scale.setScalar(Math.min(1, u * 5) * (1 - u * .3)); });
     },
     // P = tư thế do actions.js tính
     apply(P, t, k) {
-      arms.forEach((a, i) => a.rotation.set(-P.arm[i][0], P.arm[i][2] ?? 0, (i ? 1 : -1) * P.arm[i][1]));
+      arms.forEach((a, i) => { const e = Math.min(1, Math.max(0, P.elbow[i])); a.userData.elbow(e); a.rotation.set(-P.arm[i][0] + bentBy(e), P.arm[i][2] ?? 0, (i ? 1 : -1) * P.arm[i][1]); });   // gập khuỷu thì vai bớt giơ, bàn tay vẫn tới đúng chỗ
       const f = Math.floor(t * 12 + .01), w = P.walk, p = P.phase * 2 * PI;
       feet.forEach((q, i) => { const a = p + i * PI; q.position.set((i ? 1 : -1) * .19 * bw, .08 + Math.max(0, Math.cos(a)) * .05 * w + (P.sit ? .02 : 0), .1 * bw + Math.sin(a) * .13 * bw * w + P.sit * .36 + P.floor * .4 - P.kneel * .34); q.rotation.x = -P.sit * .9 + P.air * .6; });
       const drop = (KNEEL.drop * P.kneel + FLOOR.drop * P.floor) * bh; posed?.forEach(m => { m.morphTargetInfluences[0] = P.kneel; m.morphTargetInfluences[1] = P.floor; }); torso.position.y = drop; legs.forEach(l => l.visible = P.kneel + P.floor < .5);
@@ -186,6 +186,20 @@ function poseMorphs(torso) {
     m.geometry.morphTargetsRelative = true; m.updateMorphTargets(); out.push(m);
   });
   return out;
+}
+
+// khuỷu tay: ống áo uốn mềm quanh một điểm giữa cánh tay (không có khớp, không có đường nối), bàn tay đi theo
+const BEND = 1.7, ELY = -.21;
+function bendAt(v, w) { const f = -BEND * w, y = v.y - ELY, c = Math.cos(f), s = Math.sin(f); return new THREE.Vector3(v.x, ELY + y * c - v.z * s, y * s + v.z * c); }
+// gập khuỷu làm bàn tay đưa ra trước thêm một góc: vai phải bớt đúng góc đó để bàn tay vẫn nằm trên hướng cũ
+const bentBy = e => { const h = bendAt(new THREE.Vector3(0, -.475, 0), 1), z = h.z * e, y = -.475 + (h.y + .475) * e; return Math.atan2(z, -y); };
+function elbowRig(arm) {
+  const [sleeve, ...rigid] = arm.children, v = new THREE.Vector3(), soft = [];
+  sleeve.traverse(m => { if (!m.isMesh) return; const P = m.geometry.attributes.position, a = new Float32Array(P.count * 3);
+    for (let i = 0; i < P.count; i++) { v.fromBufferAttribute(P, i); const u = Math.min(1, Math.max(0, (ELY + .09 - v.y) / .18)); bendAt(v, u * u * (3 - 2 * u)).sub(v).toArray(a, i * 3); }
+    m.geometry.morphAttributes.position = [new THREE.Float32BufferAttribute(a, 3)]; m.geometry.morphTargetsRelative = true; m.updateMorphTargets(); soft.push(m); });
+  const base = rigid.map(o => ({ o, p: o.position.clone(), q: bendAt(o.position, 1), rx: o.rotation.x }));
+  return e => { soft.forEach(m => m.morphTargetInfluences[0] = e); base.forEach(b => { b.o.position.lerpVectors(b.p, b.q, e); if (b.o !== arm.userData.hand) b.o.rotation.x = b.rx - BEND * e; }); };
 }
 
 // ---------- thú bốn chân ----------

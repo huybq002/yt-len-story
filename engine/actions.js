@@ -1,5 +1,5 @@
 // Động tác: mỗi hàm chỉnh tư thế P theo thời gian t; k = độ mạnh 0..1 (vào/ra mượt).
-export const pose = () => ({ arm: [[.05, .3, 0], [.05, .3, 0]], look: 0, nod: 0, headTilt: 0, lean: 0, twist: 0, tilt: 0, squash: 0, walk: 0, phase: 0, sit: 0, floor: 0, kneel: 0, lie: 0, eat: 0, air: 0, flap: 0, joy: 0, y: 0, roll: 0, close: 0, dx: 0 });
+export const pose = () => ({ arm: [[.05, .3, 0], [.05, .3, 0]], elbow: [0, 0], look: 0, nod: 0, headTilt: 0, lean: 0, twist: 0, tilt: 0, squash: 0, walk: 0, phase: 0, sit: 0, floor: 0, kneel: 0, lie: 0, eat: 0, air: 0, flap: 0, joy: 0, y: 0, roll: 0, close: 0, dx: 0 });
 const L = (a, b, k) => a + (b - a) * k, s = Math.sin, abs = Math.abs;
 const A = (P, i, x, z, k, y = 0) => { const a = P.arm[i]; a[0] = L(a[0], x, k); a[1] = L(a[1], z, k); a[2] = L(a[2], y, k); };
 const both = (P, x, z, k) => { A(P, 0, x, z, k); A(P, 1, x, z, k); };
@@ -35,5 +35,8 @@ export const ACTIONS = {
   read: (P, t, k) => { both(P, 1.2, -.12, k); P.nod += .3 * k; P.look += s(t * 1.5) * .09 * k; }, play: (P, t, k) => { both(P, 1.75, -.32 + s(t * 8) * .05, k); P.tilt += s(t * 2.4) * .06 * k; }, sing: (P, t, k) => { both(P, .7, .75 + s(t * 2) * .15, k); P.nod -= .15 * k; P.tilt += s(t * 2.4) * .05 * k; },
   fly: (P, t, k) => { both(P, .3, 1.35 + s(t * 6) * .45, k); P.flap = k; P.y += s(t * 1.8) * .08 * k; P.air = Math.max(P.air, k); }, swim: (P, t, k) => { both(P, 1 + s(t * 4) * .8, .6 + Math.cos(t * 4) * .4, k); P.lean += .35 * k; P.y += s(t * 2) * .07 * k; P.walk = Math.max(P.walk, .7 * k); P.phase += t * .8; }, sneak: (P, t, k) => { both(P, 1.3, .15, k); P.lean += .2 * k; P.squash += .06 * k; }, hide: (P, t, k) => { both(P, 1.9, -.4, k); P.squash += .13 * k; P.y -= .1 * k; P.nod += .15 * k; }, fall: (P, t, k) => { P.roll = k; both(P, .3, 1.5, k); }, spin: (P, t, k) => { P.twist += t * 5 * (k > .5 ? 1 : 0); both(P, .2, 1.4, k); P.joy = k; },
 };
+// khuỷu tay gập theo động tác [phải, trái]: 0 = duỗi, 1 = gập hết
+const ELBOW = { cradle: [.9, .8], pray: [1, 1], hold: [.75, .75], carry: [.85, .85], 'hand-heart': [1, 0], think: [1, .8], talk: [.6, .45], clap: [.8, .8], eat: [.9, .7], drink: [.9, .9], read: [.75, .75], play: [.85, .85], hug: [.45, .45], belly: [.8, .8], cry: [1, 1], shiver: [1, 1], scared: [.8, .8], hide: [.7, .7], stir: [.7, 0], comfort: [0, .3], sit: [.5, .5], 'hands-hips': [.9, .9], shrug: [.6, .6], bless: [.2, .2] };
+for (const [n, e] of Object.entries(ELBOW)) { const f = ACTIONS[n]; ACTIONS[n] = (P, t, k) => { f(P, t, k); P.elbow = P.elbow.map((v, i) => L(v, e[i], k)); }; }
 // tay cầm đồ thì giữ tư thế nền này
-export const HOLD = { two: ACTIONS.hold, one: (P, t, k) => A(P, 0, .85, .25, k), up: (P, t, k) => A(P, 0, 1.5, .4, k) };
+export const HOLD = { two: ACTIONS.hold, one: (P, t, k) => { A(P, 0, .85, .25, k); P.elbow[0] = L(P.elbow[0], .5, k); }, up: (P, t, k) => A(P, 0, 1.5, .4, k) };

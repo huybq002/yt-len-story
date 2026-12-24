@@ -74,6 +74,10 @@ Tự ghép: `{"type":"build","at":[1,0],"parts":[{"shape":"ball|box|capsule|cone
 
 `do: "kneel"` (quỳ) và `"sit"` (ngồi bệt) là tư thế thật, áo xòe trên đất. Máy quay tự nới hoặc dịch khung để người phụ không bị cắt nửa mặt; tắt cho một cú máy bằng `camera.fit: false`.
 
+`fx` của cảnh: ánh sáng theo cảm xúc. `holy` (vệt nắng, viền vàng: khoảnh khắc thiêng), `solemn` (tối, lạnh: lời báo trước, nỗi buồn), `warm` (ấm: nhà, cầu nguyện). Dùng ít thôi, để khoảnh khắc lớn còn nổi bật.
+
+Khuỷu tay tự gập theo `do`; người phụ đứng yên tự nhìn quanh và quay sang người đang nói.
+
 **`camera`**
 - `size`: `epic` (người bé giữa cảnh) `wide` `full` (cả người) `medium` (nửa người) `close` (mặt) `extreme` (mắt).
 - `angle`: `eye low high top dutch ground over` (`over` cần thêm `"over": id` — quay qua vai).
