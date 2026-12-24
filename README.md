@@ -32,6 +32,7 @@ Kết quả nằm ở `phim/<tên>/`: `nguon.md` (đã tra ở đâu, chi tiết
 bash tools/setup.sh                 # cài đồ, chạy 1 lần
 python3 tools/buoc.py <tên>         # đang ở bước nào, làm gì tiếp
 bash tools/soi.sh <tên>             # mỗi cú máy 3 ảnh để duyệt, ghi vào phim/<tên>/duyet.md
+bash tools/muot.sh <tên>            # dò nhân vật nhảy cóc giữa hai khung hình
 bash tools/dung-phim.sh <tên>       # phim 1080p; thêm 540 để ra bản nháp nhanh
 
 # hoặc nhanh hơn nhiều: 16 máy GitHub cùng dựng hình (miễn phí với repo công khai)

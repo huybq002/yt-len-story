@@ -44,6 +44,6 @@ export function draw(sc, cam, t, tq, focus, ap = .9) {
   const C = cmp.uniforms; C.t.value = rt.texture; C.a.value = aoT.texture; C.px.value = px; pass(cmp, rc);
   dn.uniforms.t.value = rc.texture; dn.uniforms.px.value = px; pass(dn, blurA);
   for (const s of [1, 2]) { bl.uniforms.t.value = blurA.texture; bl.uniforms.d.value = new THREE.Vector2(s * 4 / W, 0); pass(bl, blurB); bl.uniforms.t.value = blurB.texture; bl.uniforms.d.value = new THREE.Vector2(0, s * 4 / H); pass(bl, blurA); }
-  const f = fin.uniforms; f.t.value = rc.texture; f.dep.value = rt.depthTexture; f.bm.value = blurA.texture; f.px.value = px; f.foc.value = focus; f.ap.value = ap; f.sd.value = Math.floor(t * 12) * 1.7 % 97; f.k.value = short / 1080; pass(fin, null);
+  const f = fin.uniforms; f.t.value = rc.texture; f.dep.value = rt.depthTexture; f.bm.value = blurA.texture; f.px.value = px; f.foc.value = focus; f.ap.value = ap; f.sd.value = Math.floor(t * 15 + .01) * 1.7 % 97; f.k.value = short / 1080; pass(fin, null);
   return R.domElement.toDataURL('image/jpeg', .96);
 }

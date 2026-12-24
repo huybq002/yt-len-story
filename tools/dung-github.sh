@@ -5,6 +5,7 @@ cd "$(dirname "$0")/.."; set -e; P=$1; W=${2:-1080}; B=build/$P
 python3 tools/check.py $P
 [ $W -lt 1000 ] || python3 tools/duyet.py $P || { echo "Chưa duyệt hình: bash tools/soi.sh $P rồi điền phim/$P/duyet.md"; exit 1; }
 python3 tools/audio.py $P
+bash tools/muot.sh $P
 [ -z "$(git status --porcelain engine tools .github/workflows package.json package-lock.json)" ] || { echo "Commit engine/ và tools/ trước: GitHub dựng bằng mã trên main"; exit 1; }
 [ "$(git branch --show-current)" = main ] || { echo "Phải ở nhánh main"; exit 1; }
 cp $B/timeline.json phim/$P/; A=(phim/$P/phim.json phim/$P/duyet.md phim/$P/timeline.json .github/dung-phim.json)

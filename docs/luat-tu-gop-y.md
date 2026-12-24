@@ -28,6 +28,8 @@ Mỗi dòng là một lỗi đã từng bị chê và phải sửa. Đọc hết
 | "nhân vật cứ bị nhiễu hình ảnh do lông của len" | Sợi len không được mảnh hơn ~1.5 điểm ảnh (xa thì to ra và nhạt đi), chải cùng hướng, mặt trước lờ mờ, chỉ viền dáng mới bông; không cho đầu rung ngẫu nhiên theo từng nhịp | `fuzz()` và `rimmed()` trong `engine/felt.js` |
 | (cùng lời góp ý, tự soi thấy thêm) viền đầu lấm tấm chấm sẫm | Da mặt (`soft`) không mọc sợi: lông ngắn 1–2 điểm ảnh chỉ thành hạt; giữ vân len là đủ | `felt()` trong `engine/felt.js` |
 | (tự soi thấy) hàng đốm trắng nhấp nháy trên bậc thềm | Điểm sáng vô hạn phải chặn ngay ở vật liệu, không để tới bước xóa phông; soi phim thành phẩm ở **cỡ thật, nhiều khung liền nhau**, bảng ảnh thu nhỏ không thấy được | `rimmed()` trong `engine/felt.js`, `cmp` trong `engine/post.js` |
+| "video bị giật giật" | Nhân vật và máy quay cùng đổi ở **mọi khung**, 30 hình/giây; không chốt dáng 12 lần/giây trong khi máy trượt đều. Động tác, hướng nhìn, thế cầm đồ luôn chuyển dần từ cái trước sang cái sau, không nhảy trong một khung | `tools/muot.sh` (tự chạy trước khi dựng, còn nhảy cóc thì không dựng) |
+| (cùng lời góp ý) cả khung hình nhảy ở chỗ nối giữa hai máy dựng | Mọi thứ trong khung chỉ được tính từ thời điểm `t`, không từ khung đã vẽ trước đó; giá trị nhớ lại (cache) không được phụ thuộc `t` | `tools/muot.sh` trước khi dựng, `mux.py` đếm lại trên phim thành phẩm |
 
 Bước 7 của skill (`tools/soi.sh` + `duyet.md`) bắt soi từng cảnh theo các cột này trước khi dựng.
 

@@ -5,6 +5,7 @@ import { makeProp } from './props.js';
 import { makeSet } from './sets.js';
 import { pose, ACTIONS, HOLD } from './actions.js';
 
+const FREE = ['cradle', 'hug', 'pray', 'bow', 'hold', 'drink', 'eat', 'chop', 'dig', 'reach', 'cheer', 'wave', 'sweep', 'play', 'read', 'give', 'stir', 'point-up', 'point'];   // động tác tự lo tay, không cần thế cầm đồ
 const DEG = PI / 180, clamp = (x, a, b) => Math.min(b, Math.max(a, x)), sm = x => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); }, wrap = a => Math.atan2(Math.sin(a), Math.cos(a));
 const SPEED = { walk: .75, run: 1.7, sneak: .4, fly: 1.1, swim: .8 }, INSIDE = ['room', 'stable', 'cave', 'stone-home'];
 const ONE = ['lantern', 'paper-lantern', 'stick', 'crook', 'broom', 'axe', 'sword', 'wand', 'fishing-rod', 'flower', 'candle', 'balloon', 'umbrella', 'kite', 'bucket', 'basket', 'letter', 'apple', 'carrot', 'bell', 'fish', 'jar', 'coins'];
@@ -52,26 +53,27 @@ export function build(sc, film, scene, tl, aspect) {
   const aim = (v, t, p, A) => { const q = lookPt(v, t, p); if (!q) return [0, 0, 0, 0]; const dx = q.x - p.x, dz = q.z - p.z, a = wrap(Math.atan2(dx, dz) - p.yaw), e = Math.atan2(q.y - (p.y + (p.H ?? A.H) * .72), Math.hypot(dx, dz)); const lim = film.cast[A.a?.who]?.veil ? .46 : .54; return [clamp(a * .8, -lim, lim), clamp(-e * .8, -.5, .26), clamp(a * 1.6, -1, 1), clamp(e * 2, -1, 1)]; };
   const speaker = t => tl.lines.find(l => t > l.t0 - .1 && t < l.t1 + .25 && acts[l.who]);
 
-  function perform(t) { // t làm tròn 12 hình/giây (stop-motion)
+  const loud = (E, x) => { let a = 0, n = 0; for (let j = Math.floor(x) - 1; j <= Math.floor(x) + 2; j++) { const w = Math.max(0, 1.6 - Math.abs(j - x)); a += w * (E[j] ?? 0); n += w; } return a / n; };   // độ to của giọng, làm mượt để miệng không rung
+  function perform(t) { // t liên tục, không làm tròn: làm tròn thì nhân vật giật so với máy quay
     const sp = speaker(t);
     for (const w in acts) {
       const A = acts[w], P = pose(), p = place[w](t), k = A.k + 1, i = cur(A.K, t), a = A.K[i], prev = A.K[i - 1], blend = sm((t - a.t) / .35), mv = A.where(t).mv, moving = mv && mv.done === undefined, fade = moving ? sm((t - mv.s.t0) / .25) * sm((mv.s.t1 - t) / .25) : 0;
-      const line = A.L.find(l => t >= l.t0 && t < l.t1), talk = line ? line.env[Math.floor((t - line.t0) * 24)] ?? 0 : 0;
-      if (prev && blend < 1) ACTIONS[prev.do]?.(P, t, (1 - blend) * (1 - fade)); ACTIONS[a.do]?.(P, t - a.t * (a.t > 0), blend * (1 - fade * .8));
+      const line = A.L.find(l => t >= l.t0 && t < l.t1), talk = line ? loud(line.env, (t - line.t0) * 24) : 0;
+      if (prev && blend < 1) ACTIONS[prev.do]?.(P, t - prev.t * (prev.t > 0), (1 - blend) * (1 - fade)); ACTIONS[a.do]?.(P, t - a.t * (a.t > 0), blend * (1 - fade * .8));
       if (line && ['idle', 'look-left', 'look-right'].includes(a.do)) ACTIONS.talk(P, t + k, sm((t - line.t0) / .3) * sm((line.t1 - t) / .3) * (1 - fade * .7));
       if (moving) { const g = mv.s.gait, stride = (g == 'run' ? 1.15 : .72) * A.h; if (g == 'fly') ACTIONS.fly(P, t, fade); else if (g == 'swim') ACTIONS.swim(P, t, fade); else { P.walk = fade * (g == 'run' ? 1.5 : g == 'sneak' ? .7 : 1); P.phase = mv.d / stride; if (g == 'sneak') ACTIONS.sneak(P, t, fade); if (g == 'run') { P.lean += .17 * fade; P.y += Math.abs(Math.sin(P.phase * 2 * PI)) * .07 * fade; } const s = Math.sin(P.phase * 2 * PI) * .5 * P.walk; P.arm[0][0] += s; P.arm[1][0] -= s; } }
       if (A.ride && A.ride.where(t).mv?.done === undefined && A.ride.where(t).mv) P.y += Math.abs(Math.sin(A.ride.where(t).mv.d / .72 * 2 * PI)) * .05; if (A.ride) { P.sit = 1; P.arm[0] = [.9, .1, 0]; P.arm[1] = [.9, .1, 0]; }
-      const hi = cur(A.H0, t); A.H0.forEach((h, j) => { if (h.h) h.h.g.visible = j == hi; }); const h = A.H0[hi].h; if (h && !['cradle', 'hug', 'pray', 'bow', 'hold', 'drink', 'eat', 'chop', 'dig', 'reach', 'cheer', 'wave', 'sweep', 'play', 'read', 'give', 'stir', 'point-up', 'point'].includes(a.do)) HOLD[h.two ? 'two' : h.up ? 'up' : 'one'](P, t, 1);
+      const hi = cur(A.H0, t); A.H0.forEach((h, j) => { if (h.h) h.h.g.visible = j == hi; }); const h = A.H0[hi].h; if (h) { const need = d => d && FREE.includes(d) ? 0 : 1, n1 = need(a.do), n0 = prev ? need(prev.do) : n1, w = n0 + (n1 - n0) * blend; if (w > 0) HOLD[h.two ? 'two' : h.up ? 'up' : 'one'](P, t, w); }
       // hướng thân, hướng đầu
       const fi = cur(A.F, t), fa = faceAt(A, A.F[fi].v, t, p); let yaw = fi > 0 ? (() => { const b = faceAt(A, A.F[fi - 1].v, t, p); return b + wrap(fa - b) * (A.F[fi].snap ? 1 : sm((t - A.F[fi].t) / .45)); })() : fa;
       if (mv && mv.s.D > .05) { const d = Math.atan2(mv.s.b.x - mv.s.a.x, mv.s.b.z - mv.s.a.z), u = moving ? sm((t - mv.s.t0) / .4) : 1 - sm(mv.done / .5), last = cur(A.F, t) > 0 && A.F[fi].t > mv.s.t0; yaw = yaw + wrap(d - yaw) * (last && moving ? 0 : u); }
       if (yaw > .3 && !(h && !h.two) && ['point', 'reach', 'wave', 'knock', 'point-up'].includes(a.do)) P.arm.reverse();   // dùng tay phía máy quay
       const si0 = shotAt(t), main = [scene.shots[si0].camera?.on ?? 'all'].flat().some(x => x == 'all' || String(x).split('.')[0] == w), free = A.r.kind == 'doll' && !moving && P.close < .5 && !A.LK[cur(A.LK, t)].v && ['idle', 'pray', 'hold', 'hand-heart'].includes(a.do);
-      if (free && !main && !sp) { const n = Math.floor((t + k * 1.9) / 3.4), v = hash(n * 3 + k * 11); P.look += (v < .35 ? -.32 : v > .65 ? .32 : 0) * sm(((t + k * 1.9) % 3.4) / .5); P.tilt += Math.sin(t * .8 + k * 2.1) * .022; }   // người phụ không đứng đờ: đảo mắt nhìn quanh, đổi chân
+      if (free && !main && !sp) { const n = Math.floor((t + k * 1.9) / 3.4), side = m => { const v = hash(m * 3 + k * 11); return v < .35 ? -.32 : v > .65 ? .32 : 0; }, u = sm(((t + k * 1.9) % 3.4) / .5); P.look += side(n - 1) * (1 - u) + side(n) * u; P.tilt += Math.sin(t * .8 + k * 2.1) * .022; }   // người phụ không đứng đờ: đảo mắt nhìn quanh, đổi chân
       if (free && sp && sp.who != w) P.nod += Math.pow(Math.max(0, Math.sin(t * 1.6 + k * 2.3)), 10) * .1;   // đang nghe thì thỉnh thoảng gật
       if (sp && (!scene.vo || free) && sp.who != w && P.close < .5 && !moving) { const q = place[sp.who](t), d = clamp(wrap(Math.atan2(q.x - p.x, q.z - p.z) - yaw), -.5, .5), u = sm((t - sp.t0 + .1 - (scene.vo ? hash(k * 7) * .5 : 0)) / .4) * sm((sp.t1 + .25 - t) / .3); P.look += d * u; P.nod += clamp((p.y + A.H - q.y - q.H) * .16, -.3, .3) * u; }
       const li = cur(A.LK, t), py = { ...p, yaw }, l1 = aim(A.LK[li].v, t, py, A), l0 = li ? aim(A.LK[li - 1].v, t, py, A) : l1, lk = sm((t - A.LK[li].t) / .4), le = sm((t - A.LK[li].t) / .16), mx = (i, k) => l0[i] + (l1[i] - l0[i]) * k; P.look += mx(0, lk); P.nod += mx(1, lk);   // mắt đi trước, đầu theo sau
-      const dn = Math.floor((t + k * .7) / 1.15), idle = !A.LK[li].v; A.r.gaze(mx(2, le) + (hash(dn * 7 + k) - .5) * (idle ? .9 : .3), mx(3, le) + (hash(dn * 13 + k) - .5) * (idle ? .5 : .2));
+      const dn = Math.floor((t + k * .7) / 1.15), idle = !A.LK[li].v; const du = sm(((t + k * .7) % 1.15) / .1), dart = m => hash((dn - 1) * m + k) * (1 - du) + hash(dn * m + k) * du - .5; A.r.gaze(mx(2, le) + dart(7) * (idle ? .9 : .3), mx(3, le) + dart(13) * (idle ? .5 : .2));   // liếc trong 0,1 giây, không nhảy tức thì
       const R = A.r.root; R.rotation.set(0, yaw, 0); R.position.set(p.x + P.dx, p.y + P.y * A.h, p.z); if (P.roll) { if (A.r.kind == 'doll') { R.rotation.set(-PI / 2 * P.roll, yaw, 0, 'YXZ'); R.position.y += .36 * A.h * P.roll; } else R.position.y -= 0; }
       const mi = cur(A.M, t); A.r.mood(A.M[mi].v, A.M[mi - 1]?.v, sm((t - A.M[mi].t) / .3)); if (A.r.kind != 'doll') P.y -= .3 * P.floor + .26 * P.kneel; else if (P.floor || P.kneel) R.position.y = p.y + P.y * A.h; if (h?.two) P.elbow = P.elbow.map(e => e * .3); A.r.face(t, talk, P.close, k, P.nod + P.lean); A.r.apply(P, t, k); if (h && !h.two && A.r.kind == 'doll') { const H = A.r.arms[0]; H.userData.hand.quaternion.copy(H.quaternion).invert(); }
     }
@@ -86,9 +88,9 @@ export function build(sc, film, scene, tl, aspect) {
     B.z = B.z / B.n * .5 + B.zn * .5; B.y /= B.n; const top = B.H, base = B.y, H = Math.max(.45, top - base), hs = H / 2, multi = B.x1 - B.x0 > 1;
     const fov = c.fov ?? (size == 'epic' || size == 'wide' ? 40 : size == 'extreme' || size == 'close' ? 26 : 32), tan = Math.tan(fov * DEG / 2), hv = Z[0] * (size == 'epic' || size == 'wide' ? Math.max(.85, hs) : hs), wv = B.x1 - B.x0 + Z[1] * Math.max(.6, hs), port = aspect < 1;
     let D = Math.max(hv / 2 / tan * (port ? 1.05 : .9), wv / 2 / (tan * aspect)); D *= c.dist ?? 1;
-    const k = move == 'push' ? 1.1 - e * .2 : move == 'pull' ? .9 + e * .24 : 1, zoom = move == 'zoom-in' ? 1 - e * .3 : 1; D *= k;
-    let az = (c.side ?? [8, -10, 14, -6][(i + (scene.seed ?? 0)) % 4]) * DEG + (c.side === undefined && on.length == 1 && acts[String(on[0]).split('.')[0]] && tight ? clamp(yawOf(acts[String(on[0]).split('.')[0]], s.t0 + .6) * .6, -.6, .6) : 0), el = (ANGLES[c.angle ?? 'eye'] + (c.tilt ?? 0)) * DEG; if (move == 'orbit-left') az += (.5 - e) * -26 * DEG; if (move == 'orbit-right') az += (.5 - e) * 26 * DEG; if (move == 'rise') el += (e - .35) * 20 * DEG; if (move == 'fall') el += (.6 - e) * 20 * DEG;
-    const F = fit(i, c, on, B, az, D, tan); D *= F.f;
+    const D0 = D, k = move == 'push' ? 1.1 - e * .2 : move == 'pull' ? .9 + e * .24 : 1, zoom = move == 'zoom-in' ? 1 - e * .3 : 1; D *= k;
+    let az = (c.side ?? [8, -10, 14, -6][(i + (scene.seed ?? 0)) % 4]) * DEG + (c.side === undefined && on.length == 1 && acts[String(on[0]).split('.')[0]] && tight ? clamp(yawOf(acts[String(on[0]).split('.')[0]], s.t0 + .6) * .6, -.6, .6) : 0), el = (ANGLES[c.angle ?? 'eye'] + (c.tilt ?? 0)) * DEG; const az0 = az; if (move == 'orbit-left') az += (.5 - e) * -26 * DEG; if (move == 'orbit-right') az += (.5 - e) * 26 * DEG; if (move == 'rise') el += (e - .35) * 20 * DEG; if (move == 'fall') el += (.6 - e) * 20 * DEG;
+    const F = fit(i, c, on, B, az0, D0, tan);   // chỉ đưa số KHÔNG đổi theo t: kết quả được nhớ cho cả cú máy, mỗi máy dựng bắt đầu ở một khung khác nhau, theo t thì hình nhảy ở chỗ nối D *= F.f;
     let lx = (B.x0 + B.x1) / 2 + F.dx, ly = base + H * (hv / hs < 2.6 ? Z[2] : Z[2]), lz = B.z; if (port) ly -= hv * .055; if (c.angle == 'low' && tight) ly += hv * .1; if (multi && size != 'extreme') ly = Math.min(ly, base + H * .62); if (port && !tight) { const vis = 2 * D * tan, foot = size == 'epic' ? .2 : .215, hi = (H + .12) / vis; ly = (B.lo ?? base) + vis * (.5 - Math.min(foot, Math.max(.06, .9 - hi))); if (c.angle == 'high') ly = Math.min(ly, base + H * .62); if (c.angle == 'top') ly = base + H * .4; }   // chân nhân vật ở 1/5 dưới khung: bớt mặt đất trống
     lx += (c.shift?.[0] ?? 0); ly += (c.shift?.[1] ?? 0);
     if (c.angle == 'over' && c.over) { const o = place[c.over](t), d = clamp(Math.atan2(o.x - lx, o.z - lz), -52 * DEG, 52 * DEG), L = Math.hypot(o.x - lx, o.z - lz); az = d + (d > 0 ? -.17 : .17); D = Math.max(D, L + 1.7); }
@@ -122,11 +124,18 @@ export function build(sc, film, scene, tl, aspect) {
       g.rotation.y = sd; sc.add(g); FG.push({ g, i }); } });
   // kiểm tra máy quay: vật che mặt, chủ thể ra khỏi khung
   function check(i, cam) {
-    const s = tl.shots[i], out = [], ray = new THREE.Raycaster(); for (const q of [.15, .85]) { const t = s.t0 + (s.t1 - s.t0) * q; perform(Math.floor(t * 12) / 12); const C = camera(i, t); cam.position.copy(C.p); cam.fov = C.fov; cam.lookAt(C.l); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); sc.updateMatrixWorld(true);
+    const s = tl.shots[i], out = [], ray = new THREE.Raycaster(); for (const q of [.15, .85]) { const t = s.t0 + (s.t1 - s.t0) * q; perform(t); const C = camera(i, t); cam.position.copy(C.p); cam.fov = C.fov; cam.lookAt(C.l); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); sc.updateMatrixWorld(true);
       // thú xuyên vào đầu người: đỉnh lưới của đầu thú nằm trong khối đầu búp bê; hoặc hai đầu dính nhau trên hình
       for (const b of list) { const B = acts[b.who]; if (!B || B.r.kind == 'doll' || !B.r.head) continue; for (const a of list) { const A = acts[a.who]; if (!A || A === B || A.r.kind != 'doll') continue; const h = new THREE.Vector3(), v = new THREE.Vector3(); A.r.head.getWorldPosition(h); h.y += .4 * A.h; let k = 0; B.r.head.traverse(m => { if (!m.isMesh || m.isInstancedMesh || !m.visible) return; const P = m.geometry.attributes.position; for (let j = 0; j < P.count; j += 5) if (v.fromBufferAttribute(P, j).applyMatrix4(m.matrixWorld).distanceTo(h) < .46 * A.h) k++; }); if (k > 3) out.push(`${b.who} xuyên vào đầu ${a.who}`); } }
       let on = scene.shots[i].camera?.on ?? 'all'; if (on == 'all') on = list.map(a => a.who); for (const w of [on].flat()) { const A = acts[w]; if (!A) continue; const h = new THREE.Vector3(); A.r.head.getWorldPosition(h); if (A.r.kind == 'doll') h.y += .4 * A.h * (Math.abs(A.r.root.rotation.x) > .5 ? 0 : 1); const n = h.clone().project(cam); if (Math.abs(n.x) > .93 || Math.abs(n.y) > .97) out.push(`${w} ra ngoài khung hình`);
         ray.set(C.p, h.clone().sub(C.p).normalize()); ray.far = C.p.distanceTo(h) - .75 * A.h; const obs = []; sc.traverse(m => { if (m.isMesh && m.visible && !m.isInstancedMesh && m.material.isMeshStandardMaterial) { let p = m, mine = false; while (p) { if (p === A.r.root) mine = true; if (p.visible === false) mine = true; p = p.parent; } if (!mine) obs.push(m); } }); if (ray.far > .1 && ray.intersectObjects(obs, false).length) out.push(`${w} bị che mặt`); } } return [...new Set(out)];
   }
-  return { perform, camera, shotAt, check, cont: S.cont };
+  // dò chỗ nhảy cóc: đầu, tay mỗi nhân vật và máy quay phải đi trơn giữa hai khung liền nhau (chỗ cắt cú máy thì được nhảy)
+  function smooth(fps) {
+    const N = Math.floor(tl.dur * fps), H = {}, out = [], v = new THREE.Vector3(), put = (n, k) => { (H[n] ??= [])[k] = v.clone(); };
+    for (let k = 0; k < N; k++) { const t = k / fps; perform(t); sc.updateMatrixWorld(true); for (const w in acts) { const r = acts[w].r; r.head.getWorldPosition(v); put(w + ' đầu', k); r.head.localToWorld(v.set(0, .3, .5)); put(w + ' mặt', k); r.arms.forEach((a, i) => { a.userData.hand?.getWorldPosition(v); a.userData.hand && put(w + ' tay ' + (i + 1), k); }); } fits.clear(); const C = camera(shotAt(t), t); v.copy(C.p); put('máy quay', k); v.copy(C.l); put('điểm ngắm', k); }
+    for (const n in H) { const P = H[n]; for (let k = 1; k < N - 2; k++) { if (new Set([-1, 0, 1, 2].map(j => shotAt((k + j) / fps))).size > 1) continue; const d = P[k + 1].distanceTo(P[k]), q = Math.max(P[k].distanceTo(P[k - 1]), P[k + 2].distanceTo(P[k + 1])); if (d > .03 && d > q * 2) out.push(`${n} nhảy ${d.toFixed(2)} ở giây ${(k / fps).toFixed(2)} (cú máy ${shotAt(k / fps) + 1})`); } }
+    return out;
+  }
+  return { perform, camera, shotAt, check, smooth, cont: S.cont };
 }
