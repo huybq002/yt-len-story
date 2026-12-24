@@ -1,0 +1,36 @@
+# Dựng hình song song trên nhiều máy GitHub. Tự chạy khi .github/dung-phim.json đổi (tools/dung-github.sh ghi tệp này).
+# Kết quả: phần hình (chưa có tiếng) ở nhánh "dung-phim", mỗi lần dựng ghi đè lần trước; tools/lay-github.sh tải về và ghép tiếng.
+name: Dựng phim
+on:
+  push: { branches: [main], paths: [.github/dung-phim.json] }
+  workflow_dispatch:
+concurrency: { group: dung-phim, cancel-in-progress: true }
+permissions: { contents: read }
+jobs:
+  khung:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: { phan: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --silent && npm i --no-save --silent playwright@1.63.0 && npx playwright install --with-deps --only-shell chromium
+      - name: Dựng khung hình
+        env: { PHAN: '${{ matrix.phan }}/16' }
+        run: bash tools/khung-github.sh
+      - uses: actions/upload-artifact@v4
+        with: { name: 'khung-${{ matrix.phan }}', path: khung.tar, compression-level: 0, retention-days: 1, overwrite: true, if-no-files-found: error }
+  ghep:
+    needs: khung
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with: { path: khung, pattern: khung-* }
+      - run: bash tools/ghep-github.sh

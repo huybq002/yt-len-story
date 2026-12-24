@@ -160,7 +160,7 @@ export function doll(o = {}) {
     },
     // P = tư thế do actions.js tính
     apply(P, t, k) {
-      arms.forEach((a, i) => { const e = Math.min(1, Math.max(0, P.elbow[i])); a.userData.elbow(e); a.rotation.set(-P.arm[i][0] + bentBy(e), P.arm[i][2] ?? 0, (i ? 1 : -1) * P.arm[i][1]); });   // gập khuỷu thì vai bớt giơ, bàn tay vẫn tới đúng chỗ
+      arms.forEach((a, i) => { const e = Math.min(1, Math.max(0, P.elbow[i])); a.userData.elbow(e); a.rotation.set(-P.arm[i][0], P.arm[i][2] ?? 0, (i ? 1 : -1) * P.arm[i][1]); a.rotateX(bentBy(e)); });   // xoay quanh trục của chính cánh tay: bàn tay nằm đúng hướng như khi tay duỗi (chắp tay vẫn chạm nhau)
       const f = Math.floor(t * 12 + .01), w = P.walk, p = P.phase * 2 * PI;
       feet.forEach((q, i) => { const a = p + i * PI; q.position.set((i ? 1 : -1) * .19 * bw, .08 + Math.max(0, Math.cos(a)) * .05 * w + (P.sit ? .02 : 0), .1 * bw + Math.sin(a) * .13 * bw * w + P.sit * .36 + P.floor * .4 - P.kneel * .34); q.rotation.x = -P.sit * .9 + P.air * .6; });
       const drop = (KNEEL.drop * P.kneel + FLOOR.drop * P.floor) * bh; posed?.forEach(m => { m.morphTargetInfluences[0] = P.kneel; m.morphTargetInfluences[1] = P.floor; }); torso.position.y = drop; legs.forEach(l => l.visible = P.kneel + P.floor < .5);
@@ -189,7 +189,7 @@ function poseMorphs(torso) {
 }
 
 // khuỷu tay: ống áo uốn mềm quanh một điểm giữa cánh tay (không có khớp, không có đường nối), bàn tay đi theo
-const BEND = 1.7, ELY = -.21;
+const BEND = 1.25, ELY = -.21;
 function bendAt(v, w) { const f = -BEND * w, y = v.y - ELY, c = Math.cos(f), s = Math.sin(f); return new THREE.Vector3(v.x, ELY + y * c - v.z * s, y * s + v.z * c); }
 // gập khuỷu làm bàn tay đưa ra trước thêm một góc: vai phải bớt đúng góc đó để bàn tay vẫn nằm trên hướng cũ
 const bentBy = e => { const h = bendAt(new THREE.Vector3(0, -.475, 0), 1), z = h.z * e, y = -.475 + (h.y + .475) * e; return Math.atan2(z, -y); };

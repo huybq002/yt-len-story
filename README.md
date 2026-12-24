@@ -33,6 +33,10 @@ bash tools/setup.sh                 # cài đồ, chạy 1 lần
 python3 tools/buoc.py <tên>         # đang ở bước nào, làm gì tiếp
 bash tools/soi.sh <tên>             # mỗi cú máy 3 ảnh để duyệt, ghi vào phim/<tên>/duyet.md
 bash tools/dung-phim.sh <tên>       # phim 1080p; thêm 540 để ra bản nháp nhanh
+
+# hoặc nhanh hơn nhiều: 16 máy GitHub cùng dựng hình (miễn phí với repo công khai)
+bash tools/dung-github.sh <tên>     # đẩy lên, GitHub Actions tự chạy
+bash tools/lay-github.sh <tên>      # Actions xong thì tải hình về, ghép tiếng thành MP4
 ```
 
 Đổi một câu kể hay một góc máy trong `phim.json` thì chỉ những cảnh bị ảnh hưởng được dựng lại. Cú pháp: [docs/ngon-ngu-phim.md](docs/ngon-ngu-phim.md).
