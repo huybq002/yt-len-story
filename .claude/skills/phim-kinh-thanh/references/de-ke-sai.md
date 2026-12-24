@@ -20,6 +20,7 @@ Các dòng "dễ kể sai" đã đối chiếu với World English Bible (bible-
 | Người con trở về | Lu-ca 15:11-32 | village, countryside | người cha chạy ra |
 | Bão yên trên biển hồ | Mác 4:35-41 | sea (time `storm`) | biển lặng đột ngột |
 | Năm cái bánh hai con cá | Gio-an 6:1-15 và ba sách kia | meadow, hill | cậu bé đưa giỏ |
+| Dâng Chúa Giê-su trong Đền Thờ | Lu-ca 2:21-40 | temple, desert, room, village | đôi chim (`hold:"doves"`), ẵm con (`hold:"baby"`); ông già cận mặt đừng trùm khăn; mẫu: `phim/dang-chua` |
 | Phục sinh | Mát-thêu 28; Mác 16; Lu-ca 24; Gio-an 20 | garden, cave | mộ trống lúc rạng sáng |
 
 ## Dễ kể sai
