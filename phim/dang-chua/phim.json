@@ -1267,7 +1267,7 @@
      "act": [
       {
        "who": "simeon",
-       "do": "reach",
+       "do": "give",
        "at": 0.2
       },
       {
