@@ -63,6 +63,7 @@ Quy trình không dựa vào model mạnh: hình, giọng, nhạc do máy dựng
 - `phim/nguoi-sa-ma-ri`: người Sa-ma-ri nhân lành theo Lu-ca 10:25-37.
 - `phim/gia-keu`: Gia-kêu trèo cây theo Lu-ca 19:1-10, kể cùng Nhóm Mười Hai.
 - `phim/con-chien-lac`: dụ ngôn con chiên lạc theo Lu-ca 15:1-7.
+- `phim/dang-chua`: Đức Mẹ dâng Chúa Giê-su trong Đền Thờ theo Lu-ca 2:21-40.
 
 ## Lệnh tắt
 
