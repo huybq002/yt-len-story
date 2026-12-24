@@ -1,0 +1,19 @@
+# Ghép lại hình từ khung đã dựng (khi chỉ bước ghép lỗi), không vẽ lại khung. Tự chạy khi .github/ghep-lai.json đổi: {"lan": "<số của lần chạy Dựng phim>"}
+# Khung chỉ được GitHub giữ 1 ngày. tools/ghep-lai.sh <số lần chạy> ghi tệp này.
+name: Ghép lại
+on:
+  push: { branches: [main], paths: [.github/ghep-lai.json] }
+concurrency: { group: dung-phim, cancel-in-progress: true }
+permissions: { contents: write, actions: read }
+jobs:
+  ghep:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - id: lan
+        run: echo "so=$(python3 -c "import json;print(int(json.load(open('.github/ghep-lai.json'))['lan']))")" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with: { path: khung, pattern: khung-*, run-id: '${{ steps.lan.outputs.so }}', github-token: '${{ github.token }}' }
+      - run: bash tools/ghep-github.sh
