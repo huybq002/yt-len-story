@@ -40,6 +40,8 @@ M = {
 KB = '''# <Tên phim>
 
 **Một câu:** <ai> muốn <gì> nhưng <vướng gì>, cuối cùng <thay đổi thế nào>.
+**Câu mở phim:** <cho thấy điều người ấy chờ, muốn hay sợ; chưa trả lời>
+**Sợi chỉ xuyên suốt:** <hình ảnh hay ý trở lại ở đầu, giữa, cuối>
 **Thông điệp:** <một câu, nói ra tối đa một lần ở cuối>
 **Độ dài:** <giây> → <số từ = giây × 2,2>
 
@@ -49,8 +51,8 @@ KB = '''# <Tên phim>
 
 ## Nơi chốn
 Mỗi nơi trong truyện một khung cảnh cố định. Quay lại nơi cũ thì dùng đúng `set` + `seed` cũ và khai vào khóa `noi`.
-| nơi | set | seed, màu | các cảnh ở đó |
-|---|---|---|---|
+| nơi (theo đường đi của chuyện) | set | seed, màu, giờ | một điều thấy, nghe hay chạm được ở đây | các cảnh ở đó |
+|---|---|---|---|---|
 
 ## Nhịp phim
 | phần | tỉ lệ | cảnh nào | khán giả cảm thấy gì |
@@ -62,8 +64,8 @@ Mỗi nơi trong truyện một khung cảnh cố định. Quay lại nơi cũ t
 | Kết dư vị | 85–100% | | ấm lòng |
 
 ## Phân cảnh
-| cảnh | công thức (`tools/mau.py`) | chuyện xảy ra | lời kể và lời thoại, `/` là chỗ cắt hình | nét mặt đổi từ → sang | tiếng |
-|---|---|---|---|---|---|
+| cảnh | công thức (`tools/mau.py`) | nối với cảnh trước: nhưng / vì thế / đúng lúc ấy | chuyện xảy ra | lời kể và lời thoại, `/` là chỗ cắt hình | nét mặt đổi từ → sang | tiếng |
+|---|---|---|---|---|---|---|
 '''
 def gon(s):
     f = lambda x: json.dumps(x, ensure_ascii=False); o = ['{'] + [f'  {f(k)}: {f(v)},' for k, v in s.items() if k not in ('actors', 'props', 'shots')]

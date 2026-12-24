@@ -8,6 +8,6 @@ description: Lệnh tắt. Người dùng chỉ gõ "kinh-thánh", "kinh-thanh" 
 Làm trọn một phim truyện Kinh Thánh, không hỏi lại những gì tự quyết được.
 
 1. **Chọn truyện.** Người dùng gõ kèm tên (`kinh-thánh Giô-na`) thì làm truyện đó. Không kèm thì xem `ls phim/` và `git log`, chọn một truyện chưa làm, hợp bộ dựng hình (gợi ý trong `../phim-kinh-thanh/references/de-ke-sai.md`). Báo một câu đã chọn truyện nào rồi làm luôn.
-2. **Làm phim** theo `../phim-kinh-thanh/SKILL.md` (đọc cả `../lam-phim/SKILL.md` và `docs/luat-tu-gop-y.md`): research vào `nguon.md` → kịch bản → `check.py` → `soi.sh` và xem hình thật → `duyet.md` → dựng 1080p → kiểm bản cuối.
+2. **Làm phim** theo `../phim-kinh-thanh/SKILL.md` (đọc cả `../lam-phim/SKILL.md` và `docs/luat-tu-gop-y.md`): research vào `nguon.md` → kịch bản (mục 8, 9 của `docs/cach-dao-dien.md`: kể chuyện, không đọc lại câu Kinh Thánh) → `check.py` → `soi.sh` và xem hình thật → `duyet.md` → dựng 1080p → kiểm bản cuối.
 3. **Gửi video** cho người dùng xem. Nói đoạn Kinh Thánh đã dùng, chi tiết đã bỏ hoặc thêm, và chỗ nào cần tai người nghe. Commit và push kịch bản lên `main`.
 4. **Chờ duyệt.** Bản đầu chưa làm tài liệu đăng. Khi người dùng nói OK: push MP4 và làm tài liệu theo `docs/dang-youtube.md`.

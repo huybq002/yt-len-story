@@ -12,15 +12,15 @@ Các dòng "dễ kể sai" đã đối chiếu với World English Bible (bible-
 | Tàu Nô-ê | Sáng thế 6–9 | countryside, sea, mountain | bồ câu ngậm lá ô-liu trở về |
 | Môi-se trong giỏ | Xuất hành 2:1-10 | river, room | công chúa mở giỏ, em bé khóc |
 | Đa-vít và Gô-li-át | 1 Sa-mu-ên 17 | hill, countryside | cậu bé nhặt đá, đứng trước bóng người khổng lồ |
-| Đa-ni-ên trong hang sư tử | Đa-ni-ên 6 | cave, room | sáng sớm, vua chạy đến gọi tên |
+| Đa-ni-ên trong hang sư tử | Đa-ni-ên 6 | cave, temple | sáng sớm, vua chạy đến gọi tên |
 | Giô-na | Giô-na 1–4 | sea, underwater, beach | im lặng trong bụng cá |
 | Giáng sinh | Lu-ca 1–2; Mát-thêu 1–2 | đã có `phim/giang-sinh` | máng cỏ |
-| Người Sa-ma-ri nhân lành | Lu-ca 10:25-37 | mountain (`bare`, `path`), room, doorway | người lạ dừng lại; mẫu: `phim/nguoi-sa-ma-ri` |
+| Người Sa-ma-ri nhân lành | Lu-ca 10:25-37 | mountain (`bare`, `path`), stone-home, doorway | người lạ dừng lại; mẫu: `phim/nguoi-sa-ma-ri` |
 | Con chiên lạc | Lu-ca 15:1-7 | hill, mountain (`bare:true`) | vác chiên trên vai (`hold:"lamb"`); mẫu: `phim/con-chien-lac` |
-| Người con trở về | Lu-ca 15:11-32 | village, countryside | người cha chạy ra |
+| Người con trở về | Lu-ca 15:11-32 | nazareth, stone-home, desert | người cha chạy ra |
 | Bão yên trên biển hồ | Mác 4:35-41 | sea (time `storm`) | biển lặng đột ngột |
 | Năm cái bánh hai con cá | Gio-an 6:1-15 và ba sách kia | meadow, hill | cậu bé đưa giỏ |
-| Dâng Chúa Giê-su trong Đền Thờ | Lu-ca 2:21-40 | temple, desert, room, village | đôi chim (`hold:"doves"`), ẵm con (`hold:"baby"`); ông già cận mặt đừng trùm khăn; mẫu: `phim/dang-chua` |
+| Dâng Chúa Giê-su trong Đền Thờ | Lu-ca 2:21-40 | stone-home, jerusalem, temple-gate, temple, desert, nazareth | đôi chim (`hold:"doves"`), ẵm con (`hold:"baby"`); ông già cận mặt đừng trùm khăn; mẫu: `phim/dang-chua` |
 | Phục sinh | Mát-thêu 28; Mác 16; Lu-ca 24; Gio-an 20 | garden, cave | mộ trống lúc rạng sáng |
 
 ## Dễ kể sai

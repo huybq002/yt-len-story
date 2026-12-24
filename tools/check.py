@@ -1,6 +1,6 @@
 """Kiểm tra phim.json trước khi dựng: python3 tools/check.py <phim>  (lỗi → thoát mã 1)"""
 import json, os, sys
-R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); sys.path.insert(0, R + '/tools'); import music, sfx, re, difflib, nguon, dao_dien
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); sys.path.insert(0, R + '/tools'); import music, sfx, re, difflib, nguon, dao_dien, bien_kich
 C = json.load(open(R + '/engine/catalog.json')); E = []; W = []; name = sys.argv[1]; F = json.load(open(f'{R}/phim/{name}/phim.json'))
 def has(v, L, at):
     if v not in L: g = difflib.get_close_matches(str(v), [str(x) for x in L], 3); E.append(f'{at}: "{v}" không hợp lệ' + (f' (gần đúng: {", ".join(g)})' if g else f'. Chọn: {", ".join(map(str, L))}' if len(L) < 30 else ''))
@@ -88,6 +88,7 @@ for chu in [F.get('title', ''), *[str(q.get('vo', '')) for q in F.get('scenes', 
     for a, b in TL.items():
         if re.search(a, chu): E.append(f'tên phải viết theo Công giáo: "{b}" (đang viết kiểu khác trong: {chu[:40]}…)')
 os.path.exists(f'{R}/phim/{name}/kich-ban.md') or E.append(f'thiếu phim/{name}/kich-ban.md: viết kịch bản trước (mẫu: python3 tools/mau.py kich-ban {name})')
+_n = f'{R}/phim/{name}/nguon.md'; W += bien_kich.kiem(F, open(_n).read() if os.path.exists(_n) else '')
 e, w0 = nguon.kiem(name, [s.get('id') for s in F['scenes']]); E += e; W += w0
 for w in F['cast']: w in used or W.append(f'nhân vật {w} không xuất hiện')
 n = sum(len(l['text'].split()) for s in F['scenes'] for h in s.get('shots', []) for l in h.get('say', [])) + sum(len(THE.sub(' ', s.get('vo', '')).replace('|', ' ').split()) for s in F['scenes'])

@@ -82,3 +82,24 @@ Một người kể (mặc định). Mỗi vai một giọng VieNeu riêng, hợ
 | "Thỏ cảm thấy rất sợ hãi và lo lắng." (hình đã cho thấy) | "Ngoài kia, có tiếng ai khóc." (điều hình chưa cho thấy) |
 | Bác Cú nói với Thỏ rằng đừng sợ. | "[cu] Đừng sợ, cháu à." |
 | "Bài học là chúng ta phải can đảm." | "Can đảm là vẫn bước đi, dù đang sợ." |
+| "Bấy giờ ở Giê-ru-sa-lem có một người tên là Si-mê-ôn." (đọc lại câu nguồn) | "Có một cụ già đang chờ một người chưa từng gặp." (người xem muốn biết: chờ ai?) |
+
+## 8. Từ nguồn thành chuyện
+
+Nguồn cho biết **điều gì xảy ra**. Kịch bản phải làm người xem **muốn biết chuyện gì xảy ra tiếp**. Viết theo thứ tự này:
+
+1. **Ai đang chờ, muốn hay sợ điều gì?** Chọn một người để người xem đi cùng (không nhất thiết là nhân vật nổi tiếng nhất), viết vào "Một câu". Câu đầu phim cho thấy điều đó mà chưa trả lời. Được đảo thứ tự kể để có câu mở hay, miễn không đổi sự việc; ghi chỗ đảo vào `nguon.md`.
+2. **Sợi chỉ xuyên suốt**: một hình ảnh hay một ý trở lại ở đầu, giữa, cuối (phim Dâng Chúa: chờ đợi → gặp → ánh sáng). Câu cuối phim gọi lại câu đầu.
+3. **Mỗi cảnh nối với cảnh trước bằng "nhưng", "vì thế" hoặc "đúng lúc ấy"**, không phải "và rồi". Cột *Nối với cảnh trước* trong `kich-ban.md` không điền được thì bỏ hay gộp cảnh đó.
+4. **Mỗi nơi mới một chi tiết giác quan** (tiếng rao, nắng, ánh đèn, bàn tay run), chọn thứ đang có trên hình. Chi tiết nguồn không nói thì ghi "thêm vào". Không thêm lời thoại, phép lạ hay ý nghĩa mà nguồn không có.
+5. **Khoảnh khắc lớn nhất thì im**: một ô `vo` trống, `dur` 1,8–2,2, `hush`.
+6. **Đọc thành tiếng**: câu dài câu ngắn xen nhau; không ba câu liền mở đầu giống nhau; bỏ tên gọi lặp lại khi hình đã rõ.
+
+`check.py` nhắc khi câu mở là câu giới thiệu, khi nhiều cảnh không có gì để thấy hay nghe, khi các cảnh rời nhau, khi không có chỗ im. Đó là lời nhắc, không phải điểm số: đừng nhét từ cho hết cảnh báo.
+
+## 9. Bối cảnh
+
+- Lập bảng nơi chốn **theo đường đi của câu chuyện** trước khi viết cảnh. Phim 100–175 giây nên có 5–8 nơi hoặc giờ khác nhau. Năm cảnh liền cùng nơi cùng giờ thì đổi: ra cổng, vào nhà, sang chiều, hay một `fx` khác.
+- Nơi mới: cú đầu `wide` hoặc `full` cho thấy đang ở đâu, rồi mới vào gần.
+- Nhà cửa, đồ đạc đúng **xứ và thời** của truyện. Thời Chúa Giê-su: `stone-home` (trong nhà), `nazareth` (làng trên đồi), `jerusalem` (phố, Đền Thờ ở xa), `temple-gate` (cổng, bậc bán nguyệt), `temple` (sân), `bethlehem`, `stable`, `desert`, `mountain` + `bare`. Không dùng `room` (rèm, cửa kính), `village` (mái ngói nhọn), `countryside` (làng quê Việt) cho truyện này.
+- Ánh sáng theo cảm xúc: `fx` `holy`, `solemn`, `warm`; đổi giờ (`dawn`, `sunset`, `night`) khi tâm trạng đổi.

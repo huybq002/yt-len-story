@@ -60,7 +60,7 @@ def track(F, scenes, total, sr):
     def put(a, s, g=1, pan=0): i = max(0, int(s * SR)); a = a[:max(0, N - i)]; fx[i:i + len(a), 0] += a * g * (1 - max(0, pan)); fx[i:i + len(a), 1] += a * g * (1 + min(0, pan))
     for s, t in zip(F['scenes'], scenes):
         for n in ambient(s): f, g = AMB[n]; put(f(t['dur']), t['start'], g)
-        soft = s['set'] not in ('village', 'room', 'cave', 'bethlehem', 'doorway')
+        soft = s['set'] not in ('village', 'room', 'cave', 'bethlehem', 'doorway', 'temple', 'temple-gate', 'jerusalem')
         for h, q in zip(s['shots'], t['shots']):
             for x in h.get('sfx', []): x = {'name': x} if isinstance(x, str) else x; f, g = ONE[x['name']]; put(f(), t['start'] + q['t0'] + x.get('at', 0) * (q['t1'] - q['t0']), g * x.get('gain', 1))
             for c in h.get('act', []):   # tiếng vải khi nhân vật cử động

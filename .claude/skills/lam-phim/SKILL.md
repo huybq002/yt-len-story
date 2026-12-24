@@ -20,7 +20,7 @@ Người dùng chỉ đưa ý tưởng: **tự quyết mọi thứ còn lại, k
 ## Các bước
 
 1. **Chuẩn bị và research.** `bash tools/setup.sh`. Đọc `docs/luat-tu-gop-y.md`, `docs/cach-dao-dien.md`, `docs/ngon-ngu-phim.md`. Rồi `python3 tools/nguon.py <slug> --mau` (slug không dấu, gạch nối), tra nguồn, điền theo "Luật research" đến khi `python3 tools/nguon.py <slug>` ĐẠT. **Chưa đạt thì chưa viết kịch bản.**
-2. **Kịch bản.** `python3 tools/mau.py kich-ban <slug>` tạo khung `kich-ban.md`; điền mọi bảng: nhân vật (mỗi người một dáng, một màu áo, một món nhận diện, một giọng), **nơi chốn** (mỗi nơi một khung cảnh cố định), nhịp phim, phân cảnh kèm công thức của từng cảnh. Đọc thầm lời kể một lượt: bỏ câu nào chỉ tả lại điều hình đã cho thấy.
+2. **Kịch bản.** `python3 tools/mau.py kich-ban <slug>` tạo khung `kich-ban.md`; điền mọi bảng: nhân vật (mỗi người một dáng, một màu áo, một món nhận diện, một giọng), **nơi chốn** (mỗi nơi một khung cảnh cố định), nhịp phim, phân cảnh kèm công thức của từng cảnh. Viết lời theo mục 8 "Từ nguồn thành chuyện" và chọn nơi theo mục 9 "Bối cảnh" trong `docs/cach-dao-dien.md`: một người đang chờ, muốn hay sợ ở câu đầu; mỗi cảnh nối cảnh trước; mỗi nơi một chi tiết giác quan. Đọc thầm lời kể một lượt: bỏ câu nào chỉ tả lại điều hình đã cho thấy.
 3. **`phim.json`.** Từng cảnh một, từ công thức đã chọn. Khai khóa `noi`. Quay lại điền cột Cảnh trong `nguon.md`: mỗi chi tiết ở cảnh nào, hay bỏ vì sao.
 4. **Kiểm tra máy**: `python3 tools/check.py <slug>` đến khi ĐẠT.
 5. **Tiếng**: `python3 tools/audio.py <slug>`. Độ dài lệch quá 10% so với kịch bản thì sửa lời, không sửa tốc độ đọc.

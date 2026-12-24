@@ -7,27 +7,31 @@
  "y-tuong": "Chúa giáng sinh theo Lu-ca 1–2 và Ma-thi-ơ 1–2, kể bằng búp bê len, một người kể chuyện",
  "title": "Đức Mẹ dâng Chúa Giê-su trong đền thánh",
  "noi": {
+  "nha-simeon": [
+   "loi-hua"
+  ],
+  "thanh": [
+   "si-me-on",
+   "vao-thanh"
+  ],
   "bethlehem": [
    "dat-ten"
   ],
   "duong": [
    "len-duong"
   ],
-  "den": [
-   "luat",
+  "cong-den": [
    "le-vat",
-   "si-me-on",
+   "an-na"
+  ],
+  "san-den": [
    "den-den",
    "bong",
    "loi-ca",
    "chuc-phuc",
    "guom",
-   "an-na",
    "an-na2",
    "an-na3"
-  ],
-  "nha-simeon": [
-   "loi-hua"
   ],
   "ve": [
    "ve"
@@ -138,15 +142,280 @@
  },
  "scenes": [
   {
-   "id": "dat-ten",
-   "set": "room",
-   "bare": true,
-   "wall": "#c3a27c",
-   "floor": "#9a7f62",
-   "curtain": "#8a5a4a",
-   "time": "sunset",
+   "id": "loi-hua",
+   "set": "stone-home",
+   "time": "night",
    "seed": 6,
-   "vo": "Tám ngày sau khi sinh ra, con trẻ được cắt bì | và được đặt tên là Giê-su, | đúng như tên sứ thần đã đặt trước khi Người được thụ thai.",
+   "vo": "Có một cụ già đang chờ một người chưa từng gặp. | Thánh Thần đã báo cho cụ biết: | cụ sẽ không chết trước khi được thấy Đấng Ki-tô. | Còn ngày nào, giờ nào, cụ chỉ lặng lẽ chờ.",
+   "actors": [
+    {
+     "who": "simeon",
+     "at": [
+      0,
+      0.1
+     ],
+     "face": 8,
+     "mood": "tired",
+     "look": "down"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": "simeon",
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "simeon",
+       "do": "look-up",
+       "mood": "tender",
+       "at": 0.45
+      }
+     ],
+     "sfx": [
+      {
+       "name": "wind-gust",
+       "at": 0.05,
+       "gain": 0.5
+      },
+      {
+       "name": "breath",
+       "at": 0.4,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "simeon",
+      "move": "push",
+      "side": 10
+     },
+     "act": [
+      {
+       "who": "simeon",
+       "do": "hand-heart",
+       "mood": "awe",
+       "at": 0.2
+      }
+     ],
+     "sfx": [
+      {
+       "name": "choir",
+       "at": 0.1,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "simeon",
+      "move": "push",
+      "side": -6
+     },
+     "act": [
+      {
+       "who": "simeon",
+       "look": "camera",
+       "mood": "tender",
+       "do": "idle"
+      },
+      {
+       "who": "simeon",
+       "mood": "happy",
+       "at": 0.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.3,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "simeon",
+      "move": "pull",
+      "side": -8,
+      "angle": "high"
+     },
+     "act": [
+      {
+       "who": "simeon",
+       "do": "pray",
+       "mood": "peaceful"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "wind-gust",
+       "at": 0.3,
+       "gain": 0.3
+      }
+     ],
+     "post": 0.4
+    }
+   ],
+   "props": [
+    {
+     "type": "light",
+     "at": [
+      0,
+      1.6
+     ],
+     "y": 1.7,
+     "i": 3,
+     "color": "#ffd9a0"
+    }
+   ],
+   "musicGain": 0.55,
+   "music": "bi-an",
+   "fx": "warm"
+  },
+  {
+   "id": "si-me-on",
+   "set": "jerusalem",
+   "seed": 33,
+   "time": "dawn",
+   "vo": "Cụ tên là Si-mê-ôn, sống ở Giê-ru-sa-lem, | một người công chính và sùng đạo, | nhưng lòng vẫn khắc khoải mong niềm an ủi cho dân Ít-ra-en.",
+   "actors": [
+    {
+     "who": "simeon",
+     "at": [
+      0,
+      -1.6
+     ],
+     "face": 4,
+     "mood": "calm"
+    },
+    {
+     "who": "dan1",
+     "at": [
+      -1.25,
+      -3.6
+     ],
+     "face": 30,
+     "mood": "calm"
+    },
+    {
+     "who": "dan2",
+     "at": [
+      1.35,
+      -4
+     ],
+     "face": -30,
+     "mood": "calm"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "wide",
+      "on": "simeon",
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "simeon",
+       "do": "walk",
+       "to": [
+        0,
+        0.9
+       ],
+       "in": 4
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.2,
+       "gain": 1
+      },
+      {
+       "name": "footstep",
+       "at": 0.6,
+       "gain": 1
+      },
+      {
+       "name": "rooster",
+       "at": 0.1,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "simeon",
+      "move": "push",
+      "side": 12
+     },
+     "act": [
+      {
+       "who": "simeon",
+       "place": [
+        0,
+        0.9
+       ],
+       "snap": true,
+       "mood": "tender",
+       "look": "camera"
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "simeon",
+      "move": "push",
+      "side": -8
+     },
+     "act": [
+      {
+       "who": "simeon",
+       "do": "look-up",
+       "mood": "calm"
+      },
+      {
+       "who": "simeon",
+       "mood": "tender",
+       "at": 0.4
+      }
+     ],
+     "sfx": [
+      {
+       "name": "chirp",
+       "at": 0.2,
+       "gain": 0.5
+      },
+      {
+       "name": "harp",
+       "at": 0.4,
+       "gain": 0.4
+      }
+     ],
+     "post": 0.3
+    }
+   ],
+   "musicGain": 0.7,
+   "music": "am-ap"
+  },
+  {
+   "id": "dat-ten",
+   "set": "stone-home",
+   "time": "day",
+   "seed": 14,
+   "wall": "#c9b08c",
+   "vo": "Trong lúc ấy, ở Bê-lem, một Hài Nhi vừa tròn tám ngày. | Con trẻ được cắt bì, và được đặt tên là Giê-su, | đúng cái tên sứ thần đã báo trước.",
    "actors": [
     {
      "who": "maria",
@@ -256,7 +525,7 @@
    "set": "desert",
    "time": "dawn",
    "seed": 23,
-   "vo": "Đến ngày thanh tẩy theo Luật Mô-sê, bốn mươi ngày sau khi sinh, | ông bà đem con lên Giê-ru-sa-lem | để dâng cho Chúa.",
+   "vo": "Rồi đến ngày thanh tẩy theo Luật Mô-sê. | Hai ông bà bồng con lên Giê-ru-sa-lem, | để dâng con cho Chúa.",
    "actors": [
     {
      "who": "maria",
@@ -428,59 +697,57 @@
    "music": "am-ap"
   },
   {
-   "id": "luat",
-   "set": "temple",
+   "id": "vao-thanh",
+   "set": "jerusalem",
+   "seed": 33,
    "time": "day",
-   "seed": 41,
-   "vo": "Vì Luật Chúa dạy: | mọi con trai đầu lòng phải được gọi là của thánh, | dành cho Chúa.",
+   "vo": "Phố xá đông người, rộn tiếng rao hàng. | Trên cao, Đền Thờ sáng rực dưới nắng. | Luật dạy rằng con trai đầu lòng phải dâng cho Chúa.",
    "actors": [
     {
      "who": "maria",
      "at": [
-      -0.55,
-      -2
+      -0.5,
+      -1.9
      ],
-     "face": 12,
+     "face": 6,
      "hold": "baby",
      "do": "cradle",
-     "mood": "tender",
+     "mood": "calm",
      "look": "down"
     },
     {
      "who": "giuse",
      "at": [
-      0.65,
-      -2.3
+      0.6,
+      -2.2
      ],
-     "face": -14,
+     "face": -6,
      "hold": "doves",
-     "mood": "calm",
-     "look": "maria"
+     "mood": "calm"
     },
     {
      "who": "dan1",
      "at": [
-      -1.6,
-      -3.6
+      -1.35,
+      -3.9
      ],
-     "face": 30,
+     "face": 40,
      "mood": "calm"
     },
     {
      "who": "dan2",
      "at": [
-      1.6,
-      -4
+      1.4,
+      -4.3
      ],
-     "face": -30,
-     "mood": "peaceful",
-     "do": "pray"
+     "face": -40,
+     "mood": "happy"
     },
     {
      "who": "dan3",
      "at": [
-      -1.2,
-      -4.6
+      -0.3,
+      -5.6
      ],
      "face": 10,
      "mood": "calm"
@@ -489,37 +756,12 @@
    "shots": [
     {
      "camera": {
-      "size": "wide",
-      "on": [
-       "maria",
-       "giuse"
-      ],
-      "move": "rise",
-      "side": 0,
-      "fg": false,
-      "angle": "low"
-     },
-     "sfx": [
-      {
-       "name": "big-bell",
-       "at": 0.1,
-       "gain": 0.4
-      },
-      {
-       "name": "harp",
-       "at": 0.4,
-       "gain": 0.5
-      }
-     ]
-    },
-    {
-     "camera": {
       "size": "full",
       "on": [
        "maria",
        "giuse"
       ],
-      "move": "push",
+      "move": "static",
       "side": 0,
       "fg": false
      },
@@ -528,19 +770,19 @@
        "who": "maria",
        "do": "walk",
        "to": [
-        -0.55,
-        -0.4
+        -0.5,
+        -0.2
        ],
-       "in": 3
+       "in": 4
       },
       {
        "who": "giuse",
        "do": "walk",
        "to": [
-        0.65,
-        -0.7
+        0.6,
+        -0.5
        ],
-       "in": 3
+       "in": 4
       }
      ],
      "sfx": [
@@ -558,7 +800,52 @@
     },
     {
      "camera": {
-      "size": "close",
+      "size": "wide",
+      "on": [
+       "maria",
+       "giuse"
+      ],
+      "move": "rise",
+      "side": 0,
+      "fg": false,
+      "angle": "low"
+     },
+     "act": [
+      {
+       "who": "maria",
+       "place": [
+        -0.5,
+        -0.2
+       ],
+       "snap": true
+      },
+      {
+       "who": "giuse",
+       "place": [
+        0.6,
+        -0.5
+       ],
+       "snap": true,
+       "do": "look-up",
+       "mood": "awe"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "big-bell",
+       "at": 0.1,
+       "gain": 0.5
+      },
+      {
+       "name": "harp",
+       "at": 0.4,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
       "on": "maria",
       "move": "push",
       "side": 10
@@ -566,12 +853,13 @@
      "act": [
       {
        "who": "maria",
-       "place": [
-        -0.55,
-        -0.4
-       ],
-       "snap": true,
-       "mood": "peaceful"
+       "mood": "tender",
+       "look": "down"
+      },
+      {
+       "who": "maria",
+       "mood": "peaceful",
+       "at": 0.5
       }
      ],
      "sfx": [
@@ -584,28 +872,18 @@
      "post": 0.3
     }
    ],
-   "props": [
-    {
-     "type": "light",
-     "at": [
-      0,
-      1.2
-     ],
-     "y": 2.2,
-     "i": 2,
-     "d": 7,
-     "color": "#ffe6b8"
-    }
+   "ambient": [
+    "town"
    ],
    "musicGain": 0.8,
    "music": "am-ap"
   },
   {
    "id": "le-vat",
-   "set": "temple",
+   "set": "temple-gate",
    "time": "day",
-   "seed": 41,
-   "vo": "Lễ vật thường là một con chiên. | Nhà nghèo thì được dâng một đôi chim gáy hoặc hai bồ câu non, | và đó là lễ vật của gia đình Người.",
+   "seed": 44,
+   "vo": "Lễ vật thường là một con chiên. Nhưng nhà nghèo | thì được dâng đôi chim gáy, hoặc hai bồ câu non. | Trong tay Thánh Giu-se, chỉ có một chiếc lồng nhỏ.",
    "actors": [
     {
      "who": "maria",
@@ -634,7 +912,7 @@
    "shots": [
     {
      "camera": {
-      "size": "full",
+      "size": "wide",
       "on": [
        "maria",
        "giuse"
@@ -646,31 +924,8 @@
      "sfx": [
       {
        "name": "chirp",
-       "at": 0.2,
-       "gain": 0.5
-      }
-     ]
-    },
-    {
-     "camera": {
-      "size": "medium",
-      "on": "giuse",
-      "move": "push",
-      "side": -10
-     },
-     "act": [
-      {
-       "who": "giuse",
-       "face": -6,
-       "look": "down",
-       "mood": "peaceful"
-      }
-     ],
-     "sfx": [
-      {
-       "name": "coo",
        "at": 0.3,
-       "gain": 0.8
+       "gain": 0.5
       }
      ]
     },
@@ -703,288 +958,42 @@
        "at": 0.3,
        "gain": 0.5
       }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giuse",
+      "move": "push",
+      "side": -10
+     },
+     "act": [
+      {
+       "who": "giuse",
+       "face": -6,
+       "look": "down",
+       "mood": "peaceful"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "coo",
+       "at": 0.3,
+       "gain": 0.8
+      }
      ],
      "post": 0.3
-    }
-   ],
-   "props": [
-    {
-     "type": "light",
-     "at": [
-      0,
-      1.2
-     ],
-     "y": 2.2,
-     "i": 2,
-     "d": 7,
-     "color": "#ffe6b8"
     }
    ],
    "musicGain": 0.75,
    "music": "am-ap"
   },
   {
-   "id": "si-me-on",
-   "set": "temple",
-   "time": "day",
-   "seed": 41,
-   "vo": "Bấy giờ, tại Giê-ru-sa-lem có một cụ già tên là Si-mê-ôn, | người công chính và sùng đạo. | Cụ mong chờ niềm an ủi của dân Ít-ra-en, | và Thánh Thần hằng ngự trên cụ.",
-   "actors": [
-    {
-     "who": "simeon",
-     "at": [
-      0,
-      -0.5
-     ],
-     "face": 4,
-     "mood": "peaceful",
-     "do": "pray"
-    },
-    {
-     "who": "dan1",
-     "at": [
-      -1.9,
-      -3.4
-     ],
-     "face": 30,
-     "mood": "calm"
-    },
-    {
-     "who": "dan2",
-     "at": [
-      1.9,
-      -3
-     ],
-     "face": -30,
-     "mood": "calm"
-    }
-   ],
-   "shots": [
-    {
-     "camera": {
-      "size": "full",
-      "on": "simeon",
-      "move": "push",
-      "side": 0
-     },
-     "sfx": [
-      {
-       "name": "harp",
-       "at": 0.1,
-       "gain": 0.5
-      }
-     ]
-    },
-    {
-     "camera": {
-      "size": "medium",
-      "on": "simeon",
-      "move": "push",
-      "side": 12
-     },
-     "act": [
-      {
-       "who": "simeon",
-       "mood": "tender"
-      }
-     ]
-    },
-    {
-     "camera": {
-      "size": "full",
-      "on": "simeon",
-      "move": "push",
-      "side": -10,
-      "angle": "high"
-     },
-     "act": [
-      {
-       "who": "simeon",
-       "do": "hand-heart",
-       "mood": "peaceful",
-       "at": 0.1
-      }
-     ],
-     "sfx": [
-      {
-       "name": "wind-gust",
-       "at": 0.2,
-       "gain": 0.4
-      }
-     ]
-    },
-    {
-     "camera": {
-      "size": "medium",
-      "on": "simeon",
-      "move": "push",
-      "side": 0
-     },
-     "act": [
-      {
-       "who": "simeon",
-       "do": "hand-heart",
-       "mood": "happy",
-       "look": "camera",
-       "at": 0.3
-      }
-     ],
-     "sfx": [
-      {
-       "name": "swell",
-       "at": 0.1,
-       "gain": 0.6
-      },
-      {
-       "name": "harp",
-       "at": 0.4,
-       "gain": 0.4
-      }
-     ],
-     "post": 0.3
-    }
-   ],
-   "props": [
-    {
-     "type": "light",
-     "at": [
-      0,
-      1.2
-     ],
-     "y": 2.2,
-     "i": 2,
-     "d": 7,
-     "color": "#ffe6b8"
-    }
-   ],
-   "weather": "sparkle",
-   "musicGain": 0.6,
-   "music": "bi-an"
-  },
-  {
-   "id": "loi-hua", "fx": "warm",
-   "set": "room",
-   "bare": true,
-   "wall": "#c3a27c",
-   "floor": "#9a7f62",
-   "curtain": "#8a5a4a",
-   "time": "sunset",
-   "seed": 6,
-   "vo": "Thánh Thần đã báo cho cụ biết: | cụ sẽ không chết trước khi được thấy Đấng Ki-tô của Chúa. | Cụ đã đợi điều ấy từng ngày.",
-   "actors": [
-    {
-     "who": "simeon",
-     "at": [
-      0,
-      0.1
-     ],
-     "face": 6,
-     "mood": "peaceful",
-     "do": "pray"
-    }
-   ],
-   "shots": [
-    {
-     "camera": {
-      "size": "full",
-      "on": "simeon",
-      "move": "push",
-      "side": 0,
-      "angle": "high"
-     },
-     "sfx": [
-      {
-       "name": "breath",
-       "at": 0.2,
-       "gain": 0.5
-      }
-     ]
-    },
-    {
-     "camera": {
-      "size": "medium",
-      "on": "simeon",
-      "move": "push",
-      "side": 10
-     },
-     "act": [
-      {
-       "who": "simeon",
-       "do": "hand-heart",
-       "mood": "happy",
-       "look": "camera",
-       "at": 0.2
-      }
-     ],
-     "sfx": [
-      {
-       "name": "choir",
-       "at": 0.1,
-       "gain": 0.4
-      }
-     ]
-    },
-    {
-     "camera": {
-      "size": "close",
-      "on": "simeon",
-      "move": "push",
-      "side": -6
-     },
-     "act": [
-      {
-       "who": "simeon",
-       "look": "camera",
-       "mood": "tender",
-       "do": "idle"
-      }
-     ],
-     "sfx": [
-      {
-       "name": "harp",
-       "at": 0.3,
-       "gain": 0.4
-      }
-     ],
-     "post": 0.4
-    }
-   ],
-   "props": [
-    {
-     "type": "table",
-     "at": [
-      -1.6,
-      -1.6
-     ]
-    },
-    {
-     "type": "candle",
-     "at": [
-      -1.6,
-      -1.6
-     ],
-     "y": 0.78
-    },
-    {
-     "type": "light",
-     "at": [
-      0,
-      1
-     ],
-     "y": 2,
-     "i": 2.2,
-     "color": "#ffe0a8"
-    }
-   ],
-   "musicGain": 0.55,
-   "music": "bi-an"
-  },
-  {
    "id": "den-den",
    "set": "temple",
    "time": "day",
    "seed": 41,
-   "vo": "Hôm ấy, được Thánh Thần thúc đẩy, | cụ lên Đền Thờ, | đúng lúc cha mẹ đem Hài Nhi Giê-su tới.",
+   "vo": "Cũng chính hôm ấy, Thánh Thần đưa cụ Si-mê-ôn lên Đền Thờ. | Giữa bao nhiêu gương mặt, cụ bỗng dừng bước. | | Trước mắt cụ, một Hài Nhi nằm trong tay mẹ.",
    "actors": [
     {
      "who": "maria",
@@ -1074,14 +1083,14 @@
         -0.3
        ],
        "snap": true,
-       "face": -34,
+       "face": -30,
        "look": "maria",
-       "mood": "happy"
+       "mood": "calm"
       },
       {
        "who": "simeon",
-       "mood": "happy",
-       "at": 0.4
+       "mood": "surprised",
+       "at": 0.45
       },
       {
        "who": "maria",
@@ -1100,11 +1109,39 @@
      ],
      "sfx": [
       {
-       "name": "swell",
-       "at": 0.1,
-       "gain": 0.7
+       "name": "heartbeat",
+       "at": 0.4,
+       "gain": 0.6
       }
      ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "simeon",
+      "move": "push",
+      "side": -6
+     },
+     "act": [
+      {
+       "who": "simeon",
+       "mood": "awe"
+      },
+      {
+       "who": "simeon",
+       "mood": "tender",
+       "at": 0.55
+      }
+     ],
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.2,
+       "gain": 0.6
+      }
+     ],
+     "dur": 1.9,
+     "hush": true
     },
     {
      "camera": {
@@ -1127,7 +1164,7 @@
        "snap": true,
        "face": 32,
        "look": "simeon",
-       "mood": "happy"
+       "mood": "calm"
       },
       {
        "who": "giuse",
@@ -1144,6 +1181,11 @@
       }
      ],
      "sfx": [
+      {
+       "name": "swell",
+       "at": 0.05,
+       "gain": 0.6
+      },
       {
        "name": "harp",
        "at": 0.3,
@@ -1166,15 +1208,15 @@
      "color": "#ffe6b8"
     }
    ],
-   "musicGain": 0.8,
+   "musicGain": 0.7,
    "music": "am-ap"
   },
   {
-   "id": "bong", "fx": "holy",
+   "id": "bong",
    "set": "temple",
    "time": "day",
    "seed": 41,
-   "vo": "Cụ đón lấy Hài Nhi | vào đôi tay, | và chúc tụng Thiên Chúa. |",
+   "vo": "Cụ run run đưa tay đón lấy con trẻ. | Đấng cụ hằng mong đợi, nay nằm gọn trong vòng tay cụ. | | Và cụ chúc tụng Thiên Chúa:",
    "actors": [
     {
      "who": "maria",
@@ -1302,8 +1344,37 @@
      "act": [
       {
        "who": "simeon",
-       "mood": "joy",
+       "mood": "tender"
+      },
+      {
+       "who": "simeon",
+       "mood": "peaceful",
        "at": 0.4
+      }
+     ],
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.3,
+       "gain": 0.5
+      }
+     ],
+     "dur": 2.0,
+     "hush": true
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "simeon",
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "simeon",
+       "look": "camera",
+       "mood": "joy",
+       "at": 0.2
       }
      ],
      "sfx": [
@@ -1313,23 +1384,6 @@
        "gain": 0.6
       }
      ]
-    },
-    {
-     "camera": {
-      "size": "medium",
-      "on": "simeon",
-      "move": "static",
-      "side": 0
-     },
-     "act": [
-      {
-       "who": "simeon",
-       "look": "camera",
-       "mood": "peaceful"
-      }
-     ],
-     "dur": 1.7,
-     "hush": true
     }
    ],
    "props": [
@@ -1346,10 +1400,11 @@
     }
    ],
    "musicGain": 0.6,
-   "music": "am-ap"
+   "music": "am-ap",
+   "fx": "holy"
   },
   {
-   "id": "loi-ca", "fx": "holy",
+   "id": "loi-ca",
    "set": "temple",
    "time": "day",
    "seed": 41,
@@ -1401,6 +1456,13 @@
      },
      "act": [
       {
+       "who": "maria",
+       "place": [
+        -6,
+        0
+       ]
+      },
+      {
        "who": "simeon",
        "do": "cradle"
       }
@@ -1448,6 +1510,14 @@
       "fg": false
      },
      "act": [
+      {
+       "who": "maria",
+       "place": [
+        -1.25,
+        -0.7
+       ],
+       "snap": true
+      },
       {
        "who": "simeon",
        "look": "camera",
@@ -1536,14 +1606,15 @@
    ],
    "weather": "sparkle",
    "musicGain": 0.55,
-   "music": "am-ap"
+   "music": "am-ap",
+   "fx": "holy"
   },
   {
-   "id": "chuc-phuc", "fx": "holy",
+   "id": "chuc-phuc",
    "set": "temple",
    "time": "day",
    "seed": 41,
-   "vo": "Cha mẹ Người ngạc nhiên | về những điều cụ nói. | Cụ Si-mê-ôn chúc phúc cho hai ông bà,",
+   "vo": "Cha mẹ Người ngạc nhiên về những điều vừa nghe. | Cụ chúc phúc cho hai ông bà, | rồi nhìn Đức Mẹ, và giọng cụ trầm hẳn xuống.",
    "actors": [
     {
      "who": "simeon",
@@ -1583,43 +1654,37 @@
    "shots": [
     {
      "camera": {
-      "size": "full",
-      "on": [
-       "maria",
-       "simeon",
-       "giuse"
-      ],
-      "move": "push",
-      "side": 0,
-      "fg": false
-     },
-     "sfx": [
-      {
-       "name": "breath",
-       "at": 0.3,
-       "gain": 0.5
-      }
-     ]
-    },
-    {
-     "camera": {
       "size": "medium",
       "on": [
        "maria",
        "giuse"
       ],
       "move": "push",
-      "side": 10,
+      "side": 0,
       "fg": false
      },
      "act": [
       {
+       "who": "simeon",
+       "place": [
+        6,
+        0
+       ]
+      },
+      {
        "who": "maria",
-       "mood": "happy"
+       "mood": "surprised",
+       "face": 6,
+       "look": "giuse"
       },
       {
        "who": "giuse",
        "mood": "happy"
+      },
+      {
+       "who": "maria",
+       "mood": "happy",
+       "at": 0.5
       }
      ],
      "sfx": [
@@ -1632,12 +1697,30 @@
     },
     {
      "camera": {
-      "size": "medium",
-      "on": "simeon",
+      "size": "full",
+      "on": [
+       "maria",
+       "simeon",
+       "giuse"
+      ],
       "move": "push",
-      "side": -12
+      "side": 0,
+      "fg": false
      },
      "act": [
+      {
+       "who": "simeon",
+       "place": [
+        0.7,
+        0
+       ],
+       "snap": true
+      },
+      {
+       "who": "maria",
+       "face": 28,
+       "look": "simeon"
+      },
       {
        "who": "simeon",
        "mood": "tender",
@@ -1651,8 +1734,35 @@
        "at": 0.2,
        "gain": 0.5
       }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "simeon",
+      "move": "push",
+      "side": -12
+     },
+     "act": [
+      {
+       "who": "simeon",
+       "mood": "happy",
+       "do": "cradle"
+      },
+      {
+       "who": "simeon",
+       "mood": "worried",
+       "at": 0.45
+      }
      ],
-     "post": 0.4
+     "sfx": [
+      {
+       "name": "wind-gust",
+       "at": 0.3,
+       "gain": 0.5
+      }
+     ],
+     "post": 0.5
     }
    ],
    "props": [
@@ -1668,15 +1778,16 @@
      "color": "#ffe6b8"
     }
    ],
-   "musicGain": 0.65,
-   "music": "am-ap"
+   "musicGain": 0.6,
+   "music": "am-ap",
+   "fx": "holy"
   },
   {
-   "id": "guom", "fx": "solemn",
+   "id": "guom",
    "set": "temple",
    "time": "sunset",
    "seed": 41,
-   "vo": "rồi quay sang Đức Mẹ mà nói: | [simeon] Trẻ này sẽ làm cho nhiều người trong dân ngã xuống hay đứng lên, | [simeon] và là dấu hiệu bị người đời chống đối. | [simeon] Còn chính tâm hồn bà, một lưỡi gươm sẽ đâm thấu. | Đức Mẹ lặng im nghe.",
+   "vo": "[simeon] Trẻ này sẽ làm cho nhiều người trong dân ngã xuống hay đứng lên, | [simeon] và là dấu hiệu bị người đời chống đối. | [simeon] Còn chính tâm hồn bà, một lưỡi gươm sẽ đâm thấu. | Đức Mẹ ôm con sát vào lòng, lặng im.",
    "actors": [
     {
      "who": "simeon",
@@ -1685,8 +1796,9 @@
       0
      ],
      "face": -30,
-     "mood": "sad",
-     "look": "maria"
+     "mood": "worried",
+     "look": "maria",
+     "do": "talk"
     },
     {
      "who": "maria",
@@ -1726,28 +1838,6 @@
      },
      "sfx": [
       {
-       "name": "wind-gust",
-       "at": 0.2,
-       "gain": 0.4
-      }
-     ]
-    },
-    {
-     "camera": {
-      "size": "medium",
-      "on": "simeon",
-      "move": "push",
-      "side": -16
-     },
-     "act": [
-      {
-       "who": "simeon",
-       "mood": "worried",
-       "do": "talk"
-      }
-     ],
-     "sfx": [
-      {
        "name": "suspense",
        "at": 0.1,
        "gain": 0.5
@@ -1764,7 +1854,8 @@
      "act": [
       {
        "who": "simeon",
-       "mood": "sad"
+       "mood": "sad",
+       "do": "idle"
       }
      ]
     },
@@ -1830,7 +1921,7 @@
        "gain": 0.4
       }
      ],
-     "post": 0.8
+     "post": 0.9
     }
    ],
    "props": [
@@ -1847,20 +1938,21 @@
     }
    ],
    "musicGain": 0.5,
-   "music": "buon"
+   "music": "buon",
+   "fx": "solemn"
   },
   {
    "id": "an-na",
-   "set": "temple",
+   "set": "temple-gate",
    "time": "day",
-   "seed": 41,
-   "vo": "Ở đó còn có nữ ngôn sứ An-na, | con ông Pơ-mu-ên, thuộc chi tộc A-se. | Bà sống với chồng được bảy năm, | rồi ở goá, đến nay đã tám mươi tư tuổi.",
+   "seed": 44,
+   "vo": "Ở đó còn có nữ ngôn sứ An-na. | Lấy chồng được bảy năm, bà đã goá bụa. | Nay bà đã tám mươi tư tuổi.",
    "actors": [
     {
      "who": "anna",
      "at": [
       0,
-      -0.4
+      -0.2
      ],
      "face": 4,
      "mood": "peaceful",
@@ -1869,8 +1961,8 @@
     {
      "who": "dan1",
      "at": [
-      -1.9,
-      -3.4
+      -1.7,
+      -3
      ],
      "face": 30,
      "mood": "calm"
@@ -1878,8 +1970,8 @@
     {
      "who": "dan3",
      "at": [
-      1.9,
-      -3
+      1.8,
+      -2.8
      ],
      "face": -30,
      "mood": "calm"
@@ -1903,20 +1995,6 @@
     },
     {
      "camera": {
-      "size": "medium",
-      "on": "anna",
-      "move": "push",
-      "side": -10
-     },
-     "act": [
-      {
-       "who": "anna",
-       "mood": "tender"
-      }
-     ]
-    },
-    {
-     "camera": {
       "size": "close",
       "on": "anna",
       "move": "push",
@@ -1925,15 +2003,20 @@
      "act": [
       {
        "who": "anna",
+       "mood": "tender"
+      },
+      {
+       "who": "anna",
        "mood": "sad",
-       "look": "down"
+       "look": "down",
+       "at": 0.35
       }
      ],
      "sfx": [
       {
-       "name": "breath",
-       "at": 0.3,
-       "gain": 0.5
+       "name": "sigh",
+       "at": 0.5,
+       "gain": 0.4
       }
      ]
     },
@@ -1942,14 +2025,15 @@
       "size": "medium",
       "on": "anna",
       "move": "push",
-      "side": 0
+      "side": -8
      },
      "act": [
       {
        "who": "anna",
        "mood": "peaceful",
        "look": "camera",
-       "do": "hand-heart"
+       "do": "hand-heart",
+       "at": 0.2
       }
      ],
      "sfx": [
@@ -1962,19 +2046,6 @@
      "post": 0.3
     }
    ],
-   "props": [
-    {
-     "type": "light",
-     "at": [
-      0,
-      1.2
-     ],
-     "y": 2.2,
-     "i": 2,
-     "d": 7,
-     "color": "#ffe6b8"
-    }
-   ],
    "musicGain": 0.7,
    "music": "am-ap"
   },
@@ -1983,7 +2054,7 @@
    "set": "temple",
    "time": "night",
    "seed": 41,
-   "vo": "Bà không rời Đền Thờ, | đêm ngày ăn chay cầu nguyện mà thờ phượng Thiên Chúa.",
+   "vo": "Ngày cũng như đêm, bà không rời Đền Thờ, | ăn chay, cầu nguyện bên ánh đèn.",
    "actors": [
     {
      "who": "anna",
@@ -2077,7 +2148,7 @@
    "set": "temple",
    "time": "day",
    "seed": 41,
-   "vo": "Cũng lúc ấy, bà tiến lại gần, cất lời cảm tạ Thiên Chúa, | rồi nói về Hài Nhi cho mọi người | đang trông chờ ngày Giê-ru-sa-lem được cứu chuộc.",
+   "vo": "Đúng lúc ấy, bà bước tới và cất lời tạ ơn Thiên Chúa. | Rồi bà kể về Hài Nhi cho hết mọi người | đang trông ngày Giê-ru-sa-lem được cứu chuộc.",
    "actors": [
     {
      "who": "maria",
@@ -2308,7 +2379,7 @@
    "set": "desert",
    "time": "sunset",
    "seed": 29,
-   "vo": "Làm xong mọi việc đúng như Luật Chúa truyền, | ông bà đưa con trở về Na-da-rét, miền Ga-li-lê.",
+   "vo": "Làm xong mọi việc theo Luật Chúa, | ông bà đưa con về Na-da-rét, miền Ga-li-lê.",
    "actors": [
     {
      "who": "maria",
@@ -2450,11 +2521,10 @@
   },
   {
    "id": "lon-len",
-   "set": "village",
+   "set": "nazareth",
    "time": "day",
    "seed": 12,
-   "lamps": false,
-   "vo": "Hài Nhi ngày càng lớn lên, | thêm vững mạnh, đầy khôn ngoan, | và ân nghĩa Thiên Chúa hằng ở trên Người.",
+   "vo": "Ở đó, Hài Nhi lớn lên từng ngày, | vững mạnh, khôn ngoan, đầy ân nghĩa Thiên Chúa. | Ánh sáng cụ già đã thấy, nay ở dưới một mái nhà nhỏ.",
    "actors": [
     {
      "who": "cau",
@@ -2533,6 +2603,20 @@
      },
      "act": [
       {
+       "who": "maria",
+       "place": [
+        -6,
+        0
+       ]
+      },
+      {
+       "who": "giuse",
+       "place": [
+        7,
+        0
+       ]
+      },
+      {
        "who": "cau",
        "do": "hand-heart",
        "mood": "peaceful",
@@ -2549,7 +2633,7 @@
     },
     {
      "camera": {
-      "size": "full",
+      "size": "wide",
       "on": [
        "maria",
        "cau",
@@ -2557,10 +2641,25 @@
       ],
       "move": "rise",
       "side": 0,
-      "fg": false,
-      "angle": "high"
+      "fg": false
      },
      "act": [
+      {
+       "who": "maria",
+       "place": [
+        -0.95,
+        -0.3
+       ],
+       "snap": true
+      },
+      {
+       "who": "giuse",
+       "place": [
+        1.05,
+        -0.45
+       ],
+       "snap": true
+      },
       {
        "who": "maria",
        "do": "hand-heart",
@@ -2585,11 +2684,12 @@
        "gain": 0.4
       }
      ],
-     "post": 1.4
+     "post": 1.1
     }
    ],
    "musicGain": 1,
-   "music": "am-ap"
+   "music": "am-ap",
+   "fx": "warm"
   }
  ]
 }

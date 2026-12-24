@@ -21,6 +21,8 @@ Mỗi dòng là một lỗi đã từng bị chê và phải sửa. Đọc hết
 | Video cũ gửi nhầm là bản mới | Chỉ gửi bản vừa dựng xong và đã kiểm tra | soi giờ tệp |
 | Người phụ bị mép khung cắt ngang mặt | Người không phải chủ thể thì vào trọn hoặc ra hẳn; không thu khung làm cụt đầu chủ thể | engine (`fit` trong `stage.js`, tắt bằng `camera.fit: false`) + soi mắt |
 | Khăn trùm che mặt khi nhìn nghiêng, đè lên em bé | Cửa khăn rộng ra từ ngang mặt trở xuống, thân khăn có nếp và viền gấu | engine (`cast.js`) + soi mắt |
+| Kịch bản gần như đọc lại câu Kinh Thánh, thiếu cảm xúc và cảnh vật (người dùng: "cần cải thiện thêm ở phần viết kịch bản và bối cảnh") | Viết theo mục 8 "Từ nguồn thành chuyện" trong `cach-dao-dien.md`: mở bằng một người đang chờ, muốn hay sợ; cảnh nối nhau bằng nhưng / vì thế; mỗi nơi một chi tiết giác quan; khoảnh khắc lớn thì im | `check.py` nhắc (`tools/bien_kich.py`) |
+| Bối cảnh lặp và lạc xứ: rèm đỏ, mái ngói nhọn ở xứ Do Thái, một cái sân cho gần hết phim | Mục 9 "Bối cảnh": đúng xứ đúng thời, 5–8 nơi hoặc giờ cho phim dài; thiếu nơi thì dựng thêm `set` | `check.py` nhắc (`tools/bien_kich.py`) |
 | Sân Đền Thờ trông như đường sỏi | Nơi trang trọng thì lát đá phiến, không dùng đá cuội | engine (`sets.js`, `flags`) |
 
 Bước 7 của skill (`tools/soi.sh` + `duyet.md`) bắt soi từng cảnh theo các cột này trước khi dựng.

@@ -1,5 +1,5 @@
 {
- "sets": [ "bethlehem", "doorway", "village", "countryside", "meadow", "hill", "garden", "forest", "snow", "desert", "beach", "sea", "river", "mountain", "clouds", "underwater", "moon", "room", "stable", "cave", "temple"
+ "sets": [ "bethlehem", "doorway", "temple", "village", "countryside", "meadow", "hill", "garden", "forest", "snow", "desert", "beach", "sea", "river", "mountain", "clouds", "underwater", "moon", "room", "stable", "cave", "stone-home", "jerusalem", "temple-gate", "nazareth"
  ],
  "times": [ "night", "dusk", "sunset", "dawn", "day", "storm"
  ],

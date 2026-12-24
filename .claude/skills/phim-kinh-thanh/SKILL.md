@@ -79,7 +79,7 @@ Công cụ này cho máy chép lời từng câu thoại rồi so với kịch b
 
 ## 4. Hình
 
-- Đọc bảng "Truyện và bối cảnh" trong `references/de-ke-sai.md` để chọn `set`.
+- Đọc bảng "Truyện và bối cảnh" trong `references/de-ke-sai.md` để chọn `set`. Truyện thời Chúa Giê-su dùng `stone-home`, `nazareth`, `jerusalem`, `temple-gate`, `temple`, `bethlehem`; không dùng `room`, `village`, `countryside`.
 - Khung cảnh liền mạch: chuồng lúc sắp sinh, lúc sinh, người chăn chiên đến và lúc các nhà thông thái dâng lễ là **cùng một chuồng** (`stable`, cùng `seed`). Mát-thêu 2:11 ghi là "nhà", nhưng người dùng muốn liền một nơi như hang đá quen thuộc; lời kể chỉ nói "đến nơi", và ghi "thêm vào" trong `nguon.md`.
 - Thiên sứ hiện ra: `weather: "sparkle"`, đạo cụ `glory`, cú trước để `hush`. Người thấy thiên sứ phải **sợ trước, mừng sau**, đúng như bản văn.
 - Khăn trùm che mặt khi xoay quá 45°: người đội khăn quay về phía máy nhiều hơn người đối diện.
