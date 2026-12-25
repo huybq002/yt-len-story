@@ -84,6 +84,9 @@ Công cụ này cho máy chép lời từng câu thoại rồi so với kịch b
 - Thiên sứ hiện ra: `weather: "sparkle"`, đạo cụ `glory`, cú trước để `hush`. Người thấy thiên sứ phải **sợ trước, mừng sau**, đúng như bản văn.
 - Khăn trùm che mặt khi xoay quá 45°: người đội khăn quay về phía máy nhiều hơn người đối diện.
 - Ai đang nói thì cú máy phải thấy miệng người đó. Thiên sứ nói trong mơ mà cú máy ở mặt người ngủ thì giữ mắt nhắm đến hết lời, rồi mới đổi nét mặt bằng `at`.
+- Một giờ trong ngày cho cả phim; chỉ đổi `time` khi lời kể nói ra (`check.py` chặn). Không dùng `fx: "warm"` ngoài trời ban ngày.
+- Việc lời kể nhắc thì diễn đủ bằng đạo cụ và động tác, mỗi bước một cú máy 2–3 giây (thợ mộc: cưa → bào → đóng búa → lau trán → rời đi). Thiếu động tác, đạo cụ thì thêm vào engine.
+- Không cú máy nào quá 5 giây (`audio.py` cảnh báo). Đoàn người, đám đông thì cho đi thật, cắt 2–3 cú.
 - Mắt mở to (`awe`, `surprised`) chỉ dùng cho khoảnh khắc lớn; mắt khép nửa cho lúc cầu nguyện, dịu dàng.
 - Nhân vật đổi vai (Ma-ri trước và sau khi sinh) dùng hai id, giữ nguyên màu áo.
 

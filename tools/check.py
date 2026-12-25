@@ -75,6 +75,9 @@ for i, s in enumerate(F['scenes']):
         any(h.get('say') for h in s['shots']) and E.append(f'{a}: dùng "vo" hoặc "say", không dùng cả hai')
     z = [h.get('camera', {}).get('size', 'medium') for h in s['shots']]; any(z[k] == z[k + 1] and s['shots'][k].get('camera', {}).get('on') == s['shots'][k + 1].get('camera', {}).get('on') for k in range(len(z) - 1)) and W.append(f'{a}: hai cú máy liền nhau cùng cỡ, cùng chủ thể (dễ giật hình)')
 BYID = {s.get('id'): s for s in F['scenes']}
+for a, b in zip(F['scenes'], F['scenes'][1:]):   # đang sáng tự nhiên sang chiều: người xem tưởng lỗi
+    x, y = a.get('time', 'day'), b.get('time', 'day')
+    if x != y and not re.search(r'sáng|trưa|chiều|tối|đêm|khuya|hôm sau|rạng đông|bình minh|hoàng hôn|mặt trời', b.get('vo', '') + ' '.join(l.get('text', '') for h in b.get('shots', []) for l in h.get('say', [])), re.I): E.append(f'cảnh {b.get("id")}: đổi buổi từ "{x}" sang "{y}" mà lời không nói tới; giữ cùng "time" với cảnh trước, hoặc thêm lời báo đổi buổi')
 for k, L in F.get('noi', {}).items():   # cùng một nơi trong truyện thì phải cùng một khung cảnh
     [E.append(f'noi.{k}: không có cảnh "{x}"') for x in L if x not in BYID]; Z = {x: (BYID[x].get('set'), BYID[x].get('seed', 1), BYID[x].get('wall'), BYID[x].get('floor')) for x in L if x in BYID}
     if len(set(Z.values())) > 1: E.append(f'noi.{k}: cùng một nơi mà khung cảnh khác nhau (set, seed, wall, floor phải giống): ' + '; '.join(f'{x}={v[0]}/{v[1]}' for x, v in Z.items()))

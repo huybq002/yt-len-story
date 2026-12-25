@@ -25,7 +25,7 @@ Bốn sách Tin Mừng đều kể (Mát-thêu 3, Mác 1, Lu-ca 3, Gio-an 1). Ph
 | Áo lông lạc đà, thắt lưng da, ăn châu chấu và mật ong rừng | Mát-thêu 3:4; Mác 1:6 | N2, N3 | đã đọc | ao |
 | Rao giảng: hãy sám hối vì Nước Trời đã đến gần | Mát-thêu 3:2 | N2 | đã đọc | rao |
 | Ứng nghiệm lời I-sai-a: tiếng người hô trong hoang địa | Mát-thêu 3:3; I-sai-a 40:3 | N2, N5 | đã đọc | rao |
-| Giê-ru-sa-lem, cả miền Giu-đê và vùng quanh sông Gio-đan kéo đến | Mát-thêu 3:5 | N2 | đã đọc | keo |
+| Giê-ru-sa-lem, cả miền Giu-đê và vùng quanh sông Gio-đan kéo đến | Mát-thêu 3:5 | N2 | đã đọc | keo, duong |
 | Chịu phép rửa dưới sông, thú nhận tội lỗi | Mát-thêu 3:6; Mác 1:5 | N2, N3 | đã đọc | rua |
 | Dân hỏi phải làm gì: chia áo, chia thức ăn | Lu-ca 3:10-11 | N1 | đã đọc | hoi |
 | Người thu thuế: đừng thu quá mức đã định | Lu-ca 3:12-13 | N1 | đã đọc | thue |
@@ -50,6 +50,7 @@ Bốn sách Tin Mừng đều kể (Mát-thêu 3, Mác 1, Lu-ca 3, Gio-an 1). Ph
 | Lễ Chúa Giê-su chịu phép rửa 2027 là Chúa nhật 10/1 | lịch phụng vụ Việt Nam | N8 | tóm tắt | bỏ: chỉ dùng để chọn ngày đăng |
 | Lau sậy, cây chà là bên sông, đồi khô, áo quần và gương mặt dân chúng, hình con sông | suy từ Mát-thêu 11:7 và cảnh vùng này | N9 | thêm vào | rao |
 | Gio-an dùng chén múc nước đổ lên đầu | cách vẽ quen thuộc, bản văn không nói cách làm | N2 | thêm vào | rua, phep-rua |
+| Cưa, bào, đóng ở bàn mộc; người khoác áo, người cho bánh cho người nghèo | diễn cho câu "thợ mộc" và "chia áo, chia thức ăn" | N6, N1 | thêm vào | nazareth, hoi |
 | Đức Giê-su làm mộc rồi gác đồ nghề, đi đường; đứng chờ đến lượt; tay Gio-an run | thêm cho dễ hình dung | N2 | thêm vào | nazareth, xephang, phep-rua |
 
 ## Dễ kể sai

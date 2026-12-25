@@ -4,7 +4,7 @@
  "format": "9:16",
  "narrator": "ke-chuyen-nu",
  "music": "am-ap",
- "outro": 2.4,
+ "outro": 1.6,
  "y-tuong": "Chúa Giê-su chịu phép rửa theo Mát-thêu 3, Mác 1, Lu-ca 3, Gio-an 1, kể bằng búp bê len",
  "noi": {
   "hoang": [
@@ -12,6 +12,7 @@
    "ao"
   ],
   "song": [
+   "duong",
    "rao",
    "hoi",
    "thue",
@@ -104,8 +105,8 @@
    "shape": "gay",
    "height": 0.58,
    "skin": "#d09a72",
-   "robe": "#f2ecdd",
-   "sash": "#c8483c",
+   "robe": "#c98a4a",
+   "sash": "#5d7a4c",
    "hair": "#6a3a22",
    "hairStyle": "long",
    "nose": "#c08560",
@@ -182,6 +183,40 @@
    "type": "dove",
    "spirit": true
   },
+  "dan4": {
+   "type": "human",
+   "shape": "cao",
+   "skin": "#b87a54",
+   "robe": "#b0683c",
+   "belt": "#d8b25a",
+   "hair": "#2a1812",
+   "beard": "#2a1812",
+   "nose": "#a8683f",
+   "voice": {
+    "vieneu": "Thái Sơn",
+    "pitch": 0,
+    "speed": 0.92
+   }
+  },
+  "dan5": {
+   "type": "human",
+   "shape": "beo",
+   "skin": "#c88c60",
+   "robe": "#6a7f9c",
+   "sash": "#e0c080",
+   "hair": "#8a817a",
+   "beard": "#b8b2aa",
+   "nose": "#b87850"
+  },
+  "ngheo": {
+   "type": "human",
+   "shape": "gay",
+   "skin": "#b88058",
+   "robe": "#8d8478",
+   "hair": "#3a2a20",
+   "hairStyle": "short",
+   "beard": "#5a4636"
+  },
   "troi": {
    "type": "human",
    "height": 0.02,
@@ -196,15 +231,15 @@
   {
    "id": "cho",
    "set": "desert",
-   "time": "dawn",
+   "time": "day",
    "seed": 3,
    "vo": "Giữa hoang địa đầy gió cát, có người đang chờ. | Cả đời ông chỉ để đón một người, | mà ông chưa biết mặt.",
    "actors": [
     {
      "who": "gioan",
      "at": [
-      0,
-      0
+      -1.1,
+      -0.5
      ],
      "face": 8,
      "mood": "tired",
@@ -222,8 +257,17 @@
      "act": [
       {
        "who": "gioan",
+       "do": "walk",
+       "to": [
+        0,
+        0
+       ],
+       "in": 2.6
+      },
+      {
+       "who": "gioan",
        "do": "look-around",
-       "at": 0.2
+       "at": 0.62
       }
      ],
      "sfx": [
@@ -290,7 +334,7 @@
    "set": "desert",
    "time": "day",
    "seed": 3,
-   "vo": "Ông là Gio-an, con bà Ê-li-sa-bét, người bà con của Đức Mẹ. | Áo ông dệt bằng lông lạc đà, lưng thắt dây da. | Ông chỉ ăn châu chấu và mật ong rừng.",
+   "vo": "Ông là Gio-an, con bà Ê-li-sa-bét, | người bà con của Đức Mẹ. | Áo ông dệt bằng lông lạc đà, lưng thắt dây da. | Ông chỉ ăn châu chấu | và mật ong rừng.",
    "actors": [
     {
      "who": "gioan",
@@ -342,24 +386,77 @@
     },
     {
      "camera": {
-      "size": "close",
+      "size": "medium",
       "on": "gioan",
       "move": "push",
-      "side": 8
+      "side": 12,
+      "angle": "low"
      },
      "act": [
       {
        "who": "gioan",
-       "do": "eat",
+       "do": "hands-hips",
+       "mood": "determined",
+       "at": 0.05
+      }
+     ],
+     "sfx": [
+      {
+       "name": "cloth",
+       "at": 0.1,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "gioan",
+      "move": "push",
+      "side": -10
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "untie",
        "mood": "happy",
-       "at": 0.1
+       "look": "down",
+       "at": 0.05
       }
      ],
      "sfx": [
       {
        "name": "chirp",
-       "at": 0.5,
+       "at": 0.3,
        "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "gioan",
+      "move": "push",
+      "side": 6
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "do": "eat",
+       "look": "camera",
+       "hold": {
+        "type": "honeycomb",
+        "two": false,
+        "scale": 1.25
+       },
+       "at": 0.0
+      }
+     ],
+     "sfx": [
+      {
+       "name": "pop",
+       "at": 0.1,
+       "gain": 0.3
       }
      ]
     }
@@ -379,6 +476,239 @@
      "at": [
       -1.3,
       -0.2
+     ]
+    },
+    {
+     "type": "rock",
+     "at": [
+      0.35,
+      0.62
+     ],
+     "scale": 0.45
+    },
+    {
+     "type": "build",
+     "at": [
+      0.33,
+      0.72
+     ],
+     "parts": [
+      {
+       "shape": "capsule",
+       "size": [
+        0.05,
+        0.13
+       ],
+       "color": "#86a634",
+       "at": [
+        0,
+        0.175,
+        0
+       ],
+       "rot": [
+        0,
+        0,
+        90
+       ]
+      },
+      {
+       "shape": "capsule",
+       "size": [
+        0.028,
+        0.14
+       ],
+       "color": "#c3d06e",
+       "at": [
+        0.035,
+        0.225,
+        0
+       ],
+       "rot": [
+        0,
+        0,
+        80
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.062
+       ],
+       "color": "#789832",
+       "at": [
+        -0.13,
+        0.195,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.02
+       ],
+       "color": "#23231c",
+       "at": [
+        -0.165,
+        0.215,
+        -0.038
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.02
+       ],
+       "color": "#23231c",
+       "at": [
+        -0.165,
+        0.215,
+        0.038
+       ]
+      },
+      {
+       "shape": "capsule",
+       "size": [
+        0.008,
+        0.13
+       ],
+       "color": "#4d5f1f",
+       "at": [
+        -0.19,
+        0.3,
+        0.02
+       ],
+       "rot": [
+        0,
+        0,
+        38
+       ]
+      },
+      {
+       "shape": "capsule",
+       "size": [
+        0.008,
+        0.13
+       ],
+       "color": "#4d5f1f",
+       "at": [
+        -0.15,
+        0.3,
+        -0.02
+       ],
+       "rot": [
+        0,
+        0,
+        8
+       ]
+      },
+      {
+       "shape": "capsule",
+       "size": [
+        0.02,
+        0.12
+       ],
+       "color": "#6f8a2e",
+       "at": [
+        0.075,
+        0.23,
+        -0.065
+       ],
+       "rot": [
+        0,
+        0,
+        -42
+       ]
+      },
+      {
+       "shape": "capsule",
+       "size": [
+        0.02,
+        0.12
+       ],
+       "color": "#6f8a2e",
+       "at": [
+        0.075,
+        0.23,
+        0.065
+       ],
+       "rot": [
+        0,
+        0,
+        -42
+       ]
+      },
+      {
+       "shape": "capsule",
+       "size": [
+        0.012,
+        0.13
+       ],
+       "color": "#56701f",
+       "at": [
+        0.14,
+        0.19,
+        -0.07
+       ],
+       "rot": [
+        0,
+        0,
+        24
+       ]
+      },
+      {
+       "shape": "capsule",
+       "size": [
+        0.012,
+        0.13
+       ],
+       "color": "#56701f",
+       "at": [
+        0.14,
+        0.19,
+        0.07
+       ],
+       "rot": [
+        0,
+        0,
+        24
+       ]
+      },
+      {
+       "shape": "capsule",
+       "size": [
+        0.01,
+        0.08
+       ],
+       "color": "#56701f",
+       "at": [
+        -0.085,
+        0.13,
+        0.055
+       ],
+       "rot": [
+        0,
+        0,
+        -25
+       ]
+      },
+      {
+       "shape": "capsule",
+       "size": [
+        0.01,
+        0.08
+       ],
+       "color": "#56701f",
+       "at": [
+        -0.01,
+        0.13,
+        0.055
+       ],
+       "rot": [
+        0,
+        0,
+        20
+       ]
+      }
      ]
     }
    ],
@@ -511,40 +841,61 @@
    "set": "jerusalem",
    "time": "day",
    "seed": 44,
-   "vo": "Vì thế, tiếng ấy vang đến Giê-ru-sa-lem. | Người ta bỏ phố, bỏ chợ, | từ khắp miền Giu-đê kéo xuống sông tìm ông.",
+   "vo": "Vì thế, tiếng ấy vang đến Giê-ru-sa-lem. | Người ta bỏ phố, bỏ chợ,",
    "actors": [
     {
      "who": "dan1",
      "at": [
-      -0.75,
-      -1.6
+      -0.1,
+      -1.3
      ],
-     "face": "camera",
-     "mood": "happy"
+     "face": 30,
+     "mood": "calm",
+     "look": "dan2"
     },
     {
      "who": "dan2",
      "at": [
-      0.7,
-      -1.0
+      0.85,
+      -0.7
      ],
-     "face": "camera",
-     "mood": "happy"
+     "face": -35,
+     "mood": "happy",
+     "look": "dan1",
+     "hold": "basket"
+    },
+    {
+     "who": "dan4",
+     "at": [
+      -2.6,
+      -0.6
+     ],
+     "face": 70,
+     "mood": "joy"
     },
     {
      "who": "dan3",
      "at": [
-      0.1,
-      -3.0
+      -1.4,
+      -3.2
      ],
-     "face": "camera",
+     "face": 20,
+     "mood": "calm"
+    },
+    {
+     "who": "dan5",
+     "at": [
+      0.6,
+      -3.8
+     ],
+     "face": 0,
      "mood": "calm"
     }
    ],
    "shots": [
     {
      "camera": {
-      "size": "wide",
+      "size": "full",
       "on": [
        "dan1",
        "dan2"
@@ -555,45 +906,54 @@
      },
      "act": [
       {
+       "who": "dan4",
+       "do": "run",
+       "to": [
+        -1.05,
+        -0.5
+       ],
+       "in": 1.3
+      },
+      {
+       "who": "dan4",
+       "do": "point",
+       "mood": "joy",
+       "at": 0.38
+      },
+      {
+       "who": "dan1",
+       "do": "surprised",
+       "mood": "surprised",
+       "look": "dan4",
+       "at": 0.4
+      },
+      {
        "who": "dan2",
-       "look": "dan1"
+       "look": "dan4",
+       "mood": "surprised",
+       "at": 0.48
       }
      ],
      "sfx": [
       {
-       "name": "chirp",
-       "at": 0.2,
-       "gain": 0.5
-      }
-     ]
-    },
-    {
-     "camera": {
-      "size": "medium",
-      "on": [
-       "dan1",
-       "dan2"
-      ],
-      "move": "push",
-      "side": 8,
-      "fg": false
-     },
-     "act": [
+       "name": "footstep",
+       "at": 0.05,
+       "gain": 0.6
+      },
       {
-       "who": "dan1",
-       "do": "point",
-       "mood": "happy",
-       "at": 0.2
+       "name": "chirp",
+       "at": 0.45,
+       "gain": 0.4
       }
      ]
     },
     {
      "camera": {
-      "size": "full",
+      "size": "wide",
       "on": [
        "dan1",
        "dan2",
-       "dan3"
+       "dan4"
       ],
       "move": "pull",
       "side": 0,
@@ -601,31 +961,248 @@
      },
      "act": [
       {
-       "who": "dan1",
-       "do": "walk",
-       "to": [
-        -0.75,
-        0.5
-       ]
+       "who": "dan2",
+       "do": "idle",
+       "hold": "none",
+       "mood": "happy",
+       "at": 0.08
       },
       {
        "who": "dan2",
        "do": "walk",
        "to": [
-        0.7,
-        0.8
-       ]
+        1.0,
+        1.5
+       ],
+       "at": 0.2
+      },
+      {
+       "who": "dan4",
+       "do": "idle",
+       "at": 0.0
+      },
+      {
+       "who": "dan4",
+       "do": "walk",
+       "to": [
+        -1.0,
+        1.8
+       ],
+       "look": "none",
+       "at": 0.02
+      },
+      {
+       "who": "dan1",
+       "do": "walk",
+       "to": [
+        0.0,
+        1.0
+       ],
+       "look": "none",
+       "at": 0.12
       },
       {
        "who": "dan3",
        "do": "walk",
        "to": [
-        0.1,
-        -1.2
-       ]
+        -0.8,
+        -0.6
+       ],
+       "at": 0.0
+      },
+      {
+       "who": "dan5",
+       "do": "walk",
+       "to": [
+        0.7,
+        -1.6
+       ],
+       "at": 0.0
       }
      ],
-     "post": 0.3
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.2,
+       "gain": 0.6
+      },
+      {
+       "name": "footstep",
+       "at": 0.6,
+       "gain": 0.6
+      }
+     ],
+     "post": 0.2
+    }
+   ],
+   "music": "phieu-luu",
+   "musicGain": 0.55,
+   "props": [
+    {
+     "type": "basket",
+     "at": [
+      1.35,
+      -0.7
+     ],
+     "fill": "#c0503a"
+    }
+   ]
+  },
+  {
+   "id": "duong",
+   "set": "jordan",
+   "time": "day",
+   "seed": 5,
+   "vo": "từ khắp miền Giu-đê | kéo xuống sông tìm ông.",
+   "actors": [
+    {
+     "who": "dan4",
+     "at": [
+      -0.35,
+      0.15
+     ],
+     "face": 65,
+     "mood": "happy",
+     "do": "walk",
+     "to": [
+      2.05,
+      1.25
+     ]
+    },
+    {
+     "who": "dan1",
+     "at": [
+      -1.15,
+      -0.75
+     ],
+     "face": 65,
+     "mood": "awe",
+     "do": "walk",
+     "to": [
+      1.25,
+      0.3500000000000001
+     ]
+    },
+    {
+     "who": "cau",
+     "at": [
+      -1.3,
+      0.65
+     ],
+     "face": 65,
+     "mood": "happy",
+     "do": "walk",
+     "to": [
+      1.0999999999999999,
+      1.75
+     ]
+    },
+    {
+     "who": "ngheo",
+     "at": [
+      -2.25,
+      -0.15
+     ],
+     "face": 65,
+     "mood": "happy",
+     "do": "walk",
+     "to": [
+      0.1499999999999999,
+      0.9500000000000001
+     ]
+    },
+    {
+     "who": "dan3",
+     "at": [
+      -2.6,
+      -1.2
+     ],
+     "face": 65,
+     "mood": "calm",
+     "do": "walk",
+     "to": [
+      -0.20000000000000018,
+      -0.09999999999999987
+     ],
+     "hold": "stick"
+    },
+    {
+     "who": "dan5",
+     "at": [
+      -3.45,
+      -0.35
+     ],
+     "face": 65,
+     "mood": "calm",
+     "do": "walk",
+     "to": [
+      -1.0500000000000003,
+      0.7500000000000001
+     ],
+     "hold": "sack"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "dan4",
+       "dan1",
+       "cau"
+      ],
+      "move": "pan-right",
+      "side": 0
+     },
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.1,
+       "gain": 0.6
+      },
+      {
+       "name": "footstep",
+       "at": 0.55,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "dan4",
+       "dan1"
+      ],
+      "move": "follow",
+      "side": 8
+     },
+     "act": [
+      {
+       "who": "dan1",
+       "look": "camera",
+       "mood": "joy",
+       "at": 0.3
+      },
+      {
+       "who": "dan4",
+       "mood": "joy",
+       "at": 0.2
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.3,
+       "gain": 0.6
+      },
+      {
+       "name": "chirp",
+       "at": 0.5,
+       "gain": 0.4
+      }
+     ],
+     "post": 0.2
     }
    ],
    "music": "phieu-luu",
@@ -636,7 +1213,7 @@
    "set": "jordan",
    "time": "day",
    "seed": 5,
-   "vo": "Từng người lội xuống nước, thú nhận tội lỗi của mình. | Gio-an múc nước đổ lên đầu họ. | Lòng ai cũng nhẹ.",
+   "vo": "Từng người lội xuống nước, | thú nhận tội lỗi của mình. | Gio-an múc nước, | đổ lên đầu họ. | Lòng ai cũng nhẹ.",
    "actors": [
     {
      "who": "gioan",
@@ -661,20 +1238,20 @@
     {
      "who": "dan3",
      "at": [
-      0.36,
-      0.2
+      1.55,
+      -1.1
      ],
-     "face": -35,
+     "face": -60,
      "mood": "worried",
      "do": "hand-heart"
     },
     {
      "who": "dan2",
      "at": [
-      1.5,
-      -1.1
+      2.3,
+      -1.9
      ],
-     "face": -30,
+     "face": -55,
      "mood": "calm",
      "do": "pray",
      "look": "gioan"
@@ -694,16 +1271,96 @@
      "act": [
       {
        "who": "dan3",
-       "do": "nod",
-       "mood": "sad",
-       "at": 0.4
+       "do": "walk",
+       "to": [
+        0.55,
+        0.2
+       ],
+       "in": 2.0
+      },
+      {
+       "who": "dan2",
+       "do": "walk",
+       "to": [
+        2.0,
+        -1.05
+       ],
+       "at": 0.3
       }
      ],
      "sfx": [
       {
        "name": "splash",
-       "at": 0.2,
+       "at": 0.15,
+       "gain": 0.6
+      },
+      {
+       "name": "splash",
+       "at": 0.55,
        "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "dan3",
+      "move": "push",
+      "side": -10
+     },
+     "act": [
+      {
+       "who": "dan3",
+       "do": "hand-heart",
+       "mood": "sad",
+       "look": "down",
+       "at": 0.05
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       [
+        -1.35,
+        0.5,
+        0.42
+       ],
+       [
+        0.85,
+        1.3,
+        0.2
+       ]
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "dan3",
+       "do": "hand-heart",
+       "mood": "peaceful",
+       "look": "gioan"
+      },
+      {
+       "who": "gioan",
+       "do": "scoop",
+       "face": -12,
+       "to": [
+        -1.08,
+        0.42
+       ],
+       "y": -0.14,
+       "in": 0.55,
+       "at": 0.05
+      }
+     ],
+     "sfx": [
+      {
+       "name": "splash",
+       "at": 0.45,
+       "gain": 0.8
       }
      ]
     },
@@ -727,19 +1384,26 @@
         0.2
        ],
        "y": -0.45,
-       "in": 0.9
+       "in": 0.7
       },
       {
        "who": "gioan",
        "do": "pour",
-       "at": 0.15
+       "face": 50,
+       "to": [
+        -0.66,
+        -0.05
+       ],
+       "y": 0.14,
+       "in": 0.5,
+       "at": 0.05
       }
      ],
      "sfx": [
       {
        "name": "splash",
-       "at": 0.45,
-       "gain": 0.8
+       "at": 0.3,
+       "gain": 0.9
       }
      ]
     },
@@ -755,19 +1419,18 @@
        "who": "dan3",
        "do": "idle",
        "mood": "happy",
-       "at": 0.05,
-       "look": "up",
        "to": [
         0.4,
         0.2
        ],
        "y": 0,
-       "in": 1.2
+       "in": 1.0,
+       "look": "up",
+       "at": 0.05
       },
       {
        "who": "gioan",
-       "do": "idle",
-       "at": 0
+       "do": "idle"
       }
      ],
      "sfx": [
@@ -776,7 +1439,8 @@
        "at": 0.3,
        "gain": 0.5
       }
-     ]
+     ],
+     "post": 0.3
     }
    ],
    "wade": true,
@@ -789,13 +1453,13 @@
    "set": "jordan",
    "time": "day",
    "seed": 5,
-   "vo": "Nhưng xuống nước thôi chưa đủ: | [dan1] Thưa thầy, chúng tôi phải làm gì? | [gioan] Ai có hai áo thì chia cho người không có. | [gioan] Ai có gì ăn, cũng hãy chia như vậy.",
+   "vo": "Nhưng xuống nước thôi chưa đủ: | [dan1] Thưa thầy, chúng tôi phải làm gì? | [gioan] Ai có hai áo thì chia cho người không có. | [gioan] Ai có gì ăn, cũng hãy chia như vậy. |",
    "actors": [
     {
      "who": "gioan",
      "at": [
       0.75,
-      -0.2
+      -0.5
      ],
      "face": -26,
      "mood": "tender",
@@ -812,24 +1476,33 @@
      "look": "gioan"
     },
     {
-     "who": "dan2",
+     "who": "dan3",
      "at": [
-      -1.95,
-      -1.0
+      -4,
+      -2
      ],
-     "face": 35,
+     "face": 60,
      "mood": "calm",
-     "look": "gioan"
+     "hold": "cloak"
+    },
+    {
+     "who": "ngheo",
+     "at": [
+      4,
+      -2
+     ],
+     "face": -40,
+     "mood": "sad",
+     "do": "shiver"
     },
     {
      "who": "cau",
      "at": [
-      1.75,
-      0.55
+      4,
+      -4
      ],
-     "face": -40,
-     "mood": "calm",
-     "look": "gioan"
+     "face": -35,
+     "mood": "sad"
     }
    ],
    "shots": [
@@ -856,7 +1529,7 @@
       "size": "medium",
       "on": "dan1",
       "move": "push",
-      "side": 26
+      "side": 16
      },
      "act": [
       {
@@ -867,17 +1540,92 @@
     },
     {
      "camera": {
-      "size": "medium",
-      "on": "gioan",
+      "size": "full",
+      "on": [
+       "dan3",
+       "ngheo"
+      ],
       "move": "push",
-      "side": -30
+      "side": 6
      },
      "act": [
       {
        "who": "gioan",
-       "do": "give",
+       "place": [
+        0,
+        -4
+       ],
+       "snap": true
+      },
+      {
+       "who": "dan1",
+       "place": [
+        -4,
+        -3
+       ],
+       "snap": true
+      },
+      {
+       "who": "ngheo",
+       "place": [
+        0.75,
+        0.2
+       ],
+       "snap": true,
+       "look": "dan3"
+      },
+      {
+       "who": "dan3",
+       "place": [
+        -1.3,
+        0.2
+       ],
+       "snap": true,
+       "look": "ngheo",
        "mood": "happy",
-       "at": 0.2
+       "face": 60
+      },
+      {
+       "who": "dan3",
+       "do": "walk",
+       "to": [
+        -0.5,
+        0.25
+       ],
+       "in": 1.1,
+       "at": 0.02
+      },
+      {
+       "who": "ngheo",
+       "do": "surprised",
+       "mood": "surprised",
+       "at": 0.3
+      },
+      {
+       "who": "dan3",
+       "do": "give",
+       "face": 65,
+       "at": 0.45
+      },
+      {
+       "who": "dan3",
+       "hold": "none",
+       "do": "idle",
+       "at": 0.75
+      },
+      {
+       "who": "ngheo",
+       "do": "hold",
+       "mood": "joy",
+       "hold": "cloak",
+       "at": 0.75
+      }
+     ],
+     "sfx": [
+      {
+       "name": "cloth",
+       "at": 0.5,
+       "gain": 0.7
       }
      ]
     },
@@ -886,19 +1634,155 @@
       "size": "full",
       "on": [
        "dan1",
-       "dan2"
+       "cau"
       ],
-      "move": "pull",
-      "side": 8
+      "move": "push",
+      "side": -8
      },
      "act": [
       {
+       "who": "dan3",
+       "place": [
+        -4,
+        -2
+       ],
+       "snap": true
+      },
+      {
+       "who": "ngheo",
+       "place": [
+        4,
+        -2
+       ],
+       "snap": true
+      },
+      {
+       "who": "cau",
+       "place": [
+        0.6,
+        0.5
+       ],
+       "snap": true,
+       "look": "dan1",
+       "face": -55
+      },
+      {
        "who": "dan1",
+       "place": [
+        -1.35,
+        0.35
+       ],
+       "snap": true,
+       "hold": "bread",
+       "look": "cau",
        "mood": "happy",
-       "do": "nod",
-       "at": 0.3
+       "face": 60
+      },
+      {
+       "who": "dan1",
+       "do": "walk",
+       "to": [
+        -0.55,
+        0.45
+       ],
+       "in": 1.0,
+       "at": 0.02
+      },
+      {
+       "who": "cau",
+       "mood": "surprised",
+       "at": 0.2
+      },
+      {
+       "who": "dan1",
+       "do": "give",
+       "face": 70,
+       "at": 0.45
+      },
+      {
+       "who": "dan1",
+       "hold": "none",
+       "do": "idle",
+       "at": 0.75
+      },
+      {
+       "who": "cau",
+       "do": "hold",
+       "hold": "bread",
+       "mood": "joy",
+       "look": "camera",
+       "at": 0.75
       }
      ],
+     "sfx": [
+      {
+       "name": "pop",
+       "at": 0.75,
+       "gain": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "dan1",
+       "cau",
+       "ngheo"
+      ],
+      "move": "pull",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "gioan",
+       "place": [
+        0.1,
+        -1.7
+       ],
+       "snap": true,
+       "face": 0,
+       "look": "camera",
+       "do": "bless",
+       "mood": "joy"
+      },
+      {
+       "who": "dan1",
+       "place": [
+        -1.2,
+        0.1
+       ],
+       "snap": true,
+       "face": 35
+      },
+      {
+       "who": "cau",
+       "place": [
+        -0.15,
+        0.75
+       ],
+       "snap": true,
+       "face": 0
+      },
+      {
+       "who": "ngheo",
+       "place": [
+        1.1,
+        0
+       ],
+       "snap": true,
+       "face": -30,
+       "mood": "joy"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.1,
+       "gain": 0.5
+      }
+     ],
+     "dur": 1.6,
      "post": 0.2
     }
    ],
@@ -1091,7 +1975,7 @@
    "set": "jordan",
    "time": "day",
    "seed": 5,
-   "vo": "Nhưng Giê-ru-sa-lem sai tư tế và thầy Lê-vi đến chất vấn: | [thayte] Ông là ai? Có phải Đấng Ki-tô không? | [gioan] Không phải đâu. | [gioan] Tôi chỉ là tiếng người hô trong hoang địa.",
+   "vo": "Tư tế và thầy Lê-vi từ Giê-ru-sa-lem đến chất vấn: | [thayte] Ông là ai? Có phải Đấng Ki-tô không? | [gioan] Không phải đâu.",
    "actors": [
     {
      "who": "gioan",
@@ -1106,20 +1990,20 @@
     {
      "who": "thayte",
      "at": [
-      -0.7,
-      0
+      -2.2,
+      -1.6
      ],
-     "face": 42,
+     "face": 43,
      "mood": "sly",
      "look": "gioan"
     },
     {
      "who": "levi",
      "at": [
-      -1.65,
-      -0.8
+      -2.8,
+      -2.7
      ],
-     "face": 40,
+     "face": 36,
      "mood": "calm",
      "look": "gioan"
     }
@@ -1135,10 +2019,37 @@
       "move": "push",
       "side": 0
      },
+     "act": [
+      {
+       "who": "thayte",
+       "do": "walk",
+       "to": [
+        -0.7,
+        0
+       ],
+       "in": 2.4,
+       "face": 42
+      },
+      {
+       "who": "levi",
+       "do": "walk",
+       "to": [
+        -1.65,
+        -0.8
+       ],
+       "in": 2.8,
+       "face": 40
+      }
+     ],
      "sfx": [
       {
-       "name": "suspense",
+       "name": "footstep",
        "at": 0.1,
+       "gain": 0.6
+      },
+      {
+       "name": "suspense",
+       "at": 0.3,
        "gain": 0.45
       }
      ]
@@ -1172,21 +2083,6 @@
        "mood": "calm",
        "at": 0.1
       }
-     ]
-    },
-    {
-     "camera": {
-      "size": "full",
-      "on": "gioan",
-      "move": "rise",
-      "side": -30
-     },
-     "act": [
-      {
-       "who": "gioan",
-       "do": "hand-heart",
-       "mood": "peaceful"
-      }
      ],
      "post": 0.3
     }
@@ -1197,9 +2093,9 @@
   {
    "id": "quaidep",
    "set": "jordan",
-   "time": "sunset",
+   "time": "day",
    "seed": 5,
-   "vo": "Vì thế ông nói: [gioan] Tôi rửa anh em bằng nước. | [gioan] Nhưng Đấng đến sau tôi cao trọng hơn tôi. | [gioan] Cúi xuống cởi quai dép cho Người, tôi cũng không đáng. | [gioan] Người sẽ rửa anh em trong Thánh Thần.",
+   "vo": "[gioan] Tôi rửa anh em bằng nước. | [gioan] Nhưng Đấng đến sau tôi cao trọng hơn tôi. | [gioan] Cúi xuống cởi quai dép cho Người, tôi cũng không đáng. | [gioan] Người sẽ rửa anh em trong Thánh Thần.",
    "actors": [
     {
      "who": "gioan",
@@ -1277,23 +2173,30 @@
     },
     {
      "camera": {
-      "size": "medium",
+      "size": "full",
       "on": "gioan",
       "move": "push",
-      "side": -8
+      "side": -10,
+      "angle": "high"
      },
      "act": [
       {
        "who": "gioan",
-       "do": "hand-heart",
+       "do": "untie",
        "mood": "peaceful",
-       "look": "down"
+       "look": "down",
+       "at": 0.02
       }
      ],
      "sfx": [
       {
+       "name": "cloth",
+       "at": 0.2,
+       "gain": 0.7
+      },
+      {
        "name": "harp",
-       "at": 0.3,
+       "at": 0.4,
        "gain": 0.5
       }
      ]
@@ -1320,19 +2223,28 @@
        "gain": 0.35
       }
      ],
-     "post": 0.5
+     "post": 0.3
     }
    ],
    "music": "bi-an",
    "musicGain": 0.55,
-   "fx": "warm"
+   "props": [
+    {
+     "type": "sandals",
+     "at": [
+      0.36,
+      0.66
+     ],
+     "scale": 1.0
+    }
+   ]
   },
   {
    "id": "nazareth",
    "set": "nazareth",
-   "time": "dawn",
+   "time": "day",
    "seed": 9,
-   "vo": "Đúng lúc ấy, ở làng Na-da-rét, | người thợ mộc Giê-su, chừng ba mươi tuổi, | gác đồ nghề lại. | Người lên đường xuống sông Gio-đan.",
+   "vo": "Đúng lúc ấy, ở làng Na-da-rét, | người thợ mộc Giê-su, chừng ba mươi tuổi, | vẫn cưa, vẫn bào như mọi ngày. | | Hôm ấy, Người gác đồ nghề lại, | rồi lên đường xuống sông Gio-đan.",
    "actors": [
     {
      "who": "giesu",
@@ -1340,10 +2252,15 @@
       -0.45,
       0
      ],
-     "face": 35,
-     "mood": "tender",
-     "hold": "none",
-     "look": "down"
+     "face": 28,
+     "mood": "peaceful",
+     "hold": {
+      "type": "saw",
+      "two": false,
+      "scale": 1.1
+     },
+     "look": "down",
+     "do": "saw"
     }
    ],
    "shots": [
@@ -1357,8 +2274,18 @@
      "sfx": [
       {
        "name": "rooster",
-       "at": 0.1,
-       "gain": 0.5
+       "at": 0.02,
+       "gain": 0.35
+      },
+      {
+       "name": "saw",
+       "at": 0.2,
+       "gain": 0.8
+      },
+      {
+       "name": "saw",
+       "at": 0.65,
+       "gain": 0.8
       }
      ]
     },
@@ -1367,27 +2294,93 @@
       "size": "medium",
       "on": "giesu",
       "move": "push",
-      "side": 12
+      "side": 14
      },
      "act": [
       {
        "who": "giesu",
-       "do": "chop",
-       "at": 0.1
+       "do": "saw",
+       "mood": "happy"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "saw",
+       "at": 0.05,
+       "gain": 1
+      },
+      {
+       "name": "saw",
+       "at": 0.55,
+       "gain": 1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "giesu",
+      "move": "push",
+      "side": -18
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "plane",
+       "hold": {
+        "type": "plane",
+        "two": false,
+        "scale": 1.1
+       },
+       "at": 0
+      }
+     ],
+     "sfx": [
+      {
+       "name": "plane",
+       "at": 0.05,
+       "gain": 1
+      },
+      {
+       "name": "plane",
+       "at": 0.6,
+       "gain": 1
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "push",
+      "side": 8
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "hammer",
+       "mood": "determined",
+       "hold": {
+        "type": "hammer",
+        "two": false,
+        "scale": 1.1
+       },
+       "at": 0
       }
      ],
      "sfx": [
       {
        "name": "knock",
-       "at": 0.35,
-       "gain": 0.5
+       "at": 0.1,
+       "gain": 0.8
       },
       {
        "name": "knock",
-       "at": 0.6,
-       "gain": 0.5
+       "at": 0.55,
+       "gain": 0.8
       }
-     ]
+     ],
+     "dur": 1.8
     },
     {
      "camera": {
@@ -1399,16 +2392,25 @@
      "act": [
       {
        "who": "giesu",
-       "do": "idle",
+       "do": "wipe",
+       "mood": "peaceful",
        "look": "camera",
-       "mood": "calm",
-       "at": 0.1
+       "hold": "none",
+       "at": 0.02
       },
       {
        "who": "giesu",
        "do": "look-up",
        "mood": "tender",
-       "at": 0.6
+       "look": "right",
+       "at": 0.62
+      }
+     ],
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.15,
+       "gain": 0.6
       }
      ]
     },
@@ -1416,7 +2418,7 @@
      "camera": {
       "size": "wide",
       "on": "giesu",
-      "move": "rise",
+      "move": "follow",
       "side": 6
      },
      "act": [
@@ -1424,18 +2426,24 @@
        "who": "giesu",
        "do": "walk",
        "to": [
-        1.6,
-        1.1
+        1.9,
+        1.2
        ],
        "face": 50,
-       "look": "none"
+       "look": "none",
+       "at": 0.02
       }
      ],
      "sfx": [
       {
        "name": "footstep",
-       "at": 0.2,
-       "gain": 0.6
+       "at": 0.1,
+       "gain": 0.7
+      },
+      {
+       "name": "footstep",
+       "at": 0.55,
+       "gain": 0.7
       }
      ],
      "post": 0.4
@@ -1443,54 +2451,271 @@
    ],
    "props": [
     {
-     "type": "table",
-     "at": [
-      0.55,
-      -0.35
-     ],
-     "scale": 0.8
-    },
-    {
      "type": "build",
      "at": [
-      0.55,
-      -0.35
+      -0.1,
+      0.55
      ],
      "parts": [
       {
        "shape": "box",
        "size": [
-        0.72,
-        0.06,
-        0.16
+        0.95,
+        0.08,
+        0.42
        ],
-       "color": "#b98550",
+       "color": "#8b6038",
        "at": [
         0,
-        0.66,
+        0.6,
         0
        ]
       },
       {
        "shape": "box",
        "size": [
-        0.3,
         0.07,
+        0.58,
         0.07
        ],
-       "color": "#7a4e2a",
+       "color": "#6f4726",
        "at": [
-        0.12,
-        0.72,
-        0.08
+        -0.4,
+        0.29,
+        -0.15
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.07,
+        0.58,
+        0.07
+       ],
+       "color": "#6f4726",
+       "at": [
+        -0.4,
+        0.29,
+        0.15
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.07,
+        0.58,
+        0.07
+       ],
+       "color": "#6f4726",
+       "at": [
+        0.4,
+        0.29,
+        -0.15
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.07,
+        0.58,
+        0.07
+       ],
+       "color": "#6f4726",
+       "at": [
+        0.4,
+        0.29,
+        0.15
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.7,
+        0.06,
+        0.17
+       ],
+       "color": "#c99a62",
+       "at": [
+        0.04,
+        0.67,
+        -0.05
+       ]
+      },
+      {
+       "shape": "ring",
+       "size": [
+        0.035,
+        0.012
+       ],
+       "color": "#e6c48c",
+       "at": [
+        -0.36,
+        0.66,
+        0.12
+       ],
+       "rot": [
+        70,
+        40,
+        0
+       ]
+      },
+      {
+       "shape": "ring",
+       "size": [
+        0.035,
+        0.012
+       ],
+       "color": "#e6c48c",
+       "at": [
+        -0.24,
+        0.66,
+        0.16
+       ],
+       "rot": [
+        20,
+        40,
+        0
+       ]
+      },
+      {
+       "shape": "ring",
+       "size": [
+        0.035,
+        0.012
+       ],
+       "color": "#e6c48c",
+       "at": [
+        0.36,
+        0.66,
+        0.1
+       ],
+       "rot": [
+        50,
+        40,
+        0
+       ]
+      },
+      {
+       "shape": "ring",
+       "size": [
+        0.035,
+        0.012
+       ],
+       "color": "#e6c48c",
+       "at": [
+        0.28,
+        0.66,
+        0.17
+       ],
+       "rot": [
+        80,
+        40,
+        0
+       ]
+      },
+      {
+       "shape": "ring",
+       "size": [
+        0.045,
+        0.014
+       ],
+       "color": "#e6c48c",
+       "at": [
+        -0.55,
+        0.03,
+        0.25
+       ],
+       "rot": [
+        90,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "ring",
+       "size": [
+        0.045,
+        0.014
+       ],
+       "color": "#e6c48c",
+       "at": [
+        -0.38,
+        0.03,
+        0.36
+       ],
+       "rot": [
+        90,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "ring",
+       "size": [
+        0.045,
+        0.014
+       ],
+       "color": "#e6c48c",
+       "at": [
+        0.5,
+        0.03,
+        0.3
+       ],
+       "rot": [
+        90,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "ring",
+       "size": [
+        0.045,
+        0.014
+       ],
+       "color": "#e6c48c",
+       "at": [
+        0.62,
+        0.03,
+        0.12
+       ],
+       "rot": [
+        90,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "ring",
+       "size": [
+        0.045,
+        0.014
+       ],
+       "color": "#e6c48c",
+       "at": [
+        -0.15,
+        0.03,
+        0.42
+       ],
+       "rot": [
+        90,
+        0,
+        0
        ]
       }
      ]
+    },
+    {
+     "type": "table",
+     "at": [
+      1.25,
+      -0.8
+     ],
+     "scale": 0.7
     }
    ],
    "music": "am-ap",
-   "musicGain": 0.65,
-   "fx": "warm"
+   "musicGain": 0.6
   },
   {
    "id": "xephang",
@@ -1502,8 +2727,8 @@
     {
      "who": "giesu",
      "at": [
-      0.15,
-      0.1
+      1.0,
+      -0.3
      ],
      "face": -20,
      "mood": "peaceful"
@@ -1520,8 +2745,8 @@
     {
      "who": "dan2",
      "at": [
-      1.25,
-      -0.55
+      2.1,
+      -0.9
      ],
      "face": -50,
      "mood": "calm"
@@ -1555,6 +2780,35 @@
        "at": 0.2,
        "gain": 0.4
       }
+     ],
+     "act": [
+      {
+       "who": "dan1",
+       "do": "walk",
+       "to": [
+        -1.3,
+        0.6
+       ],
+       "at": 0.05
+      },
+      {
+       "who": "giesu",
+       "do": "walk",
+       "to": [
+        0.15,
+        0.1
+       ],
+       "at": 0.0
+      },
+      {
+       "who": "dan2",
+       "do": "walk",
+       "to": [
+        1.25,
+        -0.55
+       ],
+       "at": 0.2
+      }
      ]
     },
     {
@@ -1587,7 +2841,7 @@
        "at": 0.4
       }
      ],
-     "dur": 1.9,
+     "dur": 1.5,
      "hush": true
     },
     {
@@ -1879,7 +3133,7 @@
        "gain": 0.6
       }
      ],
-     "dur": 2.0,
+     "dur": 1.5,
      "hush": true
     },
     {
@@ -1919,8 +3173,7 @@
    "wade": true,
    "weather": "sparkle",
    "music": "am-ap",
-   "musicGain": 0.5,
-   "fx": "warm"
+   "musicGain": 0.5
   },
   {
    "id": "troi-mo",
@@ -2062,7 +3315,7 @@
        "gain": 0.7
       }
      ],
-     "dur": 2.2,
+     "dur": 1.6,
      "hush": true
     },
     {
@@ -2146,9 +3399,9 @@
   {
    "id": "chien",
    "set": "jordan",
-   "time": "dawn",
+   "time": "day",
    "seed": 5,
-   "vo": "Hôm sau, Đức Giê-su đi tới, ông nói: | [gioan] Đây là Chiên Thiên Chúa, Đấng xóa bỏ tội trần gian. | [gioan] Tôi đã thấy, và tôi xin làm chứng: | [gioan] Người là Con Thiên Chúa.",
+   "vo": "Hôm sau, Đức Giê-su đi tới, ông nói: | [gioan] Đây là Chiên Thiên Chúa, Đấng xóa bỏ tội trần gian. | [gioan] Tôi đã thấy, và xin làm chứng: | [gioan] Người là Con Thiên Chúa.",
    "actors": [
     {
      "who": "gioan",
@@ -2276,15 +3529,14 @@
     }
    ],
    "music": "am-ap",
-   "musicGain": 0.65,
-   "fx": "warm"
+   "musicGain": 0.65
   },
   {
    "id": "ket",
    "set": "jordan",
-   "time": "sunset",
+   "time": "day",
    "seed": 5,
-   "vo": "Vậy là ông đã gặp được. | Về sau, ông còn nói: | [gioan] Người phải lớn lên, còn tôi phải nhỏ lại.",
+   "vo": "Vậy là ông đã gặp được. | Về sau, ông nói: | [gioan] Người phải lớn lên, còn tôi phải nhỏ lại.",
    "actors": [
     {
      "who": "gioan",
@@ -2378,12 +3630,11 @@
        "gain": 0.5
       }
      ],
-     "post": 1.0
+     "post": 0.3
     }
    ],
    "music": "am-ap",
-   "musicGain": 0.7,
-   "fx": "warm"
+   "musicGain": 0.7
   }
  ]
 }

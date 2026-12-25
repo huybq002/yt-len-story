@@ -13,6 +13,7 @@ for s in F['scenes']:
 P
 )
 [ ${#A[@]} = 0 ] && { echo "Mọi cảnh đã duyệt"; exit 0; }
+for s in "${A[@]}"; do rm -f $B/xem/*_${s}_*.jpg; done   # ảnh của lần soi trước mà còn thì tấm ghép có cả cú máy đã bỏ
 J=${JOBS:-4}; pids=(); for ((k=0;k<J;k++)); do g=""; for ((i=k;i<${#A[@]};i+=J)); do g+="${A[i]},"; done; [ -n "$g" ] && { U=.08,.5,.92 node tools/render.mjs still $P ${RONG:-400} ${g%,} & pids+=($!); }; done; for p in "${pids[@]}"; do wait $p; done
 STT=$(python3 -c "import json;[print('%02d_%s_'%(i+1,s['id'])) for i,s in enumerate(json.load(open('phim/$P/phim.json'))['scenes'])]")
 for s in "${A[@]}"; do t=$(grep -E "^[0-9]+_${s}_$" <<< "$STT"); python3 tools/xem.py $P $B/soi/$s.jpg 3 "$t" _0.08.jpg,_0.5.jpg,_0.92.jpg | sed -n 1p; [ -s $B/xem/$s.txt ] && sed 's/^/   CẢNH BÁO: /' $B/xem/$s.txt; done

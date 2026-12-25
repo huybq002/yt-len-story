@@ -148,6 +148,9 @@ total = t; N = int(total * SR)
 for a, b in zip(subs, subs[1:]): a[1] = min(a[1], b[0]) if b[0] > a[0] else a[1]
 json.dump({'total': total, 'scenes': scenes}, open(B + '/timeline.json', 'w'), ensure_ascii=False)
 print(f'{len(scenes)} cảnh, {sum(len(s["shots"]) for s in scenes)} cú máy, {total:.1f} giây')
+for s in scenes:   # một hình giữ lâu thì người xem phải chờ
+    for k, h in enumerate(s['shots']):
+        if h['t1'] - h['t0'] > 5 + (s is scenes[-1]): print(f'⚠️  cảnh {s["id"]} cú máy {k + 1}: giữ {h["t1"] - h["t0"]:.1f} giây, nên chia thêm cú máy hoặc cho thêm hành động')
 # ---------- phụ đề
 tc = lambda s: '%d:%02d:%05.2f' % (s // 3600, s // 60 % 60, s % 60); PW, PH = {'9:16': (1080, 1920), '16:9': (1920, 1080), '1:1': (1080, 1080), '4:5': (1080, 1350)}[F.get('format', '9:16')]; z = 1 if port else .8
 bgr = lambda h: '&H00' + h[5:7] + h[3:5] + h[1:3]; esc = lambda x: x.replace('{', '(').replace('}', ')').replace('\n', '\\N')
