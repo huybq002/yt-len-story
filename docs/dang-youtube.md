@@ -1,6 +1,6 @@
 # Tài liệu đăng YouTube
 
-**Khi nào làm:** mỗi khi người dùng duyệt một video ("video OK"), viết ngay `phim/<slug>/youtube-<slug>.md` và trích ảnh bìa `phim/<slug>/anh-bia-<slug>.jpg` (tên tệp luôn kèm tên phim, để tải về không lẫn), không đợi hỏi. Video mới gửi lần đầu để xem và góp ý thì **chưa** làm.
+**Khi nào làm:** mỗi khi dựng xong một video, viết `phim/<slug>/youtube-<slug>.md` và trích ảnh bìa `phim/<slug>/anh-bia-<slug>.jpg` (tên tệp luôn kèm tên phim, để tải về không lẫn) **trước khi gửi**, rồi gửi cùng video, không đợi hỏi và không đợi "video OK". Sửa video thì cập nhật ảnh bìa và tài liệu cho khớp.
 
 ## Luật của người dùng
 - Viết nội dung hướng đến tăng CTR, lượt xem và tương tác.

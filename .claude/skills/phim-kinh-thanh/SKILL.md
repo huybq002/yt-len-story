@@ -104,4 +104,4 @@ Ngoài danh sách của `lam-phim`, soi thêm:
 
 ## Sau khi người dùng duyệt
 
-Người dùng nói video OK → làm tài liệu đăng YouTube theo `docs/dang-youtube.md`. Video gửi lần đầu để xem và góp ý thì chưa làm.
+Dựng xong video → làm ảnh bìa và tài liệu đăng YouTube theo `docs/dang-youtube.md` trước khi gửi, rồi gửi cùng video.

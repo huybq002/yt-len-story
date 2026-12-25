@@ -33,6 +33,7 @@ Mỗi dòng là một lỗi đã từng bị chê và phải sửa. Đọc hết
 | "đang sáng, tự nhiên sang buổi chiều" | Cả phim giữ một giờ trong ngày. Chỉ đổi `time` khi lời kể của cảnh đó nói ra (sáng, chiều, tối, đêm…); không dùng `fx: "warm"` ngoài trời ban ngày vì trời ngả chiều | `check.py` chặn đổi `time` mà lời không nói; soi ảnh các cảnh cùng nơi |
 | "cảnh cần hành động thì vội, thiếu chi tiết" (Chúa làm thợ mộc) | Việc nào lời kể nhắc thì diễn đủ bằng đạo cụ và động tác thật, mỗi bước một cú máy 2–3 giây (cưa, bào, đóng búa, lau trán, gác đồ, rời đi). Không gói cả nghề vào một dáng đứng. Thiếu động tác hay đạo cụ thì thêm vào engine, đừng thay bằng lời | soi `duyet.md`; `saw plane hammer wipe scoop untie` trong `engine/actions.js` |
 | "1 cảnh giữ khá lâu" (người trong thành đổ ra đi tìm Gio-an) | Không cú máy nào quá 5 giây (cú cuối phim 6 giây). Đám đông "kéo đi" thì phải đi thật: có người chạy báo tin, bỏ đồ xuống, đi về phía máy quay, đoàn người đi trên đường, cắt 2–3 cú khác nhau | `audio.py` cảnh báo cú máy giữ quá 5 giây |
+| Video xong mà chưa có ảnh bìa và tài liệu đăng đi kèm (25/12/2026) | Gửi video kèm ảnh bìa và tài liệu đăng ngay lần đầu, không đợi "video OK" | Bước 3 của skill `kinh-thanh`, `docs/dang-youtube.md` |
 
 Bước 7 của skill (`tools/soi.sh` + `duyet.md`) bắt soi từng cảnh theo các cột này trước khi dựng.
 
