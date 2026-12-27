@@ -1,0 +1,10011 @@
+{
+ "title": "Tiệc cưới Ca-na",
+ "ending": "",
+ "format": "9:16",
+ "narrator": "ke-chuyen-nu",
+ "music": "am-ap",
+ "outro": 1.2,
+ "y-tuong": "Tiệc cưới Ca-na (Gio-an 2:1-11) kể theo mắt người múc nước, bằng búp bê len",
+ "noi": {
+  "kho": [
+   "mocan",
+   "can",
+   "dan",
+   "chum",
+   "lenh",
+   "do",
+   "muc",
+   "ket"
+  ],
+  "san": [
+   "tiec",
+   "khach",
+   "me",
+   "gio",
+   "mang",
+   "nem",
+   "khen",
+   "biet",
+   "tin"
+  ],
+  "gieng": [
+   "gieng"
+  ]
+ },
+ "cast": {
+  "maria": {
+   "type": "human",
+   "shape": "nho",
+   "robe": "#5f93ac",
+   "height": 0.94,
+   "hair": "#7a4428",
+   "veil": "#efe2cc",
+   "open": 1.0,
+   "voice": {
+    "vieneu": "Mỹ Duyên",
+    "pitch": 0,
+    "speed": 0.88,
+    "luot": 1
+   }
+  },
+  "giesu": {
+   "type": "human",
+   "shape": "cao",
+   "robe": "#f1e9da",
+   "skin": "#cd9168",
+   "sash": "#a8323a",
+   "trim": "#c9a05a",
+   "hair": "#5a3420",
+   "hairStyle": "long",
+   "beard": "#5a3420",
+   "nose": "#bd7850",
+   "voice": {
+    "vieneu": "Đức Trí",
+    "pitch": 0,
+    "speed": 0.9,
+    "luot": 1
+   }
+  },
+  "cau": {
+   "type": "human",
+   "shape": "nho",
+   "robe": "#c98a4a",
+   "height": 0.76,
+   "skin": "#d09a72",
+   "sash": "#5d7a4c",
+   "apron": "#efe6d2",
+   "hair": "#3a2418",
+   "hairStyle": "curly",
+   "hat": "bang",
+   "hatColor": "#d9b86a",
+   "nose": "#c08560",
+   "eyeSize": 1.12,
+   "voice": {
+    "vieneu": "Đoan Trang",
+    "pitch": 3,
+    "speed": 0.92
+   }
+  },
+  "gn1": {
+   "type": "human",
+   "shape": "gay",
+   "robe": "#8c7a5c",
+   "skin": "#b87a54",
+   "apron": "#e6dcc6",
+   "hair": "#2a1812",
+   "beard": "#2a1812",
+   "nose": "#a8683f"
+  },
+  "gn2": {
+   "type": "human",
+   "shape": "beo",
+   "robe": "#7a6a86",
+   "skin": "#c88c60",
+   "apron": "#e6dcc6",
+   "hair": "#3a2a20",
+   "nose": "#b87850"
+  },
+  "quantiec": {
+   "type": "human",
+   "shape": "beo",
+   "robe": "#6a4a8c",
+   "skin": "#d29a74",
+   "coat": "#8a62a8",
+   "sash": "#d8b25a",
+   "trim": "#d8b25a",
+   "hair": "#8a817a",
+   "beard": "#b8b2aa",
+   "hat": "turban",
+   "hatColor": "#d9b04a",
+   "nose": "#c08560",
+   "voice": {
+    "vieneu": "Quốc Tuấn",
+    "pitch": 0,
+    "speed": 0.9
+   }
+  },
+  "chure": {
+   "type": "human",
+   "shape": "cao",
+   "robe": "#f3ecdc",
+   "skin": "#c99068",
+   "sash": "#c9962e",
+   "trim": "#c9962e",
+   "hair": "#2a1812",
+   "beard": "#2a1812",
+   "hat": "flowers",
+   "nose": "#b87850"
+  },
+  "codau": {
+   "type": "human",
+   "shape": "nho",
+   "robe": "#b8404a",
+   "height": 0.94,
+   "skin": "#d8a07a",
+   "veil": "#f8ecd2",
+   "band": "#d8b25a",
+   "open": 1.0,
+   "hair": "#2a1812",
+   "trim": "#d8b25a"
+  },
+  "khach1": {
+   "type": "human",
+   "shape": "thuong",
+   "robe": "#4f7a96",
+   "skin": "#b87a54",
+   "sash": "#e0c080",
+   "hair": "#2a1812",
+   "beard": "#2a1812",
+   "nose": "#a8683f"
+  },
+  "khach2": {
+   "type": "human",
+   "shape": "nho",
+   "robe": "#c2604a",
+   "height": 0.94,
+   "skin": "#cf9670",
+   "veil": "#e8c46a",
+   "open": 1.0,
+   "hair": "#3a2218"
+  },
+  "khach3": {
+   "type": "human",
+   "shape": "gay",
+   "robe": "#5d8a5c",
+   "skin": "#c99068",
+   "belt": "#d8b25a",
+   "hair": "#4a2a1a",
+   "hairStyle": "curly",
+   "nose": "#b87850"
+  },
+  "phero": {
+   "type": "human",
+   "shape": "beo",
+   "robe": "#3f6486",
+   "skin": "#b87a54",
+   "belt": "#c9a86a",
+   "hair": "#8a817a",
+   "beard": "#8a817a",
+   "nose": "#a8683f"
+  },
+  "anre": {
+   "type": "human",
+   "shape": "gay",
+   "robe": "#6a7f5c",
+   "skin": "#c88c60",
+   "sash": "#d8c49a",
+   "hair": "#3a2218",
+   "beard": "#3a2218",
+   "nose": "#b87850"
+  },
+  "philip": {
+   "type": "human",
+   "shape": "cao",
+   "robe": "#a8683c",
+   "skin": "#cf9670",
+   "belt": "#5a3a22",
+   "hair": "#2a1812",
+   "nose": "#b87850"
+  },
+  "natha": {
+   "type": "human",
+   "shape": "thuong",
+   "robe": "#8a5a6a",
+   "skin": "#c99068",
+   "sash": "#e0c080",
+   "hair": "#4a2a1a",
+   "beard": "#4a2a1a",
+   "nose": "#b87850"
+  }
+ },
+ "scenes": [
+  {
+   "id": "mocan",
+   "set": "stone-home",
+   "time": "day",
+   "seed": 7,
+   "vo": "Giữa tiệc cưới đang rộn ràng, | cậu gia nhân trẻ nhìn xuống bình rượu. | Không còn một giọt. | Mà ngoài kia, khách vẫn đang nâng chén.",
+   "actors": [
+    {
+     "who": "cau",
+     "at": [
+      -0.35,
+      0.15
+     ],
+     "face": 14,
+     "mood": "calm",
+     "do": "look-down"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "cau",
+       [
+        0.45,
+        0.75,
+        0.2
+       ]
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "cau",
+       "do": "look-around",
+       "mood": "happy",
+       "at": 0.3
+      }
+     ],
+     "sfx": [
+      {
+       "name": "laugh",
+       "at": 0.1,
+       "gain": 0.35
+      },
+      {
+       "name": "drum",
+       "at": 0.2,
+       "gain": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "cau",
+       [
+        0.45,
+        0.75,
+        0.2
+       ]
+      ],
+      "move": "push",
+      "side": 6
+     },
+     "act": [
+      {
+       "who": "cau",
+       "mood": "worried",
+       "at": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": [
+       [
+        0.45,
+        0.62,
+        0.2
+       ]
+      ],
+      "move": "push",
+      "side": 0,
+      "angle": "high"
+     },
+     "sfx": [
+      {
+       "name": "thud",
+       "at": 0.1,
+       "gain": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "cau",
+      "move": "push",
+      "side": -10
+     },
+     "act": [
+      {
+       "who": "cau",
+       "do": "idle",
+       "mood": "scared",
+       "look": "right",
+       "at": 0.25
+      }
+     ],
+     "sfx": [
+      {
+       "name": "heartbeat",
+       "at": 0.3,
+       "gain": 0.6
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "stonejar",
+     "at": [
+      0.45,
+      0.2
+     ],
+     "color": "#a8643c",
+     "scale": 0.8
+    },
+    {
+     "type": "cup",
+     "at": [
+      1.05,
+      0.45
+     ]
+    }
+   ],
+   "music": "hoi-hop",
+   "musicGain": 0.5
+  },
+  {
+   "id": "tiec",
+   "set": "nazareth",
+   "time": "day",
+   "seed": 21,
+   "vo": "Đó là đám cưới ở Ca-na, | một làng nhỏ miền Ga-li-lê. | Tiệc cưới xưa kéo dài đến bảy ngày. | Cả làng múa hát.",
+   "actors": [
+    {
+     "who": "chure",
+     "at": [
+      -0.42,
+      -0.35
+     ],
+     "face": 10,
+     "mood": "joy"
+    },
+    {
+     "who": "codau",
+     "at": [
+      0.42,
+      -0.35
+     ],
+     "face": -10,
+     "mood": "happy"
+    },
+    {
+     "who": "khach1",
+     "at": [
+      -1.45,
+      0.25
+     ],
+     "face": 40,
+     "mood": "joy",
+     "do": "clap"
+    },
+    {
+     "who": "khach2",
+     "at": [
+      1.45,
+      0.15
+     ],
+     "face": -40,
+     "mood": "joy",
+     "do": "dance"
+    },
+    {
+     "who": "khach3",
+     "at": [
+      -1.7,
+      -0.75
+     ],
+     "face": 25,
+     "mood": "joy",
+     "do": "dance"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "chure",
+       "codau",
+       "khach1",
+       "khach2"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "sfx": [
+      {
+       "name": "laugh",
+       "at": 0.1,
+       "gain": 0.35
+      },
+      {
+       "name": "drum",
+       "at": 0.3,
+       "gain": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "khach2",
+       "codau"
+      ],
+      "move": "pan-right",
+      "side": 10
+     },
+     "sfx": [
+      {
+       "name": "clap",
+       "at": 0.3,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "chure",
+       "codau"
+      ],
+      "move": "push",
+      "side": 8
+     },
+     "act": [
+      {
+       "who": "khach2",
+       "place": [
+        3.0,
+        0.15
+       ]
+      },
+      {
+       "who": "chure",
+       "look": "codau",
+       "mood": "tender"
+      },
+      {
+       "who": "codau",
+       "look": "chure",
+       "mood": "happy",
+       "at": 0.3
+      }
+     ],
+     "sfx": [
+      {
+       "name": "chirp",
+       "at": 0.3,
+       "gain": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "khach1",
+       "khach3",
+       "khach2"
+      ],
+      "move": "orbit-right",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "chure",
+       "place": [
+        3.2,
+        -0.35
+       ]
+      },
+      {
+       "who": "codau",
+       "place": [
+        3.6,
+        -0.35
+       ]
+      },
+      {
+       "who": "khach1",
+       "place": [
+        -0.8,
+        0.1
+       ],
+       "do": "dance"
+      },
+      {
+       "who": "khach3",
+       "place": [
+        0.05,
+        0.55
+       ],
+       "do": "dance"
+      },
+      {
+       "who": "khach2",
+       "place": [
+        0.85,
+        0.1
+       ],
+       "do": "clap"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "clap",
+       "at": 0.2,
+       "gain": 0.5
+      },
+      {
+       "name": "drum",
+       "at": 0.5,
+       "gain": 0.3
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "build",
+     "at": [
+      0,
+      -1.7
+     ],
+     "parts": [
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.86,
+        2.4,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.714,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.568,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.422,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.275,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.129,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.983,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.837,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.691,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.545,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.398,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.252,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.106,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.0,
+        2.05,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.04,
+        2.1,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.186,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.332,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.478,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.625,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.771,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.917,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.063,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.209,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.355,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.502,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.648,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.794,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.94,
+        2.4,
+        -0.04
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "at": [
+      0,
+      -1.25
+     ],
+     "cloth": "#efe2cc"
+    },
+    {
+     "type": "bread",
+     "at": [
+      -0.4,
+      -1.2
+     ],
+     "y": 0.79,
+     "scale": 0.7
+    },
+    {
+     "type": "pot",
+     "at": [
+      0.05,
+      -1.25
+     ],
+     "y": 0.79,
+     "scale": 0.45,
+     "color": "#a8643c",
+     "fill": "#7c1830"
+    },
+    {
+     "type": "cup",
+     "at": [
+      0.45,
+      -1.13
+     ],
+     "y": 0.79,
+     "fill": "wine"
+    },
+    {
+     "type": "cup",
+     "at": [
+      0.25,
+      -1.37
+     ],
+     "y": 0.79
+    }
+   ],
+   "music": "vui",
+   "musicGain": 0.8
+  },
+  {
+   "id": "khach",
+   "set": "nazareth",
+   "time": "day",
+   "seed": 21,
+   "vo": "Trong tiệc có Đức Mẹ. | Chúa Giê-su và mấy môn đệ cũng được mời: | An-rê, Phê-rô, Phi-líp-phê, | và Na-tha-na-en, vốn là người Ca-na.",
+   "actors": [
+    {
+     "who": "maria",
+     "at": [
+      -0.55,
+      0.2
+     ],
+     "face": 18,
+     "mood": "happy",
+     "hold": "bread"
+    },
+    {
+     "who": "khach1",
+     "at": [
+      0.55,
+      0.35
+     ],
+     "face": -50,
+     "mood": "happy",
+     "look": "maria"
+    },
+    {
+     "who": "giesu",
+     "at": [
+      0,
+      -4.6
+     ],
+     "face": 0,
+     "mood": "happy"
+    },
+    {
+     "who": "phero",
+     "at": [
+      -0.95,
+      -5.1
+     ],
+     "face": 0,
+     "mood": "happy"
+    },
+    {
+     "who": "anre",
+     "at": [
+      0.95,
+      -5.2
+     ],
+     "face": 0,
+     "mood": "calm"
+    },
+    {
+     "who": "philip",
+     "at": [
+      -0.4,
+      -5.9
+     ],
+     "face": 0,
+     "mood": "joy"
+    },
+    {
+     "who": "natha",
+     "at": [
+      0.45,
+      -5.8
+     ],
+     "face": 0,
+     "mood": "calm"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": "maria",
+      "move": "push",
+      "side": -10
+     },
+     "act": [
+      {
+       "who": "maria",
+       "do": "give",
+       "at": 0.35
+      },
+      {
+       "who": "maria",
+       "look": "khach1"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "chirp",
+       "at": 0.2,
+       "gain": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "giesu",
+       "phero",
+       "anre"
+      ],
+      "move": "pull",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "maria",
+       "place": [
+        -2.8,
+        0.2
+       ]
+      },
+      {
+       "who": "khach1",
+       "place": [
+        2.8,
+        0.35
+       ]
+      },
+      {
+       "who": "giesu",
+       "do": "walk",
+       "to": [
+        0,
+        -0.2
+       ]
+      },
+      {
+       "who": "phero",
+       "do": "walk",
+       "to": [
+        -0.95,
+        -0.75
+       ]
+      },
+      {
+       "who": "anre",
+       "do": "walk",
+       "to": [
+        0.95,
+        -0.85
+       ]
+      },
+      {
+       "who": "philip",
+       "do": "walk",
+       "to": [
+        -0.42,
+        -1.5
+       ]
+      },
+      {
+       "who": "natha",
+       "do": "walk",
+       "to": [
+        0.45,
+        -1.4
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.2,
+       "gain": 0.6
+      },
+      {
+       "name": "footstep",
+       "at": 0.6,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "phero",
+       "anre",
+       "philip"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "place": [
+        3.0,
+        0.3
+       ]
+      },
+      {
+       "who": "maria",
+       "place": [
+        -3.4,
+        0.2
+       ]
+      },
+      {
+       "who": "khach1",
+       "place": [
+        3.6,
+        0.35
+       ]
+      },
+      {
+       "who": "phero",
+       "do": "wave",
+       "mood": "joy",
+       "at": 0.2
+      },
+      {
+       "who": "anre",
+       "look": "camera",
+       "mood": "happy"
+      },
+      {
+       "who": "philip",
+       "do": "nod",
+       "at": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "natha",
+      "move": "push",
+      "side": 8
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "place": [
+        2.6,
+        0.3
+       ]
+      },
+      {
+       "who": "phero",
+       "place": [
+        -2.6,
+        -0.75
+       ]
+      },
+      {
+       "who": "anre",
+       "place": [
+        2.8,
+        -0.85
+       ]
+      },
+      {
+       "who": "philip",
+       "place": [
+        -2.4,
+        -1.5
+       ]
+      },
+      {
+       "who": "natha",
+       "place": [
+        0,
+        -0.4
+       ],
+       "mood": "joy"
+      },
+      {
+       "who": "natha",
+       "do": "hand-heart",
+       "at": 0.4
+      }
+     ],
+     "post": 0.2
+    }
+   ],
+   "props": [
+    {
+     "type": "build",
+     "at": [
+      0,
+      -1.7
+     ],
+     "parts": [
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.9,
+        3.1,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.86,
+        3.15,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.754,
+        3.056,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.714,
+        3.106,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.608,
+        3.015,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.568,
+        3.065,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -1.462,
+        2.978,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.422,
+        3.028,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.315,
+        2.944,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.275,
+        2.994,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.169,
+        2.914,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.129,
+        2.964,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.023,
+        2.887,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.983,
+        2.937,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.877,
+        2.864,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.837,
+        2.914,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.731,
+        2.844,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.691,
+        2.894,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -0.585,
+        2.828,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.545,
+        2.878,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -0.438,
+        2.816,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.398,
+        2.866,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.292,
+        2.807,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.252,
+        2.857,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.146,
+        2.802,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.106,
+        2.852,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.0,
+        2.8,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.04,
+        2.85,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.146,
+        2.802,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.186,
+        2.852,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.292,
+        2.807,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.332,
+        2.857,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        0.438,
+        2.816,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.478,
+        2.866,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.585,
+        2.828,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.625,
+        2.878,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.731,
+        2.844,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.771,
+        2.894,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.877,
+        2.864,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.917,
+        2.914,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.023,
+        2.887,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.063,
+        2.937,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.169,
+        2.914,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.209,
+        2.964,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.315,
+        2.944,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.355,
+        2.994,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        1.462,
+        2.978,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.502,
+        3.028,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.608,
+        3.015,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.648,
+        3.065,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.754,
+        3.056,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.794,
+        3.106,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.9,
+        3.1,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.94,
+        3.15,
+        -0.04
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "at": [
+      -2.6,
+      -1.2
+     ],
+     "cloth": "#efe2cc"
+    }
+   ],
+   "music": "am-ap",
+   "musicGain": 0.7
+  },
+  {
+   "id": "can",
+   "set": "stone-home",
+   "time": "day",
+   "seed": 7,
+   "vo": "Thế rồi, rượu cạn. | Người làm nhìn nhau. | Cưới mà hết rượu thì xấu hổ cả làng. | [cau] Biết thưa với ai bây giờ?",
+   "actors": [
+    {
+     "who": "cau",
+     "at": [
+      0.05,
+      0.35
+     ],
+     "face": 0,
+     "mood": "worried"
+    },
+    {
+     "who": "gn1",
+     "at": [
+      -0.95,
+      -0.35
+     ],
+     "face": 45,
+     "mood": "worried",
+     "look": "cau"
+    },
+    {
+     "who": "gn2",
+     "at": [
+      1.0,
+      -0.45
+     ],
+     "face": -45,
+     "mood": "worried",
+     "look": "cau"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "gn1",
+       "cau",
+       "gn2"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "cau",
+       "do": "shrug",
+       "at": 0.3
+      }
+     ],
+     "sfx": [
+      {
+       "name": "suspense",
+       "at": 0.1,
+       "gain": 0.45
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "gn1",
+       "gn2"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "cau",
+       "place": [
+        -3.2,
+        0.6
+       ]
+      },
+      {
+       "who": "gn1",
+       "place": [
+        -0.55,
+        -0.35
+       ]
+      },
+      {
+       "who": "gn1",
+       "look": "gn2",
+       "do": "shake",
+       "at": 0.2
+      },
+      {
+       "who": "gn2",
+       "place": [
+        0.6,
+        -0.45
+       ]
+      },
+      {
+       "who": "gn2",
+       "look": "gn1",
+       "do": "shake",
+       "at": 0.45
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "cau",
+      "move": "push",
+      "side": 12
+     },
+     "act": [
+      {
+       "who": "cau",
+       "place": [
+        0,
+        0.2
+       ],
+       "do": "sad",
+       "mood": "sad"
+      },
+      {
+       "who": "gn1",
+       "place": [
+        -0.95,
+        -0.35
+       ]
+      },
+      {
+       "who": "gn2",
+       "place": [
+        1.0,
+        -0.45
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.3,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "cau",
+      "move": "push",
+      "side": -8
+     },
+     "act": [
+      {
+       "who": "cau",
+       "do": "hand-heart",
+       "mood": "scared",
+       "look": "up"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "stonejar",
+     "at": [
+      -0.55,
+      0.55
+     ],
+     "color": "#a8643c",
+     "scale": 0.6
+    }
+   ],
+   "music": "hoi-hop",
+   "musicGain": 0.5
+  },
+  {
+   "id": "me",
+   "set": "nazareth",
+   "time": "day",
+   "seed": 21,
+   "vo": "Nhưng Đức Mẹ đã nhìn thấy gương mặt ấy. | Người đến bên con, nói nhỏ: | [maria] Họ hết rượu rồi.",
+   "actors": [
+    {
+     "who": "maria",
+     "at": [
+      -1.0,
+      0.15
+     ],
+     "face": -50,
+     "mood": "worried",
+     "look": "cau"
+    },
+    {
+     "who": "cau",
+     "at": [
+      -2.1,
+      0.4
+     ],
+     "face": 40,
+     "mood": "worried",
+     "hold": "cup",
+     "look": "down"
+    },
+    {
+     "who": "giesu",
+     "at": [
+      0.65,
+      -0.1
+     ],
+     "face": -25,
+     "mood": "happy",
+     "do": "sit"
+    },
+    {
+     "who": "phero",
+     "at": [
+      1.75,
+      -0.55
+     ],
+     "face": -35,
+     "mood": "happy",
+     "do": "sit",
+     "look": "giesu"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "maria",
+       "cau"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "maria",
+       "mood": "tender",
+       "at": 0.5
+      },
+      {
+       "who": "cau",
+       "mood": "sad"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.4,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "maria",
+       "giesu"
+      ],
+      "move": "pan-right",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "cau",
+       "place": [
+        -3.2,
+        0.35
+       ]
+      },
+      {
+       "who": "maria",
+       "do": "walk",
+       "to": [
+        -0.38,
+        0.12
+       ],
+       "face": "giesu"
+      },
+      {
+       "who": "maria",
+       "look": "giesu"
+      },
+      {
+       "who": "giesu",
+       "look": "maria",
+       "at": 0.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.1,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "maria",
+      "move": "push",
+      "side": 34
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "place": [
+        2.8,
+        -0.3
+       ]
+      },
+      {
+       "who": "phero",
+       "place": [
+        3.8,
+        -0.6
+       ]
+      },
+      {
+       "who": "maria",
+       "mood": "worried",
+       "at": 0.1
+      },
+      {
+       "who": "maria",
+       "do": "nod",
+       "at": 0.45
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "build",
+     "at": [
+      0,
+      -1.7
+     ],
+     "parts": [
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.86,
+        2.4,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.714,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.568,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.422,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.275,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.129,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.983,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.837,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.691,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.545,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.398,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.252,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.106,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.0,
+        2.05,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.04,
+        2.1,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.186,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.332,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.478,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.625,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.771,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.917,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.063,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.209,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.355,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.502,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.648,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.794,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.94,
+        2.4,
+        -0.04
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "at": [
+      1.15,
+      -1.0
+     ],
+     "cloth": "#efe2cc"
+    },
+    {
+     "type": "bread",
+     "at": [
+      0.7499999999999999,
+      -0.95
+     ],
+     "y": 0.79,
+     "scale": 0.7
+    },
+    {
+     "type": "pot",
+     "at": [
+      1.2,
+      -1.0
+     ],
+     "y": 0.79,
+     "scale": 0.45,
+     "color": "#a8643c",
+     "fill": "#7c1830"
+    },
+    {
+     "type": "cup",
+     "at": [
+      1.5999999999999999,
+      -0.88
+     ],
+     "y": 0.79,
+     "fill": "wine"
+    },
+    {
+     "type": "cup",
+     "at": [
+      1.4,
+      -1.12
+     ],
+     "y": 0.79
+    },
+    {
+     "type": "table",
+     "at": [
+      -1.6,
+      -1.45
+     ],
+     "cloth": "#efe2cc"
+    }
+   ],
+   "music": "bi-an",
+   "musicGain": 0.45
+  },
+  {
+   "id": "gio",
+   "set": "nazareth",
+   "time": "day",
+   "seed": 21,
+   "vo": "Nhưng Người đáp: | [giesu] Thưa Bà, chuyện ấy can gì đến Bà và con? | [giesu] Giờ của con chưa đến. | Đức Mẹ không nài thêm.",
+   "actors": [
+    {
+     "who": "giesu",
+     "at": [
+      0.45,
+      0.1
+     ],
+     "face": -30,
+     "mood": "calm",
+     "do": "idle",
+     "look": "maria"
+    },
+    {
+     "who": "maria",
+     "at": [
+      -0.55,
+      0.15
+     ],
+     "face": 35,
+     "mood": "worried",
+     "look": "giesu"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "maria",
+       "giesu"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "mood": "tender",
+       "at": 0.4
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.2,
+       "gain": 0.35
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "giesu",
+      "move": "push",
+      "side": -30
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "hand-heart",
+       "mood": "calm",
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "push",
+      "side": 8,
+      "angle": "low"
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "idle",
+       "mood": "peaceful",
+       "at": 0.2
+      }
+     ],
+     "sfx": [
+      {
+       "name": "swell",
+       "at": 0.2,
+       "gain": 0.35
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "maria",
+      "move": "push",
+      "side": 10
+     },
+     "act": [
+      {
+       "who": "maria",
+       "mood": "peaceful",
+       "do": "nod",
+       "at": 0.35,
+       "face": 30
+      }
+     ],
+     "post": 0.2
+    }
+   ],
+   "props": [
+    {
+     "type": "build",
+     "at": [
+      0,
+      -1.7
+     ],
+     "parts": [
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.86,
+        2.4,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.714,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.568,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.422,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.275,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.129,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.983,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.837,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.691,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.545,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.398,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.252,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.106,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.0,
+        2.05,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.04,
+        2.1,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.186,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.332,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.478,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.625,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.771,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.917,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.063,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.209,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.355,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.502,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.648,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.794,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.94,
+        2.4,
+        -0.04
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "at": [
+      1.15,
+      -1.0
+     ],
+     "cloth": "#efe2cc"
+    },
+    {
+     "type": "bread",
+     "at": [
+      0.7499999999999999,
+      -0.95
+     ],
+     "y": 0.79,
+     "scale": 0.7
+    },
+    {
+     "type": "pot",
+     "at": [
+      1.2,
+      -1.0
+     ],
+     "y": 0.79,
+     "scale": 0.45,
+     "color": "#a8643c",
+     "fill": "#7c1830"
+    },
+    {
+     "type": "cup",
+     "at": [
+      1.5999999999999999,
+      -0.88
+     ],
+     "y": 0.79,
+     "fill": "wine"
+    },
+    {
+     "type": "cup",
+     "at": [
+      1.4,
+      -1.12
+     ],
+     "y": 0.79
+    },
+    {
+     "type": "table",
+     "at": [
+      -1.6,
+      -1.45
+     ],
+     "cloth": "#efe2cc"
+    }
+   ],
+   "music": "bi-an",
+   "musicGain": 0.45
+  },
+  {
+   "id": "dan",
+   "set": "stone-home",
+   "time": "day",
+   "seed": 7,
+   "vo": "Rồi Người quay sang các gia nhân: | [maria] Người bảo gì, các con cứ làm theo. | Cậu gật đầu, dù chưa hiểu gì.",
+   "actors": [
+    {
+     "who": "maria",
+     "at": [
+      -0.75,
+      0.05
+     ],
+     "face": 40,
+     "mood": "tender",
+     "look": "cau"
+    },
+    {
+     "who": "cau",
+     "at": [
+      0.45,
+      0.35
+     ],
+     "face": -45,
+     "mood": "worried",
+     "look": "maria"
+    },
+    {
+     "who": "gn1",
+     "at": [
+      1.25,
+      -0.45
+     ],
+     "face": -40,
+     "mood": "calm",
+     "look": "maria"
+    },
+    {
+     "who": "gn2",
+     "at": [
+      -1.65,
+      -0.7
+     ],
+     "face": 45,
+     "mood": "calm",
+     "look": "maria"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "maria",
+       "cau",
+       "gn1"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "maria",
+       "do": "talk",
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "maria",
+      "move": "push",
+      "side": 20
+     },
+     "act": [
+      {
+       "who": "maria",
+       "do": "hand-heart",
+       "mood": "determined",
+       "at": 0.2
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.3,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "cau",
+      "move": "push",
+      "side": -22
+     },
+     "act": [
+      {
+       "who": "cau",
+       "face": -25,
+       "do": "nod",
+       "mood": "calm",
+       "at": 0.2
+      },
+      {
+       "who": "cau",
+       "mood": "worried",
+       "at": 0.65
+      }
+     ],
+     "post": 0.2
+    }
+   ],
+   "music": "am-ap",
+   "musicGain": 0.5
+  },
+  {
+   "id": "chum",
+   "set": "stone-home",
+   "time": "day",
+   "seed": 7,
+   "vo": "Mà gần đó có sáu chum đá lớn, | để rửa tay theo nghi thức thanh tẩy. | Mỗi chum cỡ một trăm lít.",
+   "actors": [
+    {
+     "who": "gn2",
+     "at": [
+      -0.14,
+      -0.07
+     ],
+     "face": 88,
+     "mood": "calm",
+     "look": "down",
+     "hold": {
+      "type": "bowl",
+      "pour": true,
+      "two": false,
+      "color": "#a8764a",
+      "fill": "#6fb4d6",
+      "yaw": 95,
+      "arc": 0.18,
+      "fall": 0.36
+     }
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       [
+        -1.45,
+        0.7,
+        -1.25
+       ],
+       [
+        1.48,
+        0.7,
+        -1.2
+       ],
+       [
+        0.48,
+        0.6,
+        -0.12
+       ]
+      ],
+      "move": "pan-right",
+      "side": 0,
+      "tilt": 4
+     },
+     "act": [
+      {
+       "who": "gn2",
+       "place": [
+        -4.5,
+        0.3
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.1,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "gn2",
+       [
+        0.48,
+        0.8,
+        -0.12
+       ]
+      ],
+      "move": "push",
+      "side": 34
+     },
+     "act": [
+      {
+       "who": "gn2",
+       "place": [
+        -0.14,
+        -0.07
+       ],
+       "do": "pour",
+       "at": 0
+      },
+      {
+       "who": "gn2",
+       "mood": "happy",
+       "at": 0.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "splash",
+       "at": 0.3,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": [
+       [
+        0.48,
+        0.75,
+        -0.12
+       ]
+      ],
+      "move": "push",
+      "side": 0,
+      "angle": "high",
+      "tilt": 18
+     },
+     "act": [
+      {
+       "who": "gn2",
+       "place": [
+        -4.5,
+        0.3
+       ],
+       "do": "idle"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "splash",
+       "at": 0.4,
+       "gain": 0.35
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "stonejar",
+     "at": [
+      -1.45,
+      -1.25
+     ],
+     "fill": "water",
+     "level": 0.3,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      -0.72,
+      -1.45
+     ],
+     "fill": "water",
+     "level": 0.3,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.02,
+      -1.3
+     ],
+     "fill": "water",
+     "level": 0.3,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.76,
+      -1.45
+     ],
+     "fill": "water",
+     "level": 0.3,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      1.48,
+      -1.2
+     ],
+     "fill": "water",
+     "level": 0.3,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.48,
+      -0.12
+     ],
+     "fill": "water",
+     "level": 0.3,
+     "scale": 1.0
+    }
+   ],
+   "music": "bi-an",
+   "musicGain": 0.5
+  },
+  {
+   "id": "lenh",
+   "set": "stone-home",
+   "time": "day",
+   "seed": 7,
+   "vo": "Thế rồi Chúa Giê-su đến bên những chiếc chum. | [giesu] Hãy đổ đầy nước vào các chum. | Nước ư? Nhà đang thiếu rượu cơ mà!",
+   "actors": [
+    {
+     "who": "giesu",
+     "at": [
+      -1.55,
+      0.25
+     ],
+     "face": 70,
+     "mood": "calm"
+    },
+    {
+     "who": "cau",
+     "at": [
+      1.2,
+      0.45
+     ],
+     "face": -60,
+     "mood": "worried",
+     "look": "giesu"
+    },
+    {
+     "who": "gn1",
+     "at": [
+      1.85,
+      -0.4
+     ],
+     "face": -55,
+     "mood": "calm",
+     "look": "giesu"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       [
+        -0.5,
+        0.75,
+        0.2
+       ],
+       [
+        1.1,
+        0.75,
+        0.45
+       ]
+      ],
+      "move": "push",
+      "side": 0,
+      "tilt": 8
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "walk",
+       "to": [
+        -0.55,
+        0.2
+       ],
+       "in": 1.8
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.2,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "push",
+      "side": 24
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "point",
+       "at": 0.4,
+       "face": 18,
+       "mood": "tender"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "swell",
+       "at": 0.1,
+       "gain": 0.35
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "cau",
+      "move": "push",
+      "side": -20
+     },
+     "act": [
+      {
+       "who": "cau",
+       "face": -22,
+       "look": "camera",
+       "mood": "surprised",
+       "at": 0.1
+      },
+      {
+       "who": "cau",
+       "do": "shrug",
+       "at": 0.45
+      },
+      {
+       "who": "cau",
+       "mood": "worried",
+       "at": 0.6
+      }
+     ],
+     "post": 0.2
+    }
+   ],
+   "props": [
+    {
+     "type": "stonejar",
+     "at": [
+      -1.45,
+      -1.25
+     ],
+     "fill": "water",
+     "level": 0.3,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      -0.72,
+      -1.45
+     ],
+     "fill": "water",
+     "level": 0.3,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.02,
+      -1.3
+     ],
+     "fill": "water",
+     "level": 0.3,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.76,
+      -1.45
+     ],
+     "fill": "water",
+     "level": 0.3,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      1.48,
+      -1.2
+     ],
+     "fill": "water",
+     "level": 0.3,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.48,
+      -0.12
+     ],
+     "fill": "water",
+     "level": 0.3,
+     "scale": 1.0
+    }
+   ],
+   "music": "hoi-hop",
+   "musicGain": 0.4
+  },
+  {
+   "id": "gieng",
+   "set": "nazareth",
+   "time": "day",
+   "seed": 33,
+   "vo": "Nhưng cậu vẫn làm theo. | Cậu chạy ra giếng, | thả gàu xuống thật sâu, | kéo lên nặng trĩu, | rồi ì ạch xách về.",
+   "actors": [
+    {
+     "who": "cau",
+     "at": [
+      1.6,
+      0.55
+     ],
+     "face": -60,
+     "mood": "determined",
+     "hold": "bucket"
+    },
+    {
+     "who": "gn1",
+     "at": [
+      3.4,
+      -0.5
+     ],
+     "face": -60,
+     "mood": "calm",
+     "hold": "bucket"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": "cau",
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "cau",
+       "do": "nod",
+       "at": 0.2
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.5,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "cau",
+       [
+        -0.65,
+        1.0,
+        -0.45
+       ]
+      ],
+      "move": "pan-left",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "cau",
+       "do": "run",
+       "to": [
+        0.3,
+        0.0
+       ],
+       "in": 1.6
+      },
+      {
+       "who": "gn1",
+       "do": "walk",
+       "to": [
+        1.3,
+        -0.2
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.1,
+       "gain": 0.8
+      },
+      {
+       "name": "footstep",
+       "at": 0.45,
+       "gain": 0.8
+      },
+      {
+       "name": "footstep",
+       "at": 0.75,
+       "gain": 0.8
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "cau",
+       [
+        -0.65,
+        0.9,
+        -0.45
+       ]
+      ],
+      "move": "push",
+      "side": -8,
+      "angle": "high"
+     },
+     "act": [
+      {
+       "who": "cau",
+       "place": [
+        0.12,
+        -0.1
+       ],
+       "face": -75,
+       "snap": true,
+       "hold": "none",
+       "do": "pull",
+       "look": [
+        -0.65,
+        0.6,
+        -0.45
+       ]
+      },
+      {
+       "who": "gn1",
+       "place": [
+        2.6,
+        -0.2
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "name": "splash",
+       "at": 0.65,
+       "gain": 0.45
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": [
+       "cau"
+      ],
+      "move": "rise",
+      "side": 14
+     },
+     "act": [
+      {
+       "who": "cau",
+       "do": "pull",
+       "mood": "determined",
+       "face": -40
+      }
+     ],
+     "sfx": [
+      {
+       "name": "cloth",
+       "at": 0.3,
+       "gain": 0.5
+      },
+      {
+       "name": "breath",
+       "at": 0.6,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "cau",
+      "move": "pull",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "cau",
+       "hold": "bucket",
+       "do": "walk",
+       "face": 0,
+       "to": [
+        0.5,
+        1.3
+       ],
+       "mood": "tired",
+       "in": 2.4
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.2,
+       "gain": 0.7
+      },
+      {
+       "name": "footstep",
+       "at": 0.55,
+       "gain": 0.7
+      },
+      {
+       "name": "splash",
+       "at": 0.75,
+       "gain": 0.25
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "well",
+     "at": [
+      -0.65,
+      -0.45
+     ],
+     "id": "gieng"
+    }
+   ],
+   "music": "phieu-luu",
+   "musicGain": 0.6
+  },
+  {
+   "id": "do",
+   "set": "stone-home",
+   "time": "day",
+   "seed": 7,
+   "vo": "Ào! Một xô nước vào chum. | Hết chuyến này đến chuyến khác, | Những sáu chum cơ mà! | Tay cậu mỏi rã rời. | Cậu vẫn đổ, tới khi nước đầy miệng chum.",
+   "actors": [
+    {
+     "who": "cau",
+     "at": [
+      -0.12,
+      -0.02
+     ],
+     "face": 92,
+     "mood": "determined",
+     "hold": {
+      "type": "bowl",
+      "pour": true,
+      "two": false,
+      "color": "#a8764a",
+      "fill": "#6fb4d6",
+      "yaw": 100,
+      "arc": 0.3,
+      "fall": 0.3
+     },
+     "look": [
+      0.48,
+      0.7,
+      -0.12
+     ]
+    },
+    {
+     "who": "gn1",
+     "at": [
+      -1.2,
+      -0.85
+     ],
+     "face": -35,
+     "mood": "calm",
+     "hold": {
+      "type": "bowl",
+      "pour": true,
+      "two": false,
+      "color": "#a8764a",
+      "fill": "#6fb4d6",
+      "yaw": -35,
+      "arc": 0.3,
+      "fall": 0.4
+     }
+    },
+    {
+     "who": "gn2",
+     "at": [
+      1.6,
+      -0.65
+     ],
+     "face": -15,
+     "mood": "calm",
+     "hold": {
+      "type": "bowl",
+      "pour": true,
+      "two": false,
+      "color": "#a8764a",
+      "fill": "#6fb4d6",
+      "yaw": -15,
+      "arc": 0.3,
+      "fall": 0.4
+     }
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "cau",
+       [
+        0.48,
+        0.8,
+        -0.12
+       ]
+      ],
+      "move": "push",
+      "side": 34
+     },
+     "act": [
+      {
+       "who": "cau",
+       "do": "pour",
+       "at": 0
+      }
+     ],
+     "sfx": [
+      {
+       "name": "splash",
+       "at": 0.1,
+       "gain": 0.8
+      },
+      {
+       "name": "splash",
+       "at": 0.55,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       [
+        -1.2,
+        0.75,
+        -0.85
+       ],
+       [
+        1.6,
+        0.75,
+        -0.65
+       ],
+       [
+        -0.12,
+        0.6,
+        -0.02
+       ]
+      ],
+      "move": "pan-left",
+      "side": 0,
+      "tilt": 4
+     },
+     "act": [
+      {
+       "who": "gn1",
+       "do": "pour",
+       "at": 0.1
+      },
+      {
+       "who": "cau",
+       "do": "pour"
+      },
+      {
+       "who": "gn2",
+       "do": "pour",
+       "at": 0.3
+      }
+     ],
+     "sfx": [
+      {
+       "name": "splash",
+       "at": 0.2,
+       "gain": 0.6
+      },
+      {
+       "name": "splash",
+       "at": 0.6,
+       "gain": 0.6
+      },
+      {
+       "name": "footstep",
+       "at": 0.4,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       [
+        -1.45,
+        0.8,
+        -1.25
+       ],
+       [
+        1.48,
+        0.8,
+        -1.2
+       ],
+       [
+        0.48,
+        0.6,
+        -0.12
+       ]
+      ],
+      "move": "push",
+      "side": 0,
+      "tilt": 4
+     },
+     "act": [
+      {
+       "who": "cau",
+       "place": [
+        -4.5,
+        0.15
+       ],
+       "do": "idle"
+      },
+      {
+       "who": "gn1",
+       "place": [
+        -4.8,
+        -0.6
+       ],
+       "do": "idle"
+      },
+      {
+       "who": "gn2",
+       "place": [
+        4.8,
+        -0.45
+       ],
+       "do": "idle"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "splash",
+       "at": 0.3,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "cau",
+      "move": "push",
+      "side": 10
+     },
+     "act": [
+      {
+       "who": "cau",
+       "place": [
+        -0.3,
+        0.2
+       ],
+       "face": 10,
+       "hold": "none",
+       "do": "exhale",
+       "mood": "tired",
+       "look": "camera",
+       "snap": true
+      }
+     ],
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.2,
+       "gain": 0.8
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "cau",
+       [
+        0.48,
+        0.8,
+        -0.12
+       ]
+      ],
+      "move": "push",
+      "side": 28,
+      "angle": "high"
+     },
+     "act": [
+      {
+       "who": "cau",
+       "place": [
+        -0.12,
+        -0.02
+       ],
+       "face": 92,
+       "hold": {
+        "type": "bowl",
+        "pour": true,
+        "two": false,
+        "color": "#a8764a",
+        "fill": "#6fb4d6",
+        "yaw": 100,
+        "arc": 0.3,
+        "fall": 0.3
+       },
+       "do": "pour",
+       "mood": "happy",
+       "look": [
+        0.48,
+        0.7,
+        -0.12
+       ],
+       "snap": true
+      }
+     ],
+     "sfx": [
+      {
+       "name": "splash",
+       "at": 0.15,
+       "gain": 0.7
+      }
+     ],
+     "post": 0.3
+    }
+   ],
+   "props": [
+    {
+     "type": "stonejar",
+     "at": [
+      -1.45,
+      -1.25
+     ],
+     "fill": "water",
+     "level": 0.6,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      -0.72,
+      -1.45
+     ],
+     "fill": "water",
+     "level": 0.6,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.02,
+      -1.3
+     ],
+     "fill": "water",
+     "level": 0.6,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.76,
+      -1.45
+     ],
+     "fill": "water",
+     "level": 0.6,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      1.48,
+      -1.2
+     ],
+     "fill": "water",
+     "level": 0.6,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.48,
+      -0.12
+     ],
+     "fill": "water",
+     "level": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "music": "phieu-luu",
+   "musicGain": 0.55
+  },
+  {
+   "id": "muc",
+   "set": "stone-home",
+   "time": "day",
+   "seed": 7,
+   "vo": "[giesu] Bây giờ, múc ra đem cho ông quản tiệc. | Cậu múc đầy một chén. | [cau] Đem nước lã cho ông quản tiệc ư?",
+   "actors": [
+    {
+     "who": "giesu",
+     "at": [
+      -0.75,
+      0.0
+     ],
+     "face": 45,
+     "mood": "calm",
+     "look": "cau"
+    },
+    {
+     "who": "cau",
+     "at": [
+      0.95,
+      0.2
+     ],
+     "face": -60,
+     "mood": "worried",
+     "look": "giesu",
+     "hold": {
+      "type": "cup",
+      "two": false,
+      "fill": "water"
+     }
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "push",
+      "side": 24
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "face": 20,
+       "do": "talk",
+       "mood": "tender",
+       "at": 0.2
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.1,
+       "gain": 0.35
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "cau",
+       [
+        0.48,
+        0.8,
+        -0.12
+       ]
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "cau",
+       "do": "scoop",
+       "face": -70,
+       "look": [
+        0.48,
+        0.8,
+        -0.12
+       ],
+       "snap": true
+      },
+      {
+       "who": "cau",
+       "do": "hold",
+       "at": 0.65
+      }
+     ],
+     "sfx": [
+      {
+       "name": "splash",
+       "at": 0.3,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "cau",
+      "move": "push",
+      "side": 12
+     },
+     "act": [
+      {
+       "who": "cau",
+       "do": "hold",
+       "face": -20,
+       "look": "camera",
+       "mood": "scared"
+      },
+      {
+       "who": "cau",
+       "look": "down",
+       "at": 0.55
+      }
+     ],
+     "sfx": [
+      {
+       "name": "heartbeat",
+       "at": 0.4,
+       "gain": 0.5
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "stonejar",
+     "at": [
+      -1.45,
+      -1.25
+     ],
+     "fill": "water",
+     "level": 1.0,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      -0.72,
+      -1.45
+     ],
+     "fill": "water",
+     "level": 1.0,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.02,
+      -1.3
+     ],
+     "fill": "water",
+     "level": 1.0,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.76,
+      -1.45
+     ],
+     "fill": "water",
+     "level": 1.0,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      1.48,
+      -1.2
+     ],
+     "fill": "water",
+     "level": 1.0,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.48,
+      -0.12
+     ],
+     "fill": "water",
+     "level": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "music": "bi-an",
+   "musicGain": 0.45
+  },
+  {
+   "id": "mang",
+   "set": "nazareth",
+   "time": "day",
+   "seed": 21,
+   "vo": "Thế là cậu bưng chén, | len qua đám khách đang nhảy múa. | Tim đập thình thịch. | Nhỡ ông ấy nổi giận thì sao?",
+   "actors": [
+    {
+     "who": "cau",
+     "at": [
+      -1.7,
+      0.35
+     ],
+     "face": 65,
+     "mood": "worried",
+     "hold": {
+      "type": "cup",
+      "two": false,
+      "fill": "water"
+     }
+    },
+    {
+     "who": "khach1",
+     "at": [
+      -0.8,
+      -0.75
+     ],
+     "face": 20,
+     "mood": "joy",
+     "do": "dance"
+    },
+    {
+     "who": "khach2",
+     "at": [
+      0.85,
+      -0.85
+     ],
+     "face": -20,
+     "mood": "joy",
+     "do": "clap"
+    },
+    {
+     "who": "khach3",
+     "at": [
+      -1.9,
+      -0.55
+     ],
+     "face": 30,
+     "mood": "joy",
+     "do": "dance"
+    },
+    {
+     "who": "quantiec",
+     "at": [
+      1.55,
+      0.25
+     ],
+     "face": -60,
+     "mood": "happy",
+     "look": "khach2"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": "cau",
+      "move": "push",
+      "side": 10
+     },
+     "act": [
+      {
+       "who": "cau",
+       "look": "right"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "laugh",
+       "at": 0.2,
+       "gain": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "wide",
+      "on": [
+       "cau",
+       "khach1",
+       "khach2"
+      ],
+      "move": "pan-right",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "cau",
+       "do": "walk",
+       "to": [
+        0.1,
+        0.4
+       ],
+       "in": 2.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "drum",
+       "at": 0.3,
+       "gain": 0.3
+      },
+      {
+       "name": "footstep",
+       "at": 0.5,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": [
+       "cau"
+      ],
+      "move": "push",
+      "side": 0,
+      "angle": "high"
+     },
+     "act": [
+      {
+       "who": "cau",
+       "look": "down"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "heartbeat",
+       "at": 0.15,
+       "gain": 0.9
+      },
+      {
+       "name": "heartbeat",
+       "at": 0.6,
+       "gain": 0.9
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "cau",
+       "quantiec"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "cau",
+       "do": "walk",
+       "to": [
+        0.35,
+        0.35
+       ],
+       "look": "quantiec",
+       "in": 1.6
+      },
+      {
+       "who": "cau",
+       "mood": "scared",
+       "at": 0.5
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.2,
+       "gain": 0.4
+      }
+     ],
+     "post": 0.2
+    }
+   ],
+   "props": [
+    {
+     "type": "build",
+     "at": [
+      0,
+      -1.7
+     ],
+     "parts": [
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.86,
+        2.4,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.714,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.568,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.422,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.275,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.129,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.983,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.837,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.691,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.545,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.398,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.252,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.106,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.0,
+        2.05,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.04,
+        2.1,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.186,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.332,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.478,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.625,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.771,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.917,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.063,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.209,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.355,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.502,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.648,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.794,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.94,
+        2.4,
+        -0.04
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "at": [
+      2.5,
+      -1.1
+     ],
+     "cloth": "#efe2cc"
+    }
+   ],
+   "music": "hoi-hop",
+   "musicGain": 0.5
+  },
+  {
+   "id": "nem",
+   "set": "nazareth",
+   "time": "day",
+   "seed": 21,
+   "vo": "Rồi ông quản tiệc đón lấy chén, | đưa lên môi nếm thử... | | Trong chén không còn là nước lã. | Đó là rượu!",
+   "actors": [
+    {
+     "who": "quantiec",
+     "at": [
+      0.35,
+      0.2
+     ],
+     "face": -30,
+     "mood": "happy",
+     "look": "cau"
+    },
+    {
+     "who": "cau",
+     "at": [
+      -0.65,
+      0.35
+     ],
+     "face": 55,
+     "mood": "worried",
+     "hold": {
+      "type": "cup",
+      "two": false,
+      "fill": "water"
+     },
+     "look": "quantiec"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "cau",
+       "quantiec"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "cau",
+       "do": "give",
+       "at": 0.15
+      },
+      {
+       "who": "cau",
+       "hold": "none",
+       "do": "hand-heart",
+       "at": 0.7
+      },
+      {
+       "who": "quantiec",
+       "hold": {
+        "type": "cup",
+        "two": false,
+        "fill": "water"
+       },
+       "do": "hold",
+       "at": 0.7
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "quantiec",
+      "move": "push",
+      "side": -10
+     },
+     "act": [
+      {
+       "who": "quantiec",
+       "hold": {
+        "type": "cup",
+        "two": false,
+        "fill": "water"
+       },
+       "do": "drink",
+       "face": -10,
+       "mood": "calm",
+       "at": 0.2
+      }
+     ],
+     "sfx": [
+      {
+       "name": "breath",
+       "at": 0.5,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "quantiec",
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "quantiec",
+       "do": "idle",
+       "hold": {
+        "type": "cup",
+        "two": false,
+        "fill": "wine"
+       },
+       "mood": "awe",
+       "at": 0.3,
+       "look": "camera"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "shimmer",
+       "at": 0.3,
+       "gain": 0.7
+      }
+     ],
+     "dur": 1.6,
+     "hush": true
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": [
+       "quantiec"
+      ],
+      "move": "push",
+      "side": 16,
+      "tilt": 8,
+      "shift": [
+       -0.16,
+       -0.06
+      ]
+     },
+     "act": [
+      {
+       "who": "quantiec",
+       "do": "give",
+       "hold": {
+        "type": "cup",
+        "two": false,
+        "fill": "wine"
+       },
+       "look": "camera",
+       "mood": "surprised"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "choir",
+       "at": 0.1,
+       "gain": 0.45
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "quantiec",
+      "move": "push",
+      "side": 12
+     },
+     "act": [
+      {
+       "who": "quantiec",
+       "do": "hold",
+       "look": "cau",
+       "mood": "joy",
+       "at": 0.15
+      }
+     ],
+     "sfx": [
+      {
+       "name": "swell",
+       "at": 0.1,
+       "gain": 0.5
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "build",
+     "at": [
+      0,
+      -1.7
+     ],
+     "parts": [
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.86,
+        2.4,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.714,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.568,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.422,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.275,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.129,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.983,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.837,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.691,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.545,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.398,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.252,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.106,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.0,
+        2.05,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.04,
+        2.1,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.186,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.332,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.478,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.625,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.771,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.917,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.063,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.209,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.355,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.502,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.648,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.794,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.94,
+        2.4,
+        -0.04
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "at": [
+      1.9,
+      -0.9
+     ],
+     "cloth": "#efe2cc"
+    },
+    {
+     "type": "bread",
+     "at": [
+      1.5,
+      -0.85
+     ],
+     "y": 0.79,
+     "scale": 0.7
+    },
+    {
+     "type": "pot",
+     "at": [
+      1.95,
+      -0.9
+     ],
+     "y": 0.79,
+     "scale": 0.45,
+     "color": "#a8643c",
+     "fill": "#7c1830"
+    },
+    {
+     "type": "cup",
+     "at": [
+      2.35,
+      -0.78
+     ],
+     "y": 0.79,
+     "fill": "wine"
+    },
+    {
+     "type": "cup",
+     "at": [
+      2.15,
+      -1.02
+     ],
+     "y": 0.79
+    }
+   ],
+   "music": "phep-thuat",
+   "musicGain": 0.6,
+   "weather": "sparkle"
+  },
+  {
+   "id": "khen",
+   "set": "nazareth",
+   "time": "day",
+   "seed": 21,
+   "vo": "Ông gọi ngay chú rể: | [quantiec] Người ta đãi rượu ngon trước, | [quantiec] khách ngà ngà say mới đem rượu thường. | [quantiec] Còn anh lại giữ rượu ngon đến tận bây giờ! | Chú rể chẳng hiểu gì.",
+   "actors": [
+    {
+     "who": "quantiec",
+     "at": [
+      0.4,
+      0.15
+     ],
+     "face": -30,
+     "mood": "joy",
+     "hold": {
+      "type": "cup",
+      "two": false,
+      "fill": "wine"
+     },
+     "look": "chure"
+    },
+    {
+     "who": "chure",
+     "at": [
+      -1.9,
+      0.2
+     ],
+     "face": 50,
+     "mood": "happy",
+     "look": "quantiec"
+    },
+    {
+     "who": "codau",
+     "at": [
+      -2.2,
+      -0.55
+     ],
+     "face": 45,
+     "mood": "happy",
+     "look": "quantiec"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "chure",
+       "quantiec"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "quantiec",
+       "do": "wave",
+       "at": 0.1
+      },
+      {
+       "who": "chure",
+       "do": "walk",
+       "to": [
+        -0.65,
+        0.25
+       ],
+       "face": 40,
+       "in": 1.7
+      }
+     ],
+     "sfx": [
+      {
+       "name": "footstep",
+       "at": 0.3,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "quantiec",
+      "move": "push",
+      "side": 14
+     },
+     "act": [
+      {
+       "who": "quantiec",
+       "do": "point-up",
+       "at": 0.2,
+       "face": -8
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "chure",
+       "quantiec"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "quantiec",
+       "do": "shrug",
+       "at": 0.2,
+       "face": -28
+      },
+      {
+       "who": "chure",
+       "mood": "surprised",
+       "at": 0.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "laugh",
+       "at": 0.6,
+       "gain": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "quantiec",
+      "move": "push",
+      "side": -12,
+      "angle": "low"
+     },
+     "act": [
+      {
+       "who": "quantiec",
+       "do": "cheer",
+       "face": 0,
+       "mood": "laugh",
+       "at": 0.15
+      }
+     ],
+     "sfx": [
+      {
+       "name": "clap",
+       "at": 0.6,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "chure",
+      "move": "push",
+      "side": 12
+     },
+     "act": [
+      {
+       "who": "chure",
+       "do": "shrug",
+       "mood": "surprised",
+       "face": 25,
+       "at": 0.25
+      }
+     ],
+     "post": 0.2
+    }
+   ],
+   "props": [
+    {
+     "type": "build",
+     "at": [
+      0,
+      -1.7
+     ],
+     "parts": [
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.86,
+        2.4,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.714,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.568,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.422,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.275,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.129,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.983,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.837,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.691,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.545,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.398,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.252,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.106,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.0,
+        2.05,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.04,
+        2.1,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.186,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.332,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.478,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.625,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.771,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.917,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.063,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.209,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.355,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.502,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.648,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.794,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.94,
+        2.4,
+        -0.04
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "at": [
+      1.9,
+      -0.9
+     ],
+     "cloth": "#efe2cc"
+    },
+    {
+     "type": "bread",
+     "at": [
+      1.5,
+      -0.85
+     ],
+     "y": 0.79,
+     "scale": 0.7
+    },
+    {
+     "type": "pot",
+     "at": [
+      1.95,
+      -0.9
+     ],
+     "y": 0.79,
+     "scale": 0.45,
+     "color": "#a8643c",
+     "fill": "#7c1830"
+    },
+    {
+     "type": "cup",
+     "at": [
+      2.35,
+      -0.78
+     ],
+     "y": 0.79,
+     "fill": "wine"
+    },
+    {
+     "type": "cup",
+     "at": [
+      2.15,
+      -1.02
+     ],
+     "y": 0.79
+    }
+   ],
+   "music": "vui",
+   "musicGain": 0.65
+  },
+  {
+   "id": "biet",
+   "set": "nazareth",
+   "time": "day",
+   "seed": 21,
+   "vo": "Ông quản tiệc không biết rượu từ đâu ra. | Chỉ những người đã múc nước mới biết. | Cậu quay đi tìm Người. | Người vẫn ngồi đó, mỉm cười.",
+   "actors": [
+    {
+     "who": "cau",
+     "at": [
+      -0.8,
+      0.4
+     ],
+     "face": 20,
+     "mood": "awe"
+    },
+    {
+     "who": "gn1",
+     "at": [
+      -1.75,
+      -0.35
+     ],
+     "face": 35,
+     "mood": "awe",
+     "look": "cau"
+    },
+    {
+     "who": "giesu",
+     "at": [
+      1.05,
+      -0.3
+     ],
+     "face": -35,
+     "mood": "happy",
+     "do": "sit",
+     "look": "phero"
+    },
+    {
+     "who": "phero",
+     "at": [
+      2.0,
+      -0.6
+     ],
+     "face": -40,
+     "mood": "happy",
+     "do": "sit",
+     "look": "giesu"
+    },
+    {
+     "who": "quantiec",
+     "at": [
+      0.2,
+      -2.6
+     ],
+     "face": 0,
+     "mood": "joy",
+     "hold": {
+      "type": "cup",
+      "two": false,
+      "fill": "wine"
+     },
+     "look": "down"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": "quantiec",
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "cau",
+       "place": [
+        -2.9,
+        0.4
+       ]
+      },
+      {
+       "who": "giesu",
+       "place": [
+        3.4,
+        -0.3
+       ]
+      },
+      {
+       "who": "phero",
+       "place": [
+        4.2,
+        -0.6
+       ]
+      },
+      {
+       "who": "quantiec",
+       "place": [
+        0,
+        0.2
+       ]
+      },
+      {
+       "who": "quantiec",
+       "do": "shrug",
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "cau",
+       "gn1"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "quantiec",
+       "place": [
+        0,
+        -5
+       ]
+      },
+      {
+       "who": "cau",
+       "place": [
+        -0.45,
+        0.3
+       ],
+       "look": "gn1",
+       "snap": true
+      },
+      {
+       "who": "gn1",
+       "place": [
+        -1.3,
+        0.0
+       ]
+      },
+      {
+       "who": "gn1",
+       "look": "cau",
+       "do": "nod",
+       "at": 0.35
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "close",
+      "on": "cau",
+      "move": "push",
+      "side": -10
+     },
+     "act": [
+      {
+       "who": "cau",
+       "look": "right",
+       "face": 28,
+       "at": 0.1
+      },
+      {
+       "who": "cau",
+       "mood": "tender",
+       "at": 0.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.3,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": "giesu",
+      "move": "push",
+      "side": -6
+     },
+     "act": [
+      {
+       "who": "cau",
+       "place": [
+        -2.9,
+        0.3
+       ]
+      },
+      {
+       "who": "gn1",
+       "place": [
+        -3.4,
+        0
+       ]
+      },
+      {
+       "who": "giesu",
+       "place": [
+        0.1,
+        0.05
+       ],
+       "look": "camera",
+       "mood": "happy",
+       "do": "sit",
+       "face": -12
+      },
+      {
+       "who": "phero",
+       "place": [
+        1.5,
+        -0.6
+       ]
+      }
+     ],
+     "sfx": [
+      {
+       "name": "choir",
+       "at": 0.2,
+       "gain": 0.3
+      }
+     ],
+     "post": 0.4
+    }
+   ],
+   "props": [
+    {
+     "type": "build",
+     "at": [
+      0,
+      -1.7
+     ],
+     "parts": [
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.86,
+        2.4,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.714,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.568,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.422,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.275,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.129,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.983,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.837,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.691,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.545,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.398,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.252,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.106,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.0,
+        2.05,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.04,
+        2.1,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.186,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.332,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.478,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.625,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.771,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.917,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.063,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.209,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.355,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.502,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.648,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.794,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.94,
+        2.4,
+        -0.04
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "at": [
+      1.5,
+      -1.3
+     ],
+     "cloth": "#efe2cc"
+    },
+    {
+     "type": "bread",
+     "at": [
+      1.1,
+      -1.25
+     ],
+     "y": 0.79,
+     "scale": 0.7
+    },
+    {
+     "type": "pot",
+     "at": [
+      1.55,
+      -1.3
+     ],
+     "y": 0.79,
+     "scale": 0.45,
+     "color": "#a8643c",
+     "fill": "#7c1830"
+    },
+    {
+     "type": "cup",
+     "at": [
+      1.95,
+      -1.1800000000000002
+     ],
+     "y": 0.79,
+     "fill": "wine"
+    },
+    {
+     "type": "cup",
+     "at": [
+      1.75,
+      -1.42
+     ],
+     "y": 0.79
+    }
+   ],
+   "music": "am-ap",
+   "musicGain": 0.65
+  },
+  {
+   "id": "tin",
+   "set": "nazareth",
+   "time": "day",
+   "seed": 21,
+   "vo": "Đó là dấu lạ đầu tiên | Chúa Giê-su làm tại Ca-na. | Người tỏ vinh quang của mình, | và các môn đệ tin vào Người.",
+   "actors": [
+    {
+     "who": "giesu",
+     "at": [
+      0,
+      -0.55
+     ],
+     "face": 0,
+     "mood": "tender"
+    },
+    {
+     "who": "phero",
+     "at": [
+      -1.2,
+      0.25
+     ],
+     "face": 42,
+     "mood": "awe",
+     "look": "giesu"
+    },
+    {
+     "who": "natha",
+     "at": [
+      1.2,
+      0.2
+     ],
+     "face": -42,
+     "mood": "awe",
+     "look": "giesu"
+    },
+    {
+     "who": "anre",
+     "at": [
+      -1.75,
+      -0.8
+     ],
+     "face": 40,
+     "mood": "calm",
+     "look": "giesu"
+    },
+    {
+     "who": "philip",
+     "at": [
+      1.75,
+      -0.85
+     ],
+     "face": -40,
+     "mood": "calm",
+     "look": "giesu"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "phero",
+       "giesu",
+       "natha"
+      ],
+      "move": "push",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "idle"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "bell",
+       "at": 0.1,
+       "gain": 0.3
+      },
+      {
+       "name": "harp",
+       "at": 0.4,
+       "gain": 0.4
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": [
+       "phero",
+       "anre"
+      ],
+      "move": "push",
+      "side": 10
+     },
+     "act": [
+      {
+       "who": "anre",
+       "place": [
+        -2.15,
+        -0.1
+       ]
+      },
+      {
+       "who": "phero",
+       "look": "anre",
+       "mood": "joy",
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "medium",
+      "on": "giesu",
+      "move": "rise",
+      "side": 0,
+      "angle": "low"
+     },
+     "act": [
+      {
+       "who": "giesu",
+       "do": "bless",
+       "at": 0.15,
+       "mood": "peaceful"
+      }
+     ],
+     "sfx": [
+      {
+       "name": "swell",
+       "at": 0.1,
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "phero",
+       "giesu",
+       "natha"
+      ],
+      "move": "pull",
+      "side": 8
+     },
+     "act": [
+      {
+       "who": "phero",
+       "do": "kneel",
+       "at": 0.15
+      },
+      {
+       "who": "natha",
+       "do": "kneel",
+       "at": 0.3
+      },
+      {
+       "who": "anre",
+       "do": "pray",
+       "at": 0.3
+      },
+      {
+       "who": "philip",
+       "do": "pray",
+       "at": 0.4
+      },
+      {
+       "who": "giesu",
+       "do": "idle",
+       "mood": "tender"
+      }
+     ],
+     "post": 0.1
+    }
+   ],
+   "props": [
+    {
+     "type": "build",
+     "at": [
+      0,
+      -1.7
+     ],
+     "parts": [
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.86,
+        2.4,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.714,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.568,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.422,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.275,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -1.129,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.983,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.837,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.691,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        -0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.545,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        -0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.398,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        -0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.252,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        -0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        -0.106,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.0,
+        2.05,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.04,
+        2.1,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.146,
+        2.052,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.186,
+        2.102,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.292,
+        2.057,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.332,
+        2.107,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        0.438,
+        2.066,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.478,
+        2.116,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        0.585,
+        2.078,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.625,
+        2.128,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        0.731,
+        2.094,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.771,
+        2.144,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        0.877,
+        2.114,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        0.917,
+        2.164,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.023,
+        2.137,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.063,
+        2.187,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.169,
+        2.164,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.209,
+        2.214,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.315,
+        2.194,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.355,
+        2.244,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#c9b6ea",
+       "at": [
+        1.462,
+        2.228,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.502,
+        2.278,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#e8808a",
+       "at": [
+        1.608,
+        2.265,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.648,
+        2.315,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#f3d27a",
+       "at": [
+        1.754,
+        2.306,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.794,
+        2.356,
+        -0.04
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.075
+       ],
+       "color": "#fff2e6",
+       "at": [
+        1.9,
+        2.35,
+        0
+       ]
+      },
+      {
+       "shape": "ball",
+       "size": [
+        0.05
+       ],
+       "color": "#5d8a50",
+       "at": [
+        1.94,
+        2.4,
+        -0.04
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "at": [
+      0,
+      -1.6
+     ],
+     "cloth": "#efe2cc"
+    }
+   ],
+   "music": "hung-trang",
+   "musicGain": 0.55,
+   "weather": "sparkle",
+   "fx": "holy"
+  },
+  {
+   "id": "ket",
+   "set": "stone-home",
+   "time": "day",
+   "seed": 7,
+   "vo": "Còn cậu gia nhân nhớ mãi lời dặn ấy: | Người bảo gì, cứ làm theo.",
+   "actors": [
+    {
+     "who": "cau",
+     "at": [
+      -0.55,
+      0.55
+     ],
+     "face": 18,
+     "mood": "happy",
+     "hold": {
+      "type": "cup",
+      "two": false,
+      "fill": "wine"
+     },
+     "look": "down"
+    },
+    {
+     "who": "maria",
+     "at": [
+      0.45,
+      0.65
+     ],
+     "face": -42,
+     "mood": "tender",
+     "look": "cau"
+    }
+   ],
+   "shots": [
+    {
+     "camera": {
+      "size": "medium",
+      "on": "cau",
+      "move": "push",
+      "side": -8
+     },
+     "act": [
+      {
+       "who": "cau",
+       "do": "hold",
+       "at": 0
+      },
+      {
+       "who": "cau",
+       "look": "maria",
+       "mood": "tender",
+       "at": 0.6
+      }
+     ],
+     "sfx": [
+      {
+       "name": "harp",
+       "at": 0.2,
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "camera": {
+      "size": "full",
+      "on": [
+       "cau",
+       "maria"
+      ],
+      "move": "pull",
+      "side": 0
+     },
+     "act": [
+      {
+       "who": "maria",
+       "do": "nod",
+       "at": 0.3,
+       "mood": "happy"
+      },
+      {
+       "who": "cau",
+       "mood": "joy",
+       "face": 45,
+       "at": 0.2
+      }
+     ],
+     "sfx": [
+      {
+       "name": "bell",
+       "at": 0.4,
+       "gain": 0.3
+      },
+      {
+       "name": "wind-gust",
+       "at": 0.6,
+       "gain": 0.25
+      }
+     ],
+     "post": 0.3
+    }
+   ],
+   "props": [
+    {
+     "type": "stonejar",
+     "at": [
+      -1.45,
+      -1.25
+     ],
+     "fill": "wine",
+     "level": 1.0,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      -0.72,
+      -1.45
+     ],
+     "fill": "wine",
+     "level": 1.0,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.02,
+      -1.3
+     ],
+     "fill": "wine",
+     "level": 1.0,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.76,
+      -1.45
+     ],
+     "fill": "wine",
+     "level": 1.0,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      1.48,
+      -1.2
+     ],
+     "fill": "wine",
+     "level": 1.0,
+     "scale": 0.95
+    },
+    {
+     "type": "stonejar",
+     "at": [
+      0.48,
+      -0.12
+     ],
+     "fill": "wine",
+     "level": 1.0,
+     "scale": 1.0
+    }
+   ],
+   "music": "am-ap",
+   "musicGain": 0.75
+  }
+ ]
+}
