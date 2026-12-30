@@ -1,0 +1,4 @@
+phim/nguoi-cha-van-doi-con/nguoi-cha-van-doi-con.mp4: 1080x1920, 160.8 giây (dự kiến 160.8), 82 MB, -15.0 LUFS, đỉnh -1.6 dBFS
+Đen/đứng hình: không
+Hình nhảy ngoài chỗ cắt cảnh: không
+Bảng hình cuối: build/nguoi-cha-van-doi-con/bang-phim.jpg
