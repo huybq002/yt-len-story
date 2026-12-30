@@ -1,7 +1,7 @@
 # Trạng thái dựng
 
 - Nguồn và kịch bản đã viết; `tools/nguon.py` và `tools/check.py` đã ĐẠT.
-- 17 cảnh, 49 cú máy, 412 từ. Timeline im lặng ước lượng 146 giây (chưa phải thời lượng phim); dùng tiếng thật để cân chỉnh về mục tiêu 165–175 giây.
+- 17 cảnh, 51 cú máy, 412 từ. Timeline im lặng ước lượng 150 giây (chưa phải thời lượng phim); dùng tiếng thật để cân chỉnh về mục tiêu 165–175 giây.
 - Cảnh con thứ đổi trang phục dùng hai ID chung giọng Minh Đức có chủ ý.
 - Chưa có âm thanh hoàn chỉnh, chưa nghe lại, chưa duyệt hình đầy đủ và chưa có MP4. `duyet.md` là mẫu chưa chấm, không phải biên bản đạt.
 - Giữ nguyên engine và pipeline của repo. Không kích hoạt GitHub Actions dựng hình khi chưa hoàn thành các cửa duyệt.

@@ -50,7 +50,7 @@
 | nhan-ra | mo-dau-so-hai | vì thế | Cha nhận ra từ xa, chạy ra. | Nhưng khi anh còn ở xa, cha đã nhận ra. / Ông động lòng thương, vội chạy ra đón. |
 | om | an-ui | vì thế | Im 2 giây trước cái ôm; đoàn tụ. |  / Ông ôm lấy con và hôn con. |
 | loi | hai-nguoi-noi | vì thế | Con xin lỗi, cha không chối bỏ. | [em_ngheo] Cha ơi, con đã có lỗi với trời và cha. / [em_ngheo] Con không còn xứng đáng làm con cha. / Nhưng người cha gọi ngay những gia nhân. |
-| don | dang-qua | vì thế | Áo đẹp, nhẫn và dép. | [cha] Mau mang chiếc áo đẹp nhất đến cho con ta. / [cha] Đeo nhẫn cho con, mang dép cho con. / Gia nhân vội làm theo. |
+| don | dang-qua | vì thế | Áo đẹp, nhẫn và dép. | [cha] Mau mang chiếc áo đẹp nhất đến cho con ta. / [cha] Đeo nhẫn cho con, mang dép cho con. / (im, cận nhẫn) / (im, cận dép) / Gia nhân vội làm theo. |
 | tiec | xom-gieng-chung-vui | vì thế | Mở tiệc, không minh họa giết bê. | [cha] Hãy làm tiệc với con bê béo! / Cả nhà vui mừng vì người con đã trở về. / Tiếng ca múa vang lên khắp sân. |
 | anh-ca | hai-nguoi-noi | vì thế | Người anh nghe tiếng tiệc, hỏi gia nhân. | Trong khi ấy, người anh từ ngoài đồng trở về. / Nghe tiếng nhạc, anh gọi một gia nhân hỏi chuyện. / [gia] Em cậu đã về. Cha mở tiệc mừng em bình an. |
 | gian | hai-nguoi-noi | vì thế | Anh giận, cha ra khuyên. | Nhưng anh nổi giận, không chịu bước vào nhà. / Người cha lại ra ngoài, lần này để dỗ dành con cả. |

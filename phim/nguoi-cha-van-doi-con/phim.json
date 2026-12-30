@@ -321,6 +321,22 @@
      },
      "act": [
       {
+       "who": "cha",
+       "place": [
+        3.4,
+        -3
+       ],
+       "snap": true
+      },
+      {
+       "who": "anh",
+       "place": [
+        -3.4,
+        -3
+       ],
+       "snap": true
+      },
+      {
        "who": "em",
        "do": "hand-heart",
        "mood": "determined",
@@ -336,6 +352,30 @@
       "side": -6
      },
      "act": [
+      {
+       "who": "cha",
+       "place": [
+        0.72,
+        -0.05
+       ],
+       "snap": true
+      },
+      {
+       "who": "em",
+       "place": [
+        -3.4,
+        -3
+       ],
+       "snap": true
+      },
+      {
+       "who": "anh",
+       "place": [
+        3.4,
+        -3
+       ],
+       "snap": true
+      },
       {
        "who": "cha",
        "mood": "sad",
@@ -358,6 +398,22 @@
       "fg": false
      },
      "act": [
+      {
+       "who": "em",
+       "place": [
+        -0.72,
+        0.35
+       ],
+       "snap": true
+      },
+      {
+       "who": "anh",
+       "place": [
+        0.05,
+        -1.15
+       ],
+       "snap": true
+      },
       {
        "who": "cha",
        "do": "give",
@@ -1497,7 +1553,8 @@
      "at": [
       1.25,
       0.6
-     ]
+     ],
+     "id": "dep"
     },
     {
      "type": "build",
@@ -1521,10 +1578,11 @@
       0.38,
       -1.1
      ],
-     "y": 0.76
+     "y": 0.76,
+     "id": "nhan"
     }
    ],
-   "vo": "[cha] Mau mang chiếc áo đẹp nhất đến cho con ta. | [cha] Đeo nhẫn cho con, mang dép cho con. | Gia nhân vội làm theo.",
+   "vo": "[cha] Mau mang chiếc áo đẹp nhất đến cho con ta. | [cha] Đeo nhẫn cho con, mang dép cho con. |  |  | Gia nhân vội làm theo.",
    "shots": [
     {
      "camera": {
@@ -1533,6 +1591,22 @@
       "move": "push"
      },
      "act": [
+      {
+       "who": "em_ngheo",
+       "place": [
+        -3.4,
+        -3
+       ],
+       "snap": true
+      },
+      {
+       "who": "gia",
+       "place": [
+        3.4,
+        -3
+       ],
+       "snap": true
+      },
       {
        "who": "cha",
        "do": "point",
@@ -1565,6 +1639,32 @@
     },
     {
      "camera": {
+      "size": "extreme",
+      "on": "nhan",
+      "angle": "high",
+      "move": "push",
+      "fit": false
+     },
+     "dur": 1.8,
+     "sfx": [
+      "shimmer"
+     ]
+    },
+    {
+     "camera": {
+      "size": "extreme",
+      "on": "dep",
+      "angle": "high",
+      "move": "push",
+      "fit": false
+     },
+     "dur": 1.8,
+     "sfx": [
+      "cloth"
+     ]
+    },
+    {
+     "camera": {
       "size": "full",
       "on": [
        "em_ngheo",
@@ -1574,6 +1674,30 @@
       "fg": false
      },
      "act": [
+      {
+       "who": "em_ngheo",
+       "place": [
+        -0.72,
+        0.35
+       ],
+       "snap": true
+      },
+      {
+       "who": "gia",
+       "place": [
+        0.72,
+        -0.05
+       ],
+       "snap": true
+      },
+      {
+       "who": "cha",
+       "place": [
+        3.4,
+        -3
+       ],
+       "snap": true
+      },
       {
        "who": "gia",
        "do": "give",
