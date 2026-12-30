@@ -1,0 +1,72 @@
+[1798596598.576274] [30ca3b1883ff:11   :f]        vfs_fuse.c:413  UCX  ERROR failed to create VFS socket: Operation not permitted
+[1798596600.219975] [30ca3b1883ff:8    :f]        vfs_fuse.c:413  UCX  ERROR failed to create VFS socket: Operation not permitted
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+⚠️  phim.json mới hơn bản tiếng: chạy lại python3 tools/audio.py nguoi-cha-van-doi-con
+ổn   0.95 mo [narrator] Liệu con có còn nhớ đường về nhà? Khi bị trách vì đón người có tội, Chúa Giê-su kể về một người cha có hai con.
+          máy nghe: Liệu con có còn nhớ đường về nhà. Khi bị trách vì đóng người có tội, chú Jehu kể về một người cha có hai con.
+          lệch: đón → đóng · chúa giê su → chú jehu
+ổn   0.98 chia [em] Cha ơi, con muốn nhận phần gia tài của mình.
+          máy nghe: Chả ơi, con muốn nhận phần gia tài của mình.
+          lệch: cha → chả
+ổn   0.99 chia [narrator] Người cha không giữ con lại. Ông chia của cải cho cả hai con.
+          máy nghe: Người cha không giữ con lại. Ông Chi của Cải cho cả hai con.
+          lệch: chia → chi
+ổn   0.99 di [narrator] Ít ngày sau, người con gom hết tài sản. Rồi anh lên đường đến một xứ xa. Cánh cửa nhà ở lại phía sau.
+          máy nghe: Ít ngày sau, người con gom hết tài sản, rồi anh lên đường đến một sứ xa, cánh cửa nhà ở lại phía sau.
+          lệch: xứ → sứ
+ổn   0.97 phi [narrator] Ở nơi xa, anh tiêu tiền không hề tiếc. Tiệc vui nối tiếp tiệc vui. Cho đến khi chẳng còn một đồng.
+          máy nghe: Ở nơi xa, anh tiêu tiền không hề tiết. Tiệt vui nối tiếp tiệt vui, cho đến khi chẳng còn một đồng.
+          lệch: tiếc tiệc → tiết tiệt · tiệc → tiệt
+ổn   0.97 doi [narrator] Nhưng đúng lúc ấy, nạn đói ập tới. Anh không còn đủ tiền mua một miếng bánh.
+          máy nghe: Nhưng đúng lúc ấy nạn nói ật tới, anh không còn đủ tiền mua một miếng bánh.
+          lệch: đói ập → nói ật
+ổn   0.99 heo [narrator] Anh phải làm thuê, ra đồng chăn heo. Bụng đói cồn cào, anh thèm cả thức ăn của chúng. Nhưng chẳng một ai cho anh ăn.
+          máy nghe: Anh phải làm thuê ra đồng chăng heo. Bụng đói cồn cào anh thêm cả thức ăn của chúng. Nhưng chẳng một ai cho anh ăn.
+          lệch: chăn → chăng · thèm → thêm
+ổn   1.00 hoi-tam [narrator] Rồi anh nhớ đến những người làm thuê ở nhà cha.
+          máy nghe: Rồi anh nhớ đến những người làm thuê ở nhà cha.
+ổn   1.00 hoi-tam [em_ngheo] Họ có bánh ăn dư, còn mình đang chết đói. Mình sẽ về, xin cha tha lỗi. Xin cha nhận mình làm một người làm thuê.
+          máy nghe: Họ có bánh ăn dư, còn mình đang chết đói, mình sẽ về, xin cha tha lỗi, xin cha nhận mình làm một người làm thuê.
+ổn   0.98 ve [narrator] Vì thế, anh đứng dậy và trở về. Từng bước trên con đường đầy bụi. Liệu cha có nhận anh nữa không?
+          máy nghe: Vì thế, anh đứng dậy và trở về. Từng bước trên con đường đầy buổi. Liệu cha có nhận anh nữa không?
+          lệch: bụi → buổi
+ổn   0.99 nhan-ra [narrator] Nhưng khi anh còn ở xa, cha đã nhận ra. Ông động lòng thương, vội chạy ra đón.
+          máy nghe: Nhưng khi anh còn ở xa, cha đã nhận ra, ông động lòng thương vội chạy ra đóng.
+          lệch: đón → đóng
+ổn   0.92 om [narrator] Ông ôm lấy con và hôn con.
+          máy nghe: Ông ồn lấy con và hôn con
+          lệch: ôm → ồn
+ổn   0.97 loi [em_ngheo] Cha ơi, con đã có lỗi với trời và cha. Con không còn xứng đáng làm con cha.
+          máy nghe: Chà ơi, con đã có lỗi với trời và cha, con không còn sứng đáng làm con cha.
+          lệch: cha → chà · xứng → sứng
+ổn   1.00 loi [narrator] Nhưng người cha gọi ngay những gia nhân.
+          máy nghe: Nhưng người cha gọi ngay những gia nhân.
+ổn   0.89 don [cha] Mau mang chiếc áo đẹp nhất đến cho con ta. Đeo nhẫn cho con, mang dép cho con.
+          máy nghe: Màu màng chỉ áo đẹp nhất đến cho con ta, đều nhẫn cho con, màng dẹp cho con.
+          lệch: mau mang chiếc → màu màng chỉ · đeo → đều · mang dép → màng dẹp
+ổn   0.95 don [narrator] Gia nhân vội làm theo.
+          máy nghe: Giá nhân vội làm theo
+          lệch: gia → giá
+ổn   0.96 tiec [cha] Hãy làm tiệc với con bê béo!
+          máy nghe: Hãy làm tiệc với con bí béo
+          lệch: bê → bí
+ổn   0.96 tiec [narrator] Cả nhà vui mừng vì người con đã trở về. Tiếng ca múa vang lên khắp sân.
+          máy nghe: Cả nhà vui mừng vì người con đã trở về. Tiến ca mũ vàng lên khắp sân.
+          lệch: tiếng → tiến · múa vang → mũ vàng
+ổn   1.00 anh-ca [narrator] Trong khi ấy, người anh từ ngoài đồng trở về. Nghe tiếng nhạc, anh gọi một gia nhân hỏi chuyện.
+          máy nghe: Trong khi ấy, người Anh từ ngoài đồng trở về. Nghe tiếng nhạc, Anh gọi một gia nhân hỏi chuyện.
+ổn   0.87 anh-ca [gia] Em cậu đã về. Cha mở tiệc mừng em bình an.
+          máy nghe: Em cậu đã về, chăm một chiếc mừng em bình an.
+          lệch: cha mở tiệc → chăm một chiếc
+ổn   0.91 gian [narrator] Nhưng anh nổi giận, không chịu bước vào nhà. Người cha lại ra ngoài, lần này để dỗ dành con cả.
+          máy nghe: Nhưng anh nổi dựng phong chịu bước vào nhà, người tra lại ra ngoài, lần này để dỗ dành con tả.
+          lệch: giận không → dựng phong · cha → tra · cả → tả
+ổn   0.99 trach [anh] Bao năm con làm việc, chưa hề trái lời cha. Cha chưa cho con một con dê để mừng với bạn. Vậy mà em phung phí hết, cha lại mở tiệc!
+          máy nghe: Bao năm con làm việc chưa hề trái lời cha cha chưa cho con 1 con G để mừng với bạn Vậy mà em phung phí hết cha lại mở tiệc
+          lệch: dê → g
+ổn   0.96 ket [cha] Con à, con vẫn luôn ở bên cha. Mọi thứ của cha đều thuộc về con. Hãy vui vì em con đã mất mà nay tìm lại được.
+          máy nghe: Con là, con vẫn luôn ở bên tra, mọi thứ của tra đều thuộc về con, hãy vui vì em con đã mất mà nay tìm lại được.
+          lệch: à → là · cha → tra · cha → tra
+ổn   1.00 ket [narrator] Cánh cửa nhà vẫn mở.
+          máy nghe: Cánh cửa nhà vẫn mở
+24 câu, 0 câu cần xem lại

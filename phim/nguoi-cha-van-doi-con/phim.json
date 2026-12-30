@@ -395,7 +395,8 @@
        "anh"
       ],
       "move": "pull",
-      "fg": false
+      "fg": false,
+      "side": 0
      },
      "act": [
       {
@@ -410,9 +411,10 @@
        "who": "anh",
        "place": [
         0.05,
-        -1.15
+        0.95
        ],
-       "snap": true
+       "snap": true,
+       "face": 3
       },
       {
        "who": "cha",
@@ -878,15 +880,19 @@
      "camera": {
       "size": "medium",
       "on": "em_ngheo",
-      "move": "push"
+      "move": "push",
+      "angle": "eye",
+      "side": 10,
+      "dist": 1.15
      },
      "act": [
       {
        "who": "em_ngheo",
-       "do": "scoop",
+       "do": "hold",
        "hold": "bowl",
        "mood": "tired",
-       "at": 0.4
+       "at": 0.25,
+       "look": "heo1"
       }
      ],
      "sfx": [
@@ -898,14 +904,16 @@
       "size": "close",
       "on": "em_ngheo",
       "move": "push",
-      "angle": "high"
+      "angle": "eye",
+      "side": 7
      },
      "act": [
       {
        "who": "em_ngheo",
-       "do": "look-down",
+       "do": "idle",
        "mood": "sad",
-       "at": 0.5
+       "at": 0.15,
+       "look": "camera"
       }
      ],
      "sfx": [
@@ -1433,7 +1441,7 @@
       {
        "who": "em_ngheo",
        "do": "hand-heart",
-       "mood": "cry",
+       "mood": "sad",
        "at": 0.4
       }
      ],
@@ -1453,7 +1461,7 @@
        "who": "em_ngheo",
        "mood": "sad",
        "at": 0.4,
-       "look": "down"
+       "look": "cha"
       }
      ]
     },
@@ -1520,7 +1528,7 @@
       -1.2
      ],
      "face": 2,
-     "mood": "joy",
+     "mood": "tender",
      "do": "idle",
      "look": "em_ngheo"
     }
@@ -1610,7 +1618,7 @@
       {
        "who": "cha",
        "do": "point",
-       "mood": "joy",
+       "mood": "tender",
        "at": 0.4
       }
      ],
@@ -1629,7 +1637,7 @@
       {
        "who": "cha",
        "do": "give",
-       "mood": "happy",
+       "mood": "tender",
        "at": 0.5
       }
      ],
@@ -1732,7 +1740,7 @@
       0.35
      ],
      "face": 16,
-     "mood": "joy",
+     "mood": "tender",
      "do": "idle",
      "look": "em"
     },
@@ -1751,7 +1759,7 @@
      "who": "gia",
      "at": [
       0.05,
-      -1.2
+      0.95
      ],
      "face": 2,
      "mood": "joy",
@@ -1819,8 +1827,8 @@
      "act": [
       {
        "who": "cha",
-       "do": "cheer",
-       "mood": "joy",
+       "do": "point",
+       "mood": "determined",
        "at": 0.45
       }
      ],
@@ -1840,6 +1848,12 @@
       "fg": false
      },
      "act": [
+      {
+       "who": "cha",
+       "do": "clap",
+       "mood": "joy",
+       "at": 0.3
+      },
       {
        "who": "em",
        "do": "clap",
