@@ -1,19 +1,9 @@
 # Trạng thái dựng — 30/12/2026
 
-## Đã hoàn thành
-- Nguồn và kịch bản; `tools/check.py` ĐẠT: 17 cảnh, 51 cú máy, 412 từ.
-- Hai ID con thứ trước/sau đổi trang phục dùng chung giọng Minh Đức có chủ ý.
-- Đã tạo thoại, nhạc và phối bản tiếng theo engine repo; `audio.m4a` (AAC stereo 48 kHz, 3,366,090 byte), 160,833 giây. `timeline.json` là timeline khóa theo tiếng thật.
-- ASR faster-whisper trên 24 câu: 0 câu nghi ngờ (xem `kiem-tra-giong.txt`); có một số lỗi nhận dạng âm gần nhau, chưa thay thế cho nghe thủ công.
-- Đã điều chỉnh bố trí nhân vật và góc máy ở cảnh chia gia tài, chăn heo, thú lỗi, đón con, tiệc.
+- Kịch bản: 17 cảnh, 51 cú máy, 412 từ; check.py ĐẠT. Hai ID con thứ dùng chung giọng có chủ ý.
+- Tiếng khóa theo timeline: AAC 48 kHz stereo, 160,833 giây. ASR 24 câu, 0 câu nghi ngờ; đã giảm gain 0,9 dB, đo -15,0 LUFS, đỉnh -1,5 dBFS. ASR không thay thế cho nghe thủ công.
+- Cảnh chia gia tài, chi tiết nhẫn, cảnh tiệc và anh cả đã chỉnh bố cục; xem biên bản duyệt `duyet.md`. Chuyển động kiểm tra toàn bộ, chạy lại các cảnh đổi và sửa điểm khựng gia nhân ở cảnh tiệc.
+- Cấu hình dựng GitHub Actions: 1080 × 1920, 30 FPS, maxrate 3800k, 16 phần song song. Khi workflow thành công, nhánh `dung-phim` có MP4 ghép tiếng, ảnh bìa từ giây 1,4, bảng ảnh cuối và báo cáo ffprobe/mux.
+- Chưa kiểm chứng thành phẩm cho tới khi workflow hoàn tất: cần xem MP4, hình cỡ thật, nghe tiếng, kiểm tra thời lượng, không đen/đứng/nhảy ngoài chỗ cắt và dung lượng. Chỉ đưa bản đã duyệt lên main.
 
-## Chưa hoàn thành
-- Duyệt hình toàn bộ 51 cú máy chưa đạt cổng: một số ảnh thử còn cảnh báo che mặt; quá trình thử chuyển động gặp lỗi Chromium Target crashed do môi trường dựng. Không ghi đạt giả trong `duyet.md`.
-- Chưa chạy render thành phẩm GitHub Actions, chưa có MP4 và thumbnail cuối.
-- `tools/ghep-github.sh` đã bổ sung ghép bản tiếng khóa, xuất MP4, ảnh bìa ở giây 1,4, bảng hình và báo cáo kiểm tra trên nhánh `dung-phim` khi có `audio.m4a`. Đây là thay đổi chuẩn bị, chưa kiểm chứng qua render hoàn chỉnh.
-
-## Các bước còn lại
-1. Sao chép `timeline.json` vào `build/nguoi-cha-van-doi-con/`, chạy soi hình 3 mẫu mỗi cú máy, sửa cảnh lỗi rồi điền biên bản duyệt sau khi xem thật.
-2. Chạy `python3 tools/duyet.py nguoi-cha-van-doi-con`, `JOBS=1 bash tools/muot.sh nguoi-cha-van-doi-con`; kiểm tra tiếng bằng tai.
-3. Khi các cửa duyệt đạt, gửi cấu hình dựng Full HD 1080 × 1920, 30 FPS, maxrate 3800k theo quy trình GitHub.
-4. Duyệt MP4, báo cáo ffprobe/mux, bảng hình, thumbnail thật từ nhánh dựng; chỉ đưa lên main sau khi thành phẩm đạt.
+- Đã duyệt 3 ảnh cho mỗi cú máy (153 ảnh mẫu), không còn cảnh báo che mặt/lệch khung. Biên bản trên là duyệt trước render, không phải duyệt MP4.

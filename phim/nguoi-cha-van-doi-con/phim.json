@@ -1,2335 +1,2398 @@
 {
- "title": "Người cha vẫn đợi con",
- "ending": "",
- "format": "9:16",
- "chu": false,
- "narrator": "ke-chuyen-nu",
- "music": "am-ap",
- "musicSeed": 37,
- "mix": {
-  "music": 0.85,
-  "sfx": 0.85
- },
- "outro": 1.2,
- "noi": {
-  "cua-nha": [
-   "mo",
-   "ket"
+  "title": "Người cha vẫn đợi con",
+  "ending": "",
+  "format": "9:16",
+  "chu": false,
+  "narrator": "ke-chuyen-nu",
+  "music": "am-ap",
+  "musicSeed": 37,
+  "mix": {
+    "music": 0.85,
+    "sfx": 0.85
+  },
+  "outro": 1.2,
+  "noi": {
+    "cua-nha": [
+      "mo",
+      "ket"
+    ],
+    "san-nha": [
+      "di",
+      "nhan-ra",
+      "om",
+      "loi",
+      "tiec",
+      "gian",
+      "trach"
+    ],
+    "trong-nha": [
+      "chia",
+      "don"
+    ],
+    "xu-xa": [
+      "phi",
+      "doi"
+    ],
+    "dong-heo": [
+      "heo",
+      "hoi-tam"
+    ]
+  },
+  "cast": {
+    "cha": {
+      "type": "human",
+      "skin": "#c98c61",
+      "nose": "#bc7954",
+      "name": "Người cha",
+      "shape": "thuong",
+      "robe": "#9c7350",
+      "trim": "#e4c99b",
+      "sash": "#6f4b3c",
+      "hair": "#d9d1c5",
+      "hairStyle": "short",
+      "beard": "#ddd3c5",
+      "longBeard": true,
+      "hat": "bang",
+      "hatColor": "#ddceb0",
+      "voice": {
+        "vieneu": "Phạm Tuyên",
+        "pitch": -1.5,
+        "speed": 0.93
+      }
+    },
+    "em": {
+      "type": "human",
+      "skin": "#c98c61",
+      "nose": "#bc7954",
+      "name": "Người con thứ",
+      "shape": "gay",
+      "robe": "#537c67",
+      "sash": "#b99b6c",
+      "hair": "#47301c",
+      "hairStyle": "curly",
+      "voice": {
+        "vieneu": "Minh Đức",
+        "pitch": 0,
+        "speed": 0.92
+      }
+    },
+    "em_ngheo": {
+      "type": "human",
+      "skin": "#c98c61",
+      "nose": "#bc7954",
+      "name": "Người con thứ lúc khốn khó",
+      "shape": "gay",
+      "robe": "#8a8270",
+      "sash": "#b99b6c",
+      "hair": "#47301c",
+      "hairStyle": "curly",
+      "shoe": "#635449",
+      "voice": {
+        "vieneu": "Minh Đức",
+        "pitch": 0,
+        "speed": 0.92
+      }
+    },
+    "anh": {
+      "type": "human",
+      "skin": "#c98c61",
+      "nose": "#bc7954",
+      "name": "Người con cả",
+      "shape": "cao",
+      "robe": "#af7d3b",
+      "sash": "#6f432c",
+      "hair": "#38291c",
+      "hairStyle": "short",
+      "beard": "#4d3425",
+      "voice": {
+        "vieneu": "Quốc Tuấn",
+        "pitch": 0,
+        "speed": 0.92
+      }
+    },
+    "gia": {
+      "type": "human",
+      "skin": "#c98c61",
+      "nose": "#bc7954",
+      "name": "Gia nhân",
+      "shape": "beo",
+      "robe": "#826788",
+      "sash": "#d6b382",
+      "hair": "#4e3626",
+      "hairStyle": "short",
+      "voice": {
+        "vieneu": "Hải Đăng",
+        "pitch": 0,
+        "speed": 0.92
+      }
+    },
+    "chu": {
+      "type": "human",
+      "skin": "#c98c61",
+      "nose": "#bc7954",
+      "name": "Chủ đàn heo",
+      "shape": "thuong",
+      "robe": "#82514a",
+      "hair": "#493020",
+      "hairStyle": "short",
+      "beard": "#493020"
+    },
+    "ban": {
+      "type": "human",
+      "skin": "#c98c61",
+      "nose": "#bc7954",
+      "name": "Bạn ở xứ xa",
+      "shape": "beo",
+      "robe": "#73658b",
+      "hair": "#4c2d20",
+      "hairStyle": "curly"
+    },
+    "heo1": {
+      "type": "pig",
+      "stand": false,
+      "fur": "#d1a89a",
+      "height": 0.75
+    },
+    "heo2": {
+      "type": "pig",
+      "stand": false,
+      "fur": "#af9182",
+      "height": 0.8
+    }
+  },
+  "scenes": [
+    {
+      "musicGain": 0.7,
+      "id": "mo",
+      "set": "doorway",
+      "seed": 12,
+      "time": "day",
+      "weather": "none",
+      "music": "am-ap",
+      "actors": [
+        {
+          "who": "cha",
+          "at": [
+            0,
+            0.2
+          ],
+          "face": 4,
+          "mood": "worried",
+          "do": "idle",
+          "look": [
+            0,
+            1,
+            5
+          ]
+        }
+      ],
+      "props": [],
+      "vo": "Liệu con có còn nhớ đường về nhà? | Khi bị trách vì đón người có tội, | Chúa Giê-su kể về một người cha có hai con.",
+      "shots": [
+        {
+          "camera": {
+            "size": "close",
+            "on": "cha",
+            "move": "push",
+            "side": 8
+          },
+          "act": [
+            {
+              "who": "cha",
+              "mood": "sad",
+              "at": 0.45,
+              "look": "down"
+            }
+          ],
+          "sfx": [
+            "wind-gust"
+          ]
+        },
+        {
+          "camera": {
+            "size": "medium",
+            "on": "cha",
+            "move": "pull",
+            "fg": false
+          },
+          "act": [
+            {
+              "who": "cha",
+              "mood": "tender",
+              "at": 0.5,
+              "look": [
+                0,
+                1,
+                5
+              ]
+            }
+          ],
+          "sfx": [
+            "sigh"
+          ]
+        },
+        {
+          "camera": {
+            "size": "full",
+            "on": "cha",
+            "move": "pull",
+            "fg": false
+          }
+        }
+      ],
+      "open": true
+    },
+    {
+      "transition": "cut",
+      "musicGain": 0.6,
+      "id": "chia",
+      "set": "stone-home",
+      "seed": 7,
+      "time": "day",
+      "weather": "none",
+      "music": "am-ap",
+      "actors": [
+        {
+          "who": "em",
+          "at": [
+            -0.72,
+            0.35
+          ],
+          "face": 16,
+          "mood": "determined",
+          "do": "idle",
+          "look": "cha"
+        },
+        {
+          "who": "cha",
+          "at": [
+            0.72,
+            -0.05
+          ],
+          "face": -14,
+          "mood": "worried",
+          "do": "idle",
+          "look": "em"
+        },
+        {
+          "who": "anh",
+          "at": [
+            0.05,
+            -1.15
+          ],
+          "face": 0,
+          "mood": "calm",
+          "do": "idle",
+          "look": "cha"
+        }
+      ],
+      "props": [
+        {
+          "type": "table",
+          "at": [
+            0.0,
+            -1.1
+          ],
+          "scale": 0.8
+        },
+        {
+          "type": "jar",
+          "at": [
+            -1.25,
+            -1.5
+          ]
+        },
+        {
+          "type": "basket",
+          "at": [
+            1.45,
+            -1.45
+          ]
+        }
+      ],
+      "vo": "[em] Cha ơi, con muốn nhận phần gia tài của mình. | Người cha không giữ con lại. | Ông chia của cải cho cả hai con.",
+      "shots": [
+        {
+          "camera": {
+            "size": "medium",
+            "on": "em",
+            "move": "push",
+            "side": 7
+          },
+          "act": [
+            {
+              "who": "cha",
+              "place": [
+                3.4,
+                -3
+              ],
+              "snap": true
+            },
+            {
+              "who": "anh",
+              "place": [
+                -3.4,
+                -3
+              ],
+              "snap": true
+            },
+            {
+              "who": "em",
+              "do": "hand-heart",
+              "mood": "determined",
+              "at": 0.4
+            }
+          ]
+        },
+        {
+          "camera": {
+            "size": "close",
+            "on": "cha",
+            "move": "push",
+            "side": -6
+          },
+          "act": [
+            {
+              "who": "cha",
+              "place": [
+                0.72,
+                -0.05
+              ],
+              "snap": true
+            },
+            {
+              "who": "em",
+              "place": [
+                -3.4,
+                -3
+              ],
+              "snap": true
+            },
+            {
+              "who": "anh",
+              "place": [
+                3.4,
+                -3
+              ],
+              "snap": true
+            },
+            {
+              "who": "cha",
+              "mood": "sad",
+              "at": 0.45
+            }
+          ],
+          "sfx": [
+            "sigh"
+          ]
+        },
+        {
+          "camera": {
+            "size": "wide",
+            "on": [
+              "cha",
+              "em",
+              "anh"
+            ],
+            "move": "pull",
+            "fg": false,
+            "side": 0
+          },
+          "act": [
+            {
+              "who": "em",
+              "place": [
+                -1.35,
+                0.45
+              ],
+              "snap": true
+            },
+            {
+              "who": "anh",
+              "place": [
+                1.35,
+                0.45
+              ],
+              "snap": true
+            },
+            {
+              "who": "cha",
+              "place": [
+                0,
+                0.45
+              ],
+              "snap": true
+            },
+            {
+              "who": "cha",
+              "do": "give",
+              "hold": "coins"
+            },
+            {
+              "who": "em",
+              "do": "give",
+              "at": 0.4,
+              "hold": "sack"
+            },
+            {
+              "who": "anh",
+              "do": "hold",
+              "hold": "sack",
+              "at": 0.55
+            }
+          ],
+          "sfx": [
+            "coins"
+          ]
+        }
+      ]
+    },
+    {
+      "musicGain": 1.0,
+      "id": "di",
+      "set": "nazareth",
+      "seed": 12,
+      "time": "day",
+      "weather": "none",
+      "music": "am-ap",
+      "actors": [
+        {
+          "who": "cha",
+          "at": [
+            -0.7,
+            -0.1
+          ],
+          "face": 20,
+          "mood": "sad",
+          "do": "idle",
+          "look": "em"
+        },
+        {
+          "who": "em",
+          "at": [
+            0.7,
+            -0.4
+          ],
+          "face": -16,
+          "mood": "happy",
+          "do": "idle",
+          "hold": "sack",
+          "look": "cha"
+        }
+      ],
+      "props": [
+        {
+          "type": "stone-house",
+          "at": [
+            -1.8,
+            -2.6
+          ],
+          "w": 3,
+          "h": 2.7,
+          "v": 1
+        },
+        {
+          "type": "tree",
+          "at": [
+            2.2,
+            -2.1
+          ],
+          "scale": 0.8
+        },
+        {
+          "type": "jar",
+          "at": [
+            -1.5,
+            -0.6
+          ]
+        }
+      ],
+      "vo": "Ít ngày sau, người con gom hết tài sản. | Rồi anh lên đường đến một xứ xa. | Cánh cửa nhà ở lại phía sau.",
+      "shots": [
+        {
+          "camera": {
+            "size": "medium",
+            "on": "em",
+            "move": "push"
+          },
+          "act": [
+            {
+              "who": "em",
+              "do": "hold",
+              "mood": "determined",
+              "at": 0.45
+            }
+          ],
+          "sfx": [
+            "cloth"
+          ]
+        },
+        {
+          "camera": {
+            "size": "full",
+            "on": [
+              "cha",
+              "em"
+            ],
+            "move": "follow",
+            "fg": false
+          },
+          "act": [
+            {
+              "who": "em",
+              "do": "walk",
+              "to": [
+                1.1,
+                1.65
+              ],
+              "in": 3,
+              "look": "none",
+              "face": 20
+            },
+            {
+              "who": "cha",
+              "do": "wave",
+              "mood": "sad",
+              "at": 0.3
+            }
+          ],
+          "sfx": [
+            "footstep"
+          ]
+        },
+        {
+          "camera": {
+            "size": "close",
+            "on": "cha",
+            "move": "push",
+            "side": 8
+          },
+          "act": [
+            {
+              "who": "cha",
+              "mood": "sad",
+              "look": "down",
+              "at": 0.5
+            }
+          ],
+          "sfx": [
+            "sigh"
+          ]
+        }
+      ]
+    },
+    {
+      "transition": "cut",
+      "musicGain": 0.6,
+      "id": "phi",
+      "set": "jerusalem",
+      "seed": 31,
+      "time": "day",
+      "weather": "none",
+      "music": "vui",
+      "actors": [
+        {
+          "who": "em",
+          "at": [
+            -0.72,
+            0.35
+          ],
+          "face": 16,
+          "mood": "joy",
+          "do": "idle",
+          "hold": "coins",
+          "look": "ban"
+        },
+        {
+          "who": "ban",
+          "at": [
+            0.72,
+            -0.05
+          ],
+          "face": -14,
+          "mood": "joy",
+          "do": "idle",
+          "look": "em"
+        }
+      ],
+      "props": [
+        {
+          "type": "table",
+          "at": [
+            0,
+            -1.2
+          ]
+        },
+        {
+          "type": "bread",
+          "at": [
+            0,
+            -1.2
+          ],
+          "y": 0.76
+        },
+        {
+          "type": "cup",
+          "at": [
+            0.5,
+            -1.2
+          ],
+          "y": 0.76
+        }
+      ],
+      "vo": "Ở nơi xa, anh tiêu tiền không hề tiếc. | Tiệc vui nối tiếp tiệc vui. | Cho đến khi chẳng còn một đồng.",
+      "shots": [
+        {
+          "camera": {
+            "size": "full",
+            "on": [
+              "em",
+              "ban"
+            ],
+            "move": "push",
+            "fg": false
+          },
+          "act": [
+            {
+              "who": "em",
+              "do": "give"
+            },
+            {
+              "who": "ban",
+              "do": "give",
+              "hold": "coins",
+              "at": 0.6
+            }
+          ],
+          "sfx": [
+            "coins"
+          ]
+        },
+        {
+          "camera": {
+            "size": "medium",
+            "on": "em",
+            "move": "orbit-left"
+          },
+          "act": [
+            {
+              "who": "em",
+              "do": "drink",
+              "hold": "cup",
+              "mood": "joy",
+              "at": 0.4
+            }
+          ],
+          "sfx": [
+            "laugh"
+          ]
+        },
+        {
+          "camera": {
+            "size": "close",
+            "on": "em",
+            "move": "push"
+          },
+          "act": [
+            {
+              "who": "em",
+              "hold": "sack",
+              "do": "look-down",
+              "mood": "worried",
+              "at": 0.5
+            }
+          ],
+          "sfx": [
+            "sigh"
+          ]
+        }
+      ]
+    },
+    {
+      "musicGain": 0.7,
+      "id": "doi",
+      "set": "jerusalem",
+      "seed": 31,
+      "time": "day",
+      "weather": "none",
+      "music": "buon",
+      "actors": [
+        {
+          "who": "em_ngheo",
+          "at": [
+            0,
+            0.2
+          ],
+          "face": 4,
+          "mood": "worried",
+          "do": "idle",
+          "hold": "sack",
+          "look": "down"
+        }
+      ],
+      "props": [],
+      "vo": "Nhưng đúng lúc ấy, nạn đói ập tới. | Anh không còn đủ tiền mua một miếng bánh.",
+      "shots": [
+        {
+          "camera": {
+            "size": "wide",
+            "on": "em_ngheo",
+            "move": "pull",
+            "fg": false
+          },
+          "act": [
+            {
+              "who": "em_ngheo",
+              "do": "walk",
+              "to": [
+                0.3,
+                0.7
+              ],
+              "in": 3,
+              "mood": "tired"
+            }
+          ],
+          "sfx": [
+            "wind-gust"
+          ]
+        },
+        {
+          "camera": {
+            "size": "close",
+            "on": "em_ngheo",
+            "move": "push",
+            "angle": "high"
+          },
+          "act": [
+            {
+              "who": "em_ngheo",
+              "mood": "sad",
+              "at": 0.5,
+              "do": "exhale",
+              "look": "down"
+            }
+          ],
+          "sfx": [
+            "breath"
+          ]
+        }
+      ]
+    },
+    {
+      "musicGain": 0.85,
+      "id": "heo",
+      "set": "desert",
+      "seed": 51,
+      "time": "day",
+      "weather": "none",
+      "music": "buon",
+      "actors": [
+        {
+          "who": "em_ngheo",
+          "at": [
+            -0.55,
+            0.35
+          ],
+          "face": 14,
+          "mood": "tired",
+          "do": "idle",
+          "look": "heo1"
+        },
+        {
+          "who": "chu",
+          "at": [
+            0.82,
+            -0.4
+          ],
+          "face": -14,
+          "mood": "calm",
+          "do": "idle",
+          "look": "em_ngheo"
+        },
+        {
+          "who": "heo1",
+          "at": [
+            1.6,
+            0.85
+          ],
+          "face": -35,
+          "mood": "calm",
+          "do": "idle"
+        },
+        {
+          "who": "heo2",
+          "at": [
+            -1.7,
+            -0.8
+          ],
+          "face": 30,
+          "mood": "calm",
+          "do": "idle"
+        }
+      ],
+      "props": [
+        {
+          "type": "fence",
+          "at": [
+            0,
+            -2
+          ],
+          "scale": 1.1
+        },
+        {
+          "type": "bowl",
+          "at": [
+            1,
+            0.8
+          ]
+        },
+        {
+          "type": "hay",
+          "at": [
+            -1.4,
+            -0.4
+          ]
+        }
+      ],
+      "vo": "Anh phải làm thuê, ra đồng chăn heo. | Bụng đói cồn cào, anh thèm cả thức ăn của chúng. | Nhưng chẳng một ai cho anh ăn.",
+      "shots": [
+        {
+          "camera": {
+            "size": "full",
+            "on": [
+              "em_ngheo",
+              "chu",
+              "heo1"
+            ],
+            "move": "pull",
+            "fg": false
+          },
+          "act": [
+            {
+              "who": "chu",
+              "do": "point",
+              "look": "heo1"
+            },
+            {
+              "who": "em_ngheo",
+              "mood": "sad",
+              "at": 0.4
+            }
+          ],
+          "sfx": [
+            "oink"
+          ]
+        },
+        {
+          "camera": {
+            "size": "medium",
+            "on": "em_ngheo",
+            "move": "push",
+            "angle": "eye",
+            "side": 10,
+            "dist": 1.15
+          },
+          "act": [
+            {
+              "who": "em_ngheo",
+              "do": "hold",
+              "hold": "bowl",
+              "mood": "tired",
+              "at": 0.25,
+              "look": "heo1"
+            }
+          ],
+          "sfx": [
+            "oink"
+          ]
+        },
+        {
+          "camera": {
+            "size": "close",
+            "on": "em_ngheo",
+            "move": "push",
+            "angle": "eye",
+            "side": 7
+          },
+          "act": [
+            {
+              "who": "em_ngheo",
+              "do": "idle",
+              "mood": "sad",
+              "at": 0.15,
+              "look": "camera"
+            }
+          ],
+          "sfx": [
+            "sigh"
+          ]
+        }
+      ]
+    },
+    {
+      "musicGain": 0.7,
+      "id": "hoi-tam",
+      "set": "desert",
+      "seed": 51,
+      "time": "day",
+      "weather": "none",
+      "music": "buon",
+      "actors": [
+        {
+          "who": "em_ngheo",
+          "at": [
+            0,
+            0.2
+          ],
+          "face": 4,
+          "mood": "sad",
+          "do": "sit",
+          "look": "down"
+        }
+      ],
+      "props": [
+        {
+          "type": "fence",
+          "at": [
+            0,
+            -2
+          ],
+          "scale": 1.1
+        },
+        {
+          "type": "hay",
+          "at": [
+            -1.4,
+            -0.4
+          ]
+        }
+      ],
+      "vo": "Rồi anh nhớ đến những người làm thuê ở nhà cha. | [em_ngheo] Họ có bánh ăn dư, còn mình đang chết đói. | [em_ngheo] Mình sẽ về, xin cha tha lỗi. | [em_ngheo] Xin cha nhận mình làm một người làm thuê.",
+      "shots": [
+        {
+          "camera": {
+            "size": "full",
+            "on": "em_ngheo",
+            "move": "push",
+            "angle": "high"
+          },
+          "act": [
+            {
+              "who": "em_ngheo",
+              "mood": "worried",
+              "at": 0.5
+            }
+          ],
+          "sfx": [
+            "wind-gust"
+          ]
+        },
+        {
+          "camera": {
+            "size": "close",
+            "on": "em_ngheo",
+            "move": "push",
+            "side": 8
+          },
+          "act": [
+            {
+              "who": "em_ngheo",
+              "mood": "sad",
+              "at": 0.4
+            }
+          ]
+        },
+        {
+          "camera": {
+            "size": "medium",
+            "on": "em_ngheo",
+            "move": "push"
+          },
+          "act": [
+            {
+              "who": "em_ngheo",
+              "do": "hand-heart",
+              "mood": "determined",
+              "at": 0.45,
+              "look": "up"
+            }
+          ],
+          "sfx": [
+            "harp"
+          ]
+        },
+        {
+          "camera": {
+            "size": "close",
+            "on": "em_ngheo",
+            "move": "push",
+            "side": -8
+          },
+          "act": [
+            {
+              "who": "em_ngheo",
+              "mood": "determined",
+              "at": 0.5,
+              "look": "camera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "musicGain": 1.0,
+      "id": "ve",
+      "set": "mountain",
+      "seed": 39,
+      "time": "day",
+      "weather": "none",
+      "music": "buon",
+      "actors": [
+        {
+          "who": "em_ngheo",
+          "at": [
+            0,
+            -2.6
+          ],
+          "face": 4,
+          "mood": "tired",
+          "do": "idle",
+          "hold": "sack",
+          "look": "down"
+        }
+      ],
+      "props": [],
+      "vo": "Vì thế, anh đứng dậy và trở về. | Từng bước trên con đường đầy bụi. | Liệu cha có nhận anh nữa không?",
+      "shots": [
+        {
+          "camera": {
+            "size": "full",
+            "on": "em_ngheo",
+            "move": "follow",
+            "fg": false
+          },
+          "act": [
+            {
+              "who": "em_ngheo",
+              "do": "walk",
+              "to": [
+                0,
+                0.9
+              ],
+              "in": 8
+            }
+          ],
+          "sfx": [
+            "footstep"
+          ]
+        },
+        {
+          "camera": {
+            "size": "close",
+            "on": "em_ngheo",
+            "move": "follow",
+            "side": 6
+          },
+          "act": [
+            {
+              "who": "em_ngheo",
+              "mood": "worried",
+              "at": 0.45,
+              "look": "up"
+            }
+          ]
+        },
+        {
+          "camera": {
+            "size": "epic",
+            "on": "em_ngheo",
+            "move": "rise",
+            "fg": false
+          },
+          "sfx": [
+            "wind-gust"
+          ]
+        }
+      ],
+      "bare": true,
+      "path": true
+    },
+    {
+      "musicGain": 0.7,
+      "id": "nhan-ra",
+      "set": "nazareth",
+      "seed": 12,
+      "time": "day",
+      "weather": "none",
+      "music": "am-ap",
+      "actors": [
+        {
+          "who": "cha",
+          "at": [
+            -0.7,
+            0.1
+          ],
+          "face": 14,
+          "mood": "worried",
+          "do": "idle",
+          "look": "em_ngheo"
+        },
+        {
+          "who": "em_ngheo",
+          "at": [
+            0.7,
+            -3.2
+          ],
+          "face": -10,
+          "mood": "tired",
+          "do": "idle",
+          "look": "cha"
+        }
+      ],
+      "props": [
+        {
+          "type": "stone-house",
+          "at": [
+            -1.8,
+            -2.6
+          ],
+          "w": 3,
+          "h": 2.7,
+          "v": 1
+        },
+        {
+          "type": "tree",
+          "at": [
+            2.2,
+            -2.1
+          ],
+          "scale": 0.8
+        },
+        {
+          "type": "jar",
+          "at": [
+            -1.5,
+            -0.6
+          ]
+        }
+      ],
+      "vo": "Nhưng khi anh còn ở xa, cha đã nhận ra. | Ông động lòng thương, vội chạy ra đón.",
+      "shots": [
+        {
+          "camera": {
+            "size": "close",
+            "on": "cha",
+            "move": "push",
+            "side": 6
+          },
+          "act": [
+            {
+              "who": "cha",
+              "mood": "surprised",
+              "at": 0.4
+            },
+            {
+              "who": "cha",
+              "mood": "tender",
+              "at": 0.7
+            }
+          ],
+          "sfx": [
+            "breath"
+          ]
+        },
+        {
+          "camera": {
+            "size": "full",
+            "on": [
+              "cha",
+              "em_ngheo"
+            ],
+            "move": "follow",
+            "fg": false
+          },
+          "act": [
+            {
+              "who": "cha",
+              "do": "run",
+              "to": [
+                -0.4,
+                -1.7
+              ],
+              "in": 2.8,
+              "face": 25
+            },
+            {
+              "who": "em_ngheo",
+              "do": "walk",
+              "to": [
+                0.6,
+                -1.2
+              ],
+              "in": 3
+            }
+          ],
+          "sfx": [
+            "footstep"
+          ]
+        }
+      ]
+    },
+    {
+      "musicGain": 0.8,
+      "id": "om",
+      "set": "nazareth",
+      "seed": 12,
+      "time": "day",
+      "weather": "none",
+      "music": "am-ap",
+      "actors": [
+        {
+          "who": "cha",
+          "at": [
+            -0.72,
+            0.2
+          ],
+          "face": 22,
+          "mood": "tender",
+          "do": "idle",
+          "look": "em_ngheo"
+        },
+        {
+          "who": "em_ngheo",
+          "at": [
+            0.72,
+            -0.05
+          ],
+          "face": -24,
+          "mood": "sad",
+          "do": "idle",
+          "look": "cha"
+        }
+      ],
+      "props": [
+        {
+          "type": "stone-house",
+          "at": [
+            -1.8,
+            -2.6
+          ],
+          "w": 3,
+          "h": 2.7,
+          "v": 1
+        },
+        {
+          "type": "tree",
+          "at": [
+            2.2,
+            -2.1
+          ],
+          "scale": 0.8
+        },
+        {
+          "type": "jar",
+          "at": [
+            -1.5,
+            -0.6
+          ]
+        }
+      ],
+      "vo": " | Ông ôm lấy con và hôn con.",
+      "shots": [
+        {
+          "camera": {
+            "size": "full",
+            "on": [
+              "cha",
+              "em_ngheo"
+            ],
+            "move": "push",
+            "fg": false
+          },
+          "act": [
+            {
+              "who": "cha",
+              "do": "walk",
+              "to": [
+                -0.37,
+                0.2
+              ],
+              "in": 1.1
+            },
+            {
+              "who": "em_ngheo",
+              "do": "walk",
+              "to": [
+                0.37,
+                -0.05
+              ],
+              "in": 1.1
+            },
+            {
+              "who": "cha",
+              "do": "hug",
+              "mood": "tender",
+              "at": 0.65
+            },
+            {
+              "who": "em_ngheo",
+              "do": "hug",
+              "mood": "cry",
+              "at": 0.75
+            }
+          ],
+          "sfx": [
+            "cloth"
+          ],
+          "hush": true,
+          "dur": 2
+        },
+        {
+          "camera": {
+            "size": "medium",
+            "on": [
+              "cha",
+              "em_ngheo"
+            ],
+            "move": "push",
+            "fg": false
+          },
+          "act": [
+            {
+              "who": "cha",
+              "do": "hug",
+              "mood": "tender",
+              "at": 0.45
+            },
+            {
+              "who": "em_ngheo",
+              "mood": "sad",
+              "at": 0.5
+            }
+          ],
+          "sfx": [
+            "harp"
+          ]
+        }
+      ]
+    },
+    {
+      "transition": "cut",
+      "musicGain": 0.6,
+      "id": "loi",
+      "set": "nazareth",
+      "seed": 12,
+      "time": "day",
+      "weather": "none",
+      "music": "am-ap",
+      "actors": [
+        {
+          "who": "em_ngheo",
+          "at": [
+            -0.72,
+            0.35
+          ],
+          "face": 16,
+          "mood": "sad",
+          "do": "idle",
+          "look": "cha"
+        },
+        {
+          "who": "cha",
+          "at": [
+            0.72,
+            -0.05
+          ],
+          "face": -14,
+          "mood": "tender",
+          "do": "idle",
+          "look": "em_ngheo"
+        }
+      ],
+      "props": [
+        {
+          "type": "stone-house",
+          "at": [
+            -1.8,
+            -2.6
+          ],
+          "w": 3,
+          "h": 2.7,
+          "v": 1
+        },
+        {
+          "type": "tree",
+          "at": [
+            2.2,
+            -2.1
+          ],
+          "scale": 0.8
+        },
+        {
+          "type": "jar",
+          "at": [
+            -1.5,
+            -0.6
+          ]
+        }
+      ],
+      "vo": "[em_ngheo] Cha ơi, con đã có lỗi với trời và cha. | [em_ngheo] Con không còn xứng đáng làm con cha. | Nhưng người cha gọi ngay những gia nhân.",
+      "shots": [
+        {
+          "camera": {
+            "size": "medium",
+            "on": "em_ngheo",
+            "move": "push"
+          },
+          "act": [
+            {
+              "who": "em_ngheo",
+              "do": "hand-heart",
+              "mood": "sad",
+              "at": 0.4
+            }
+          ],
+          "sfx": [
+            "sigh"
+          ]
+        },
+        {
+          "camera": {
+            "size": "close",
+            "on": "em_ngheo",
+            "move": "push",
+            "side": 6
+          },
+          "act": [
+            {
+              "who": "em_ngheo",
+              "mood": "sad",
+              "at": 0.4,
+              "look": "cha"
+            }
+          ]
+        },
+        {
+          "camera": {
+            "size": "full",
+            "on": [
+              "cha",
+              "em_ngheo"
+            ],
+            "move": "pull",
+            "fg": false
+          },
+          "act": [
+            {
+              "who": "cha",
+              "do": "wave",
+              "mood": "joy",
+              "at": 0.45
+            }
+          ],
+          "sfx": [
+            "harp"
+          ]
+        }
+      ]
+    },
+    {
+      "musicGain": 0.9,
+      "id": "don",
+      "set": "stone-home",
+      "seed": 7,
+      "time": "day",
+      "weather": "none",
+      "music": "am-ap",
+      "actors": [
+        {
+          "who": "em_ngheo",
+          "at": [
+            -0.72,
+            0.35
+          ],
+          "face": 16,
+          "mood": "surprised",
+          "do": "idle",
+          "look": "gia"
+        },
+        {
+          "who": "gia",
+          "at": [
+            0.72,
+            -0.05
+          ],
+          "face": -14,
+          "mood": "happy",
+          "do": "idle",
+          "hold": "cloak",
+          "look": "em_ngheo"
+        },
+        {
+          "who": "cha",
+          "at": [
+            0.0,
+            -1.2
+          ],
+          "face": 2,
+          "mood": "tender",
+          "do": "idle",
+          "look": "em_ngheo"
+        }
+      ],
+      "props": [
+        {
+          "type": "table",
+          "at": [
+            0.0,
+            -1.1
+          ],
+          "scale": 0.8
+        },
+        {
+          "type": "jar",
+          "at": [
+            -1.25,
+            -1.5
+          ]
+        },
+        {
+          "type": "basket",
+          "at": [
+            1.45,
+            -1.45
+          ]
+        },
+        {
+          "type": "sandals",
+          "at": [
+            1.25,
+            0.6
+          ],
+          "id": "dep"
+        },
+        {
+          "type": "build",
+          "parts": [
+            {
+              "shape": "ring",
+              "size": [
+                0.09,
+                0.023
+              ],
+              "color": "#cda453",
+              "at": [
+                0,
+                0.11,
+                0
+              ],
+              "fuzz": 180
+            }
+          ],
+          "at": [
+            0.38,
+            -1.1
+          ],
+          "y": 0.76,
+          "id": "nhan"
+        }
+      ],
+      "vo": "[cha] Mau mang chiếc áo đẹp nhất đến cho con ta. | [cha] Đeo nhẫn cho con, mang dép cho con. |  |  | Gia nhân vội làm theo.",
+      "shots": [
+        {
+          "camera": {
+            "size": "medium",
+            "on": "cha",
+            "move": "push"
+          },
+          "act": [
+            {
+              "who": "em_ngheo",
+              "place": [
+                -3.4,
+                -3
+              ],
+              "snap": true
+            },
+            {
+              "who": "gia",
+              "place": [
+                3.4,
+                -3
+              ],
+              "snap": true
+            },
+            {
+              "who": "cha",
+              "do": "point",
+              "mood": "tender",
+              "at": 0.4
+            }
+          ],
+          "sfx": [
+            "cloth"
+          ]
+        },
+        {
+          "camera": {
+            "size": "close",
+            "on": "cha",
+            "move": "push",
+            "side": 10
+          },
+          "act": [
+            {
+              "who": "cha",
+              "do": "give",
+              "mood": "tender",
+              "at": 0.5
+            }
+          ],
+          "sfx": [
+            "harp"
+          ]
+        },
+        {
+          "camera": {
+            "size": "extreme",
+            "on": "nhan",
+            "angle": "high",
+            "move": "push",
+            "fit": false
+          },
+          "dur": 1.8,
+          "sfx": [
+            "shimmer"
+          ],
+          "act": [
+            {
+              "who": "cha",
+              "place": [
+                3.4,
+                -3
+              ],
+              "snap": true
+            }
+          ]
+        },
+        {
+          "camera": {
+            "size": "extreme",
+            "on": "dep",
+            "angle": "high",
+            "move": "push",
+            "fit": false
+          },
+          "dur": 1.8,
+          "sfx": [
+            "cloth"
+          ]
+        },
+        {
+          "camera": {
+            "size": "full",
+            "on": [
+              "em_ngheo",
+              "gia"
+            ],
+            "move": "push",
+            "fg": false
+          },
+          "act": [
+            {
+              "who": "em_ngheo",
+              "place": [
+                -0.72,
+                0.35
+              ],
+              "snap": true
+            },
+            {
+              "who": "gia",
+              "place": [
+                0.72,
+                -0.05
+              ],
+              "snap": true
+            },
+            {
+              "who": "cha",
+              "place": [
+                3.4,
+                -3
+              ],
+              "snap": true
+            },
+            {
+              "who": "gia",
+              "do": "give",
+              "hold": "cloak"
+            },
+            {
+              "who": "em_ngheo",
+              "do": "give",
+              "hold": "cloak",
+              "at": 0.5
+            }
+          ],
+          "sfx": [
+            "cloth"
+          ]
+        }
+      ]
+    },
+    {
+      "musicGain": 1.05,
+      "id": "tiec",
+      "set": "nazareth",
+      "seed": 12,
+      "time": "day",
+      "weather": "none",
+      "music": "vui",
+      "actors": [
+        {
+          "who": "cha",
+          "at": [
+            -0.72,
+            0.35
+          ],
+          "face": 16,
+          "mood": "tender",
+          "do": "idle",
+          "look": "em"
+        },
+        {
+          "who": "em",
+          "at": [
+            0.72,
+            -0.05
+          ],
+          "face": -14,
+          "mood": "happy",
+          "do": "idle",
+          "look": "cha"
+        },
+        {
+          "who": "gia",
+          "at": [
+            0.05,
+            0.95
+          ],
+          "face": 2,
+          "mood": "joy",
+          "do": "idle",
+          "look": "cha"
+        }
+      ],
+      "props": [
+        {
+          "type": "stone-house",
+          "at": [
+            -1.8,
+            -2.6
+          ],
+          "w": 3,
+          "h": 2.7,
+          "v": 1
+        },
+        {
+          "type": "tree",
+          "at": [
+            2.2,
+            -2.1
+          ],
+          "scale": 0.8
+        },
+        {
+          "type": "jar",
+          "at": [
+            -1.5,
+            -0.6
+          ]
+        },
+        {
+          "type": "table",
+          "at": [
+            0,
+            -1.1
+          ]
+        },
+        {
+          "type": "bread",
+          "at": [
+            0,
+            -1.1
+          ],
+          "y": 0.76
+        },
+        {
+          "type": "cup",
+          "at": [
+            0.45,
+            -1.1
+          ],
+          "y": 0.76
+        }
+      ],
+      "vo": "[cha] Hãy làm tiệc với con bê béo! | Cả nhà vui mừng vì người con đã trở về. | Tiếng ca múa vang lên khắp sân.",
+      "shots": [
+        {
+          "camera": {
+            "size": "medium",
+            "on": "cha",
+            "move": "push"
+          },
+          "act": [
+            {
+              "who": "em",
+              "place": [
+                3.4,
+                -3
+              ],
+              "snap": true
+            },
+            {
+              "who": "gia",
+              "place": [
+                -3.4,
+                -3
+              ],
+              "snap": true
+            },
+            {
+              "who": "cha",
+              "do": "point",
+              "mood": "determined",
+              "at": 0.45
+            }
+          ],
+          "sfx": [
+            "clap"
+          ]
+        },
+        {
+          "camera": {
+            "size": "full",
+            "on": [
+              "cha",
+              "em",
+              "gia"
+            ],
+            "move": "rise",
+            "fg": false,
+            "side": 0
+          },
+          "act": [
+            {
+              "who": "cha",
+              "place": [
+                -1.4,
+                0.4
+              ],
+              "snap": true
+            },
+            {
+              "who": "em",
+              "place": [
+                0,
+                0.4
+              ],
+              "snap": true
+            },
+            {
+              "who": "gia",
+              "place": [
+                1.4,
+                0.4
+              ],
+              "snap": true
+            },
+            {
+              "who": "cha",
+              "do": "clap",
+              "mood": "joy",
+              "at": 0.3
+            },
+            {
+              "who": "em",
+              "do": "clap",
+              "mood": "joy",
+              "at": 0.4
+            },
+            {
+              "who": "gia",
+              "do": "dance"
+            }
+          ],
+          "sfx": [
+            "drum",
+            "clap"
+          ]
+        },
+        {
+          "camera": {
+            "size": "wide",
+            "on": [
+              "cha",
+              "em",
+              "gia"
+            ],
+            "move": "pull",
+            "fg": false,
+            "side": 0
+          },
+          "act": [
+            {
+              "who": "cha",
+              "do": "clap"
+            },
+            {
+              "who": "em",
+              "do": "dance"
+            }
+          ],
+          "sfx": [
+            "laugh"
+          ]
+        }
+      ]
+    },
+    {
+      "transition": "cut",
+      "musicGain": 0.6,
+      "id": "anh-ca",
+      "set": "hill",
+      "seed": 71,
+      "time": "day",
+      "weather": "none",
+      "music": "am-ap",
+      "actors": [
+        {
+          "who": "anh",
+          "at": [
+            -0.72,
+            0.35
+          ],
+          "face": 16,
+          "mood": "tired",
+          "do": "idle",
+          "look": "gia"
+        },
+        {
+          "who": "gia",
+          "at": [
+            0.72,
+            -0.05
+          ],
+          "face": -14,
+          "mood": "happy",
+          "do": "idle",
+          "look": "anh"
+        }
+      ],
+      "props": [],
+      "vo": "Trong khi ấy, người anh từ ngoài đồng trở về. | Nghe tiếng nhạc, anh gọi một gia nhân hỏi chuyện. | [gia] Em cậu đã về. Cha mở tiệc mừng em bình an.",
+      "shots": [
+        {
+          "camera": {
+            "size": "full",
+            "on": [
+              "anh",
+              "gia"
+            ],
+            "move": "follow",
+            "fg": false
+          },
+          "act": [
+            {
+              "who": "anh",
+              "do": "walk",
+              "to": [
+                -0.55,
+                0.6
+              ],
+              "in": 2.6
+            }
+          ],
+          "sfx": [
+            "footstep"
+          ]
+        },
+        {
+          "camera": {
+            "size": "medium",
+            "on": "anh",
+            "move": "push"
+          },
+          "act": [
+            {
+              "who": "anh",
+              "do": "point",
+              "mood": "surprised",
+              "at": 0.45
+            }
+          ],
+          "sfx": [
+            "drum"
+          ]
+        },
+        {
+          "camera": {
+            "size": "close",
+            "on": "gia",
+            "move": "push",
+            "side": -6
+          },
+          "act": [
+            {
+              "who": "gia",
+              "do": "hand-heart",
+              "mood": "joy",
+              "at": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "transition": "cut",
+      "musicGain": 0.6,
+      "id": "gian",
+      "set": "nazareth",
+      "seed": 12,
+      "time": "day",
+      "weather": "none",
+      "music": "buon",
+      "actors": [
+        {
+          "who": "anh",
+          "at": [
+            -0.72,
+            0.35
+          ],
+          "face": 16,
+          "mood": "angry",
+          "do": "idle",
+          "look": "cha"
+        },
+        {
+          "who": "cha",
+          "at": [
+            0.72,
+            -0.05
+          ],
+          "face": -14,
+          "mood": "worried",
+          "do": "idle",
+          "look": "anh"
+        }
+      ],
+      "props": [
+        {
+          "type": "stone-house",
+          "at": [
+            -1.8,
+            -2.6
+          ],
+          "w": 3,
+          "h": 2.7,
+          "v": 1
+        },
+        {
+          "type": "tree",
+          "at": [
+            2.2,
+            -2.1
+          ],
+          "scale": 0.8
+        },
+        {
+          "type": "jar",
+          "at": [
+            -1.5,
+            -0.6
+          ]
+        }
+      ],
+      "vo": "Nhưng anh nổi giận, không chịu bước vào nhà. | Người cha lại ra ngoài, lần này để dỗ dành con cả.",
+      "shots": [
+        {
+          "camera": {
+            "size": "close",
+            "on": "anh",
+            "move": "push"
+          },
+          "act": [
+            {
+              "who": "anh",
+              "do": "refuse",
+              "mood": "angry",
+              "at": 0.4
+            }
+          ],
+          "sfx": [
+            "sigh"
+          ]
+        },
+        {
+          "camera": {
+            "size": "full",
+            "on": [
+              "cha",
+              "anh"
+            ],
+            "move": "push",
+            "fg": false
+          },
+          "act": [
+            {
+              "who": "cha",
+              "do": "walk",
+              "to": [
+                0.45,
+                0.05
+              ],
+              "in": 1.8
+            },
+            {
+              "who": "cha",
+              "mood": "tender",
+              "at": 0.65
+            }
+          ],
+          "sfx": [
+            "footstep"
+          ]
+        }
+      ]
+    },
+    {
+      "transition": "cut",
+      "musicGain": 0.6,
+      "id": "trach",
+      "set": "nazareth",
+      "seed": 12,
+      "time": "day",
+      "weather": "none",
+      "music": "buon",
+      "actors": [
+        {
+          "who": "anh",
+          "at": [
+            -0.72,
+            0.35
+          ],
+          "face": 16,
+          "mood": "angry",
+          "do": "idle",
+          "look": "cha"
+        },
+        {
+          "who": "cha",
+          "at": [
+            0.72,
+            -0.05
+          ],
+          "face": -14,
+          "mood": "tender",
+          "do": "idle",
+          "look": "anh"
+        }
+      ],
+      "props": [
+        {
+          "type": "stone-house",
+          "at": [
+            -1.8,
+            -2.6
+          ],
+          "w": 3,
+          "h": 2.7,
+          "v": 1
+        },
+        {
+          "type": "tree",
+          "at": [
+            2.2,
+            -2.1
+          ],
+          "scale": 0.8
+        },
+        {
+          "type": "jar",
+          "at": [
+            -1.5,
+            -0.6
+          ]
+        }
+      ],
+      "vo": "[anh] Bao năm con làm việc, chưa hề trái lời cha. | [anh] Cha chưa cho con một con dê để mừng với bạn. | [anh] Vậy mà em phung phí hết, cha lại mở tiệc!",
+      "shots": [
+        {
+          "camera": {
+            "size": "medium",
+            "on": "anh",
+            "move": "push",
+            "side": 7
+          },
+          "act": [
+            {
+              "who": "anh",
+              "do": "hand-heart",
+              "mood": "sad",
+              "at": 0.4
+            }
+          ],
+          "sfx": [
+            "sigh"
+          ]
+        },
+        {
+          "camera": {
+            "size": "close",
+            "on": "anh",
+            "move": "push",
+            "side": 10
+          },
+          "act": [
+            {
+              "who": "anh",
+              "do": "point",
+              "mood": "angry",
+              "at": 0.4
+            }
+          ]
+        },
+        {
+          "camera": {
+            "size": "medium",
+            "on": "anh",
+            "move": "push",
+            "side": -5
+          },
+          "act": [
+            {
+              "who": "anh",
+              "do": "hands-hips",
+              "mood": "sad",
+              "at": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "musicGain": 1.15,
+      "id": "ket",
+      "set": "doorway",
+      "seed": 12,
+      "time": "day",
+      "weather": "none",
+      "music": "am-ap",
+      "actors": [
+        {
+          "who": "anh",
+          "at": [
+            -0.72,
+            0.35
+          ],
+          "face": 16,
+          "mood": "sad",
+          "do": "idle",
+          "look": "cha"
+        },
+        {
+          "who": "cha",
+          "at": [
+            0.72,
+            -0.05
+          ],
+          "face": -14,
+          "mood": "tender",
+          "do": "idle",
+          "look": "anh"
+        }
+      ],
+      "props": [],
+      "vo": "[cha] Con à, con vẫn luôn ở bên cha. | [cha] Mọi thứ của cha đều thuộc về con. | [cha] Hãy vui vì em con đã mất mà nay tìm lại được. | Cánh cửa nhà vẫn mở.",
+      "shots": [
+        {
+          "camera": {
+            "size": "medium",
+            "on": "cha",
+            "move": "push",
+            "side": -6
+          },
+          "act": [
+            {
+              "who": "cha",
+              "do": "hand-heart",
+              "mood": "tender",
+              "at": 0.45
+            }
+          ],
+          "sfx": [
+            "harp"
+          ]
+        },
+        {
+          "camera": {
+            "size": "close",
+            "on": "cha",
+            "move": "push",
+            "side": -10
+          },
+          "act": [
+            {
+              "who": "cha",
+              "mood": "tender",
+              "at": 0.4
+            }
+          ]
+        },
+        {
+          "camera": {
+            "size": "full",
+            "on": [
+              "cha",
+              "anh"
+            ],
+            "move": "pull",
+            "fg": false
+          },
+          "act": [
+            {
+              "who": "cha",
+              "do": "comfort",
+              "look": "anh"
+            },
+            {
+              "who": "anh",
+              "mood": "worried",
+              "at": 0.6
+            }
+          ],
+          "sfx": [
+            "harp"
+          ]
+        },
+        {
+          "camera": {
+            "size": "wide",
+            "on": [
+              "cha",
+              "anh"
+            ],
+            "move": "pull",
+            "fg": false
+          },
+          "sfx": [
+            "bell"
+          ]
+        }
+      ],
+      "open": true
+    }
   ],
-  "san-nha": [
-   "di",
-   "nhan-ra",
-   "om",
-   "loi",
-   "tiec",
-   "gian",
-   "trach"
-  ],
-  "trong-nha": [
-   "chia",
-   "don"
-  ],
-  "xu-xa": [
-   "phi",
-   "doi"
-  ],
-  "dong-heo": [
-   "heo",
-   "hoi-tam"
-  ]
- },
- "cast": {
-  "cha": {
-   "type": "human",
-   "skin": "#c98c61",
-   "nose": "#bc7954",
-   "name": "Người cha",
-   "shape": "thuong",
-   "robe": "#9c7350",
-   "trim": "#e4c99b",
-   "sash": "#6f4b3c",
-   "hair": "#d9d1c5",
-   "hairStyle": "short",
-   "beard": "#ddd3c5",
-   "longBeard": true,
-   "hat": "bang",
-   "hatColor": "#ddceb0",
-   "voice": {
-    "vieneu": "Phạm Tuyên",
-    "pitch": -1.5,
-    "speed": 0.93
-   }
-  },
-  "em": {
-   "type": "human",
-   "skin": "#c98c61",
-   "nose": "#bc7954",
-   "name": "Người con thứ",
-   "shape": "gay",
-   "robe": "#537c67",
-   "sash": "#b99b6c",
-   "hair": "#47301c",
-   "hairStyle": "curly",
-   "voice": {
-    "vieneu": "Minh Đức",
-    "pitch": 0,
-    "speed": 0.92
-   }
-  },
-  "em_ngheo": {
-   "type": "human",
-   "skin": "#c98c61",
-   "nose": "#bc7954",
-   "name": "Người con thứ lúc khốn khó",
-   "shape": "gay",
-   "robe": "#8a8270",
-   "sash": "#b99b6c",
-   "hair": "#47301c",
-   "hairStyle": "curly",
-   "shoe": "#635449",
-   "voice": {
-    "vieneu": "Minh Đức",
-    "pitch": 0,
-    "speed": 0.92
-   }
-  },
-  "anh": {
-   "type": "human",
-   "skin": "#c98c61",
-   "nose": "#bc7954",
-   "name": "Người con cả",
-   "shape": "cao",
-   "robe": "#af7d3b",
-   "sash": "#6f432c",
-   "hair": "#38291c",
-   "hairStyle": "short",
-   "beard": "#4d3425",
-   "voice": {
-    "vieneu": "Quốc Tuấn",
-    "pitch": 0,
-    "speed": 0.92
-   }
-  },
-  "gia": {
-   "type": "human",
-   "skin": "#c98c61",
-   "nose": "#bc7954",
-   "name": "Gia nhân",
-   "shape": "beo",
-   "robe": "#826788",
-   "sash": "#d6b382",
-   "hair": "#4e3626",
-   "hairStyle": "short",
-   "voice": {
-    "vieneu": "Hải Đăng",
-    "pitch": 0,
-    "speed": 0.92
-   }
-  },
-  "chu": {
-   "type": "human",
-   "skin": "#c98c61",
-   "nose": "#bc7954",
-   "name": "Chủ đàn heo",
-   "shape": "thuong",
-   "robe": "#82514a",
-   "hair": "#493020",
-   "hairStyle": "short",
-   "beard": "#493020"
-  },
-  "ban": {
-   "type": "human",
-   "skin": "#c98c61",
-   "nose": "#bc7954",
-   "name": "Bạn ở xứ xa",
-   "shape": "beo",
-   "robe": "#73658b",
-   "hair": "#4c2d20",
-   "hairStyle": "curly"
-  },
-  "heo1": {
-   "type": "pig",
-   "stand": false,
-   "fur": "#d1a89a",
-   "height": 0.75
-  },
-  "heo2": {
-   "type": "pig",
-   "stand": false,
-   "fur": "#af9182",
-   "height": 0.8
-  }
- },
- "scenes": [
-  {
-   "musicGain": 0.7,
-   "id": "mo",
-   "set": "doorway",
-   "seed": 12,
-   "time": "day",
-   "weather": "none",
-   "music": "am-ap",
-   "actors": [
-    {
-     "who": "cha",
-     "at": [
-      0,
-      0.2
-     ],
-     "face": 4,
-     "mood": "worried",
-     "do": "idle",
-     "look": [
-      0,
-      1,
-      5
-     ]
-    }
-   ],
-   "props": [],
-   "vo": "Liệu con có còn nhớ đường về nhà? | Khi bị trách vì đón người có tội, | Chúa Giê-su kể về một người cha có hai con.",
-   "shots": [
-    {
-     "camera": {
-      "size": "close",
-      "on": "cha",
-      "move": "push",
-      "side": 8
-     },
-     "act": [
-      {
-       "who": "cha",
-       "mood": "sad",
-       "at": 0.45,
-       "look": "down"
-      }
-     ],
-     "sfx": [
-      "wind-gust"
-     ]
-    },
-    {
-     "camera": {
-      "size": "medium",
-      "on": "cha",
-      "move": "pull",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "cha",
-       "mood": "tender",
-       "at": 0.5,
-       "look": [
-        0,
-        1,
-        5
-       ]
-      }
-     ],
-     "sfx": [
-      "sigh"
-     ]
-    },
-    {
-     "camera": {
-      "size": "full",
-      "on": "cha",
-      "move": "pull",
-      "fg": false
-     }
-    }
-   ],
-   "open": true
-  },
-  {
-   "transition": "cut",
-   "musicGain": 0.6,
-   "id": "chia",
-   "set": "stone-home",
-   "seed": 7,
-   "time": "day",
-   "weather": "none",
-   "music": "am-ap",
-   "actors": [
-    {
-     "who": "em",
-     "at": [
-      -0.72,
-      0.35
-     ],
-     "face": 16,
-     "mood": "determined",
-     "do": "idle",
-     "look": "cha"
-    },
-    {
-     "who": "cha",
-     "at": [
-      0.72,
-      -0.05
-     ],
-     "face": -14,
-     "mood": "worried",
-     "do": "idle",
-     "look": "em"
-    },
-    {
-     "who": "anh",
-     "at": [
-      0.05,
-      -1.15
-     ],
-     "face": 0,
-     "mood": "calm",
-     "do": "idle",
-     "look": "cha"
-    }
-   ],
-   "props": [
-    {
-     "type": "table",
-     "at": [
-      0.0,
-      -1.1
-     ],
-     "scale": 0.8
-    },
-    {
-     "type": "jar",
-     "at": [
-      -1.25,
-      -1.5
-     ]
-    },
-    {
-     "type": "basket",
-     "at": [
-      1.45,
-      -1.45
-     ]
-    }
-   ],
-   "vo": "[em] Cha ơi, con muốn nhận phần gia tài của mình. | Người cha không giữ con lại. | Ông chia của cải cho cả hai con.",
-   "shots": [
-    {
-     "camera": {
-      "size": "medium",
-      "on": "em",
-      "move": "push",
-      "side": 7
-     },
-     "act": [
-      {
-       "who": "cha",
-       "place": [
-        3.4,
-        -3
-       ],
-       "snap": true
-      },
-      {
-       "who": "anh",
-       "place": [
-        -3.4,
-        -3
-       ],
-       "snap": true
-      },
-      {
-       "who": "em",
-       "do": "hand-heart",
-       "mood": "determined",
-       "at": 0.4
-      }
-     ]
-    },
-    {
-     "camera": {
-      "size": "close",
-      "on": "cha",
-      "move": "push",
-      "side": -6
-     },
-     "act": [
-      {
-       "who": "cha",
-       "place": [
-        0.72,
-        -0.05
-       ],
-       "snap": true
-      },
-      {
-       "who": "em",
-       "place": [
-        -3.4,
-        -3
-       ],
-       "snap": true
-      },
-      {
-       "who": "anh",
-       "place": [
-        3.4,
-        -3
-       ],
-       "snap": true
-      },
-      {
-       "who": "cha",
-       "mood": "sad",
-       "at": 0.45
-      }
-     ],
-     "sfx": [
-      "sigh"
-     ]
-    },
-    {
-     "camera": {
-      "size": "full",
-      "on": [
-       "cha",
-       "em",
-       "anh"
-      ],
-      "move": "pull",
-      "fg": false,
-      "side": 0
-     },
-     "act": [
-      {
-       "who": "em",
-       "place": [
-        -0.72,
-        0.35
-       ],
-       "snap": true
-      },
-      {
-       "who": "anh",
-       "place": [
-        0.05,
-        0.95
-       ],
-       "snap": true,
-       "face": 3
-      },
-      {
-       "who": "cha",
-       "do": "give",
-       "hold": "coins"
-      },
-      {
-       "who": "em",
-       "do": "give",
-       "at": 0.4,
-       "hold": "sack"
-      },
-      {
-       "who": "anh",
-       "do": "hold",
-       "hold": "sack",
-       "at": 0.55
-      }
-     ],
-     "sfx": [
-      "coins"
-     ]
-    }
-   ]
-  },
-  {
-   "musicGain": 1.0,
-   "id": "di",
-   "set": "nazareth",
-   "seed": 12,
-   "time": "day",
-   "weather": "none",
-   "music": "am-ap",
-   "actors": [
-    {
-     "who": "cha",
-     "at": [
-      -0.7,
-      -0.1
-     ],
-     "face": 20,
-     "mood": "sad",
-     "do": "idle",
-     "look": "em"
-    },
-    {
-     "who": "em",
-     "at": [
-      0.7,
-      -0.4
-     ],
-     "face": -16,
-     "mood": "happy",
-     "do": "idle",
-     "hold": "sack",
-     "look": "cha"
-    }
-   ],
-   "props": [
-    {
-     "type": "stone-house",
-     "at": [
-      -1.8,
-      -2.6
-     ],
-     "w": 3,
-     "h": 2.7,
-     "v": 1
-    },
-    {
-     "type": "tree",
-     "at": [
-      2.2,
-      -2.1
-     ],
-     "scale": 0.8
-    },
-    {
-     "type": "jar",
-     "at": [
-      -1.5,
-      -0.6
-     ]
-    }
-   ],
-   "vo": "Ít ngày sau, người con gom hết tài sản. | Rồi anh lên đường đến một xứ xa. | Cánh cửa nhà ở lại phía sau.",
-   "shots": [
-    {
-     "camera": {
-      "size": "medium",
-      "on": "em",
-      "move": "push"
-     },
-     "act": [
-      {
-       "who": "em",
-       "do": "hold",
-       "mood": "determined",
-       "at": 0.45
-      }
-     ],
-     "sfx": [
-      "cloth"
-     ]
-    },
-    {
-     "camera": {
-      "size": "full",
-      "on": [
-       "cha",
-       "em"
-      ],
-      "move": "follow",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "em",
-       "do": "walk",
-       "to": [
-        1.1,
-        1.65
-       ],
-       "in": 3,
-       "look": "none",
-       "face": 20
-      },
-      {
-       "who": "cha",
-       "do": "wave",
-       "mood": "sad",
-       "at": 0.3
-      }
-     ],
-     "sfx": [
-      "footstep"
-     ]
-    },
-    {
-     "camera": {
-      "size": "close",
-      "on": "cha",
-      "move": "push",
-      "side": 8
-     },
-     "act": [
-      {
-       "who": "cha",
-       "mood": "sad",
-       "look": "down",
-       "at": 0.5
-      }
-     ],
-     "sfx": [
-      "sigh"
-     ]
-    }
-   ]
-  },
-  {
-   "transition": "cut",
-   "musicGain": 0.6,
-   "id": "phi",
-   "set": "jerusalem",
-   "seed": 31,
-   "time": "day",
-   "weather": "none",
-   "music": "vui",
-   "actors": [
-    {
-     "who": "em",
-     "at": [
-      -0.72,
-      0.35
-     ],
-     "face": 16,
-     "mood": "joy",
-     "do": "idle",
-     "hold": "coins",
-     "look": "ban"
-    },
-    {
-     "who": "ban",
-     "at": [
-      0.72,
-      -0.05
-     ],
-     "face": -14,
-     "mood": "joy",
-     "do": "idle",
-     "look": "em"
-    }
-   ],
-   "props": [
-    {
-     "type": "table",
-     "at": [
-      0,
-      -1.2
-     ]
-    },
-    {
-     "type": "bread",
-     "at": [
-      0,
-      -1.2
-     ],
-     "y": 0.76
-    },
-    {
-     "type": "cup",
-     "at": [
-      0.5,
-      -1.2
-     ],
-     "y": 0.76
-    }
-   ],
-   "vo": "Ở nơi xa, anh tiêu tiền không hề tiếc. | Tiệc vui nối tiếp tiệc vui. | Cho đến khi chẳng còn một đồng.",
-   "shots": [
-    {
-     "camera": {
-      "size": "full",
-      "on": [
-       "em",
-       "ban"
-      ],
-      "move": "push",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "em",
-       "do": "give"
-      },
-      {
-       "who": "ban",
-       "do": "give",
-       "hold": "coins",
-       "at": 0.6
-      }
-     ],
-     "sfx": [
-      "coins"
-     ]
-    },
-    {
-     "camera": {
-      "size": "medium",
-      "on": "em",
-      "move": "orbit-left"
-     },
-     "act": [
-      {
-       "who": "em",
-       "do": "drink",
-       "hold": "cup",
-       "mood": "joy",
-       "at": 0.4
-      }
-     ],
-     "sfx": [
-      "laugh"
-     ]
-    },
-    {
-     "camera": {
-      "size": "close",
-      "on": "em",
-      "move": "push"
-     },
-     "act": [
-      {
-       "who": "em",
-       "hold": "sack",
-       "do": "look-down",
-       "mood": "worried",
-       "at": 0.5
-      }
-     ],
-     "sfx": [
-      "sigh"
-     ]
-    }
-   ]
-  },
-  {
-   "musicGain": 0.7,
-   "id": "doi",
-   "set": "jerusalem",
-   "seed": 31,
-   "time": "day",
-   "weather": "none",
-   "music": "buon",
-   "actors": [
-    {
-     "who": "em_ngheo",
-     "at": [
-      0,
-      0.2
-     ],
-     "face": 4,
-     "mood": "worried",
-     "do": "idle",
-     "hold": "sack",
-     "look": "down"
-    }
-   ],
-   "props": [],
-   "vo": "Nhưng đúng lúc ấy, nạn đói ập tới. | Anh không còn đủ tiền mua một miếng bánh.",
-   "shots": [
-    {
-     "camera": {
-      "size": "wide",
-      "on": "em_ngheo",
-      "move": "pull",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "em_ngheo",
-       "do": "walk",
-       "to": [
-        0.3,
-        0.7
-       ],
-       "in": 3,
-       "mood": "tired"
-      }
-     ],
-     "sfx": [
-      "wind-gust"
-     ]
-    },
-    {
-     "camera": {
-      "size": "close",
-      "on": "em_ngheo",
-      "move": "push",
-      "angle": "high"
-     },
-     "act": [
-      {
-       "who": "em_ngheo",
-       "mood": "sad",
-       "at": 0.5,
-       "do": "exhale",
-       "look": "down"
-      }
-     ],
-     "sfx": [
-      "breath"
-     ]
-    }
-   ]
-  },
-  {
-   "musicGain": 0.85,
-   "id": "heo",
-   "set": "desert",
-   "seed": 51,
-   "time": "day",
-   "weather": "none",
-   "music": "buon",
-   "actors": [
-    {
-     "who": "em_ngheo",
-     "at": [
-      -0.55,
-      0.35
-     ],
-     "face": 14,
-     "mood": "tired",
-     "do": "idle",
-     "look": "heo1"
-    },
-    {
-     "who": "chu",
-     "at": [
-      0.82,
-      -0.4
-     ],
-     "face": -14,
-     "mood": "calm",
-     "do": "idle",
-     "look": "em_ngheo"
-    },
-    {
-     "who": "heo1",
-     "at": [
-      1.6,
-      0.85
-     ],
-     "face": -35,
-     "mood": "calm",
-     "do": "idle"
-    },
-    {
-     "who": "heo2",
-     "at": [
-      -1.7,
-      -0.8
-     ],
-     "face": 30,
-     "mood": "calm",
-     "do": "idle"
-    }
-   ],
-   "props": [
-    {
-     "type": "fence",
-     "at": [
-      0,
-      -2
-     ],
-     "scale": 1.1
-    },
-    {
-     "type": "bowl",
-     "at": [
-      1,
-      0.8
-     ]
-    },
-    {
-     "type": "hay",
-     "at": [
-      -1.4,
-      -0.4
-     ]
-    }
-   ],
-   "vo": "Anh phải làm thuê, ra đồng chăn heo. | Bụng đói cồn cào, anh thèm cả thức ăn của chúng. | Nhưng chẳng một ai cho anh ăn.",
-   "shots": [
-    {
-     "camera": {
-      "size": "full",
-      "on": [
-       "em_ngheo",
-       "chu",
-       "heo1"
-      ],
-      "move": "pull",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "chu",
-       "do": "point",
-       "look": "heo1"
-      },
-      {
-       "who": "em_ngheo",
-       "mood": "sad",
-       "at": 0.4
-      }
-     ],
-     "sfx": [
-      "oink"
-     ]
-    },
-    {
-     "camera": {
-      "size": "medium",
-      "on": "em_ngheo",
-      "move": "push",
-      "angle": "eye",
-      "side": 10,
-      "dist": 1.15
-     },
-     "act": [
-      {
-       "who": "em_ngheo",
-       "do": "hold",
-       "hold": "bowl",
-       "mood": "tired",
-       "at": 0.25,
-       "look": "heo1"
-      }
-     ],
-     "sfx": [
-      "oink"
-     ]
-    },
-    {
-     "camera": {
-      "size": "close",
-      "on": "em_ngheo",
-      "move": "push",
-      "angle": "eye",
-      "side": 7
-     },
-     "act": [
-      {
-       "who": "em_ngheo",
-       "do": "idle",
-       "mood": "sad",
-       "at": 0.15,
-       "look": "camera"
-      }
-     ],
-     "sfx": [
-      "sigh"
-     ]
-    }
-   ]
-  },
-  {
-   "musicGain": 0.7,
-   "id": "hoi-tam",
-   "set": "desert",
-   "seed": 51,
-   "time": "day",
-   "weather": "none",
-   "music": "buon",
-   "actors": [
-    {
-     "who": "em_ngheo",
-     "at": [
-      0,
-      0.2
-     ],
-     "face": 4,
-     "mood": "sad",
-     "do": "sit",
-     "look": "down"
-    }
-   ],
-   "props": [
-    {
-     "type": "fence",
-     "at": [
-      0,
-      -2
-     ],
-     "scale": 1.1
-    },
-    {
-     "type": "hay",
-     "at": [
-      -1.4,
-      -0.4
-     ]
-    }
-   ],
-   "vo": "Rồi anh nhớ đến những người làm thuê ở nhà cha. | [em_ngheo] Họ có bánh ăn dư, còn mình đang chết đói. | [em_ngheo] Mình sẽ về, xin cha tha lỗi. | [em_ngheo] Xin cha nhận mình làm một người làm thuê.",
-   "shots": [
-    {
-     "camera": {
-      "size": "full",
-      "on": "em_ngheo",
-      "move": "push",
-      "angle": "high"
-     },
-     "act": [
-      {
-       "who": "em_ngheo",
-       "mood": "worried",
-       "at": 0.5
-      }
-     ],
-     "sfx": [
-      "wind-gust"
-     ]
-    },
-    {
-     "camera": {
-      "size": "close",
-      "on": "em_ngheo",
-      "move": "push",
-      "side": 8
-     },
-     "act": [
-      {
-       "who": "em_ngheo",
-       "mood": "sad",
-       "at": 0.4
-      }
-     ]
-    },
-    {
-     "camera": {
-      "size": "medium",
-      "on": "em_ngheo",
-      "move": "push"
-     },
-     "act": [
-      {
-       "who": "em_ngheo",
-       "do": "hand-heart",
-       "mood": "determined",
-       "at": 0.45,
-       "look": "up"
-      }
-     ],
-     "sfx": [
-      "harp"
-     ]
-    },
-    {
-     "camera": {
-      "size": "close",
-      "on": "em_ngheo",
-      "move": "push",
-      "side": -8
-     },
-     "act": [
-      {
-       "who": "em_ngheo",
-       "mood": "determined",
-       "at": 0.5,
-       "look": "camera"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "musicGain": 1.0,
-   "id": "ve",
-   "set": "mountain",
-   "seed": 39,
-   "time": "day",
-   "weather": "none",
-   "music": "buon",
-   "actors": [
-    {
-     "who": "em_ngheo",
-     "at": [
-      0,
-      -2.6
-     ],
-     "face": 4,
-     "mood": "tired",
-     "do": "idle",
-     "hold": "sack",
-     "look": "down"
-    }
-   ],
-   "props": [],
-   "vo": "Vì thế, anh đứng dậy và trở về. | Từng bước trên con đường đầy bụi. | Liệu cha có nhận anh nữa không?",
-   "shots": [
-    {
-     "camera": {
-      "size": "full",
-      "on": "em_ngheo",
-      "move": "follow",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "em_ngheo",
-       "do": "walk",
-       "to": [
-        0,
-        0.9
-       ],
-       "in": 8
-      }
-     ],
-     "sfx": [
-      "footstep"
-     ]
-    },
-    {
-     "camera": {
-      "size": "close",
-      "on": "em_ngheo",
-      "move": "follow",
-      "side": 6
-     },
-     "act": [
-      {
-       "who": "em_ngheo",
-       "mood": "worried",
-       "at": 0.45,
-       "look": "up"
-      }
-     ]
-    },
-    {
-     "camera": {
-      "size": "epic",
-      "on": "em_ngheo",
-      "move": "rise",
-      "fg": false
-     },
-     "sfx": [
-      "wind-gust"
-     ]
-    }
-   ],
-   "bare": true,
-   "path": true
-  },
-  {
-   "musicGain": 0.7,
-   "id": "nhan-ra",
-   "set": "nazareth",
-   "seed": 12,
-   "time": "day",
-   "weather": "none",
-   "music": "am-ap",
-   "actors": [
-    {
-     "who": "cha",
-     "at": [
-      -0.7,
-      0.1
-     ],
-     "face": 14,
-     "mood": "worried",
-     "do": "idle",
-     "look": "em_ngheo"
-    },
-    {
-     "who": "em_ngheo",
-     "at": [
-      0.7,
-      -3.2
-     ],
-     "face": -10,
-     "mood": "tired",
-     "do": "idle",
-     "look": "cha"
-    }
-   ],
-   "props": [
-    {
-     "type": "stone-house",
-     "at": [
-      -1.8,
-      -2.6
-     ],
-     "w": 3,
-     "h": 2.7,
-     "v": 1
-    },
-    {
-     "type": "tree",
-     "at": [
-      2.2,
-      -2.1
-     ],
-     "scale": 0.8
-    },
-    {
-     "type": "jar",
-     "at": [
-      -1.5,
-      -0.6
-     ]
-    }
-   ],
-   "vo": "Nhưng khi anh còn ở xa, cha đã nhận ra. | Ông động lòng thương, vội chạy ra đón.",
-   "shots": [
-    {
-     "camera": {
-      "size": "close",
-      "on": "cha",
-      "move": "push",
-      "side": 6
-     },
-     "act": [
-      {
-       "who": "cha",
-       "mood": "surprised",
-       "at": 0.4
-      },
-      {
-       "who": "cha",
-       "mood": "tender",
-       "at": 0.7
-      }
-     ],
-     "sfx": [
-      "breath"
-     ]
-    },
-    {
-     "camera": {
-      "size": "full",
-      "on": [
-       "cha",
-       "em_ngheo"
-      ],
-      "move": "follow",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "cha",
-       "do": "run",
-       "to": [
-        -0.4,
-        -1.7
-       ],
-       "in": 2.8,
-       "face": 25
-      },
-      {
-       "who": "em_ngheo",
-       "do": "walk",
-       "to": [
-        0.6,
-        -1.2
-       ],
-       "in": 3
-      }
-     ],
-     "sfx": [
-      "footstep"
-     ]
-    }
-   ]
-  },
-  {
-   "musicGain": 0.8,
-   "id": "om",
-   "set": "nazareth",
-   "seed": 12,
-   "time": "day",
-   "weather": "none",
-   "music": "am-ap",
-   "actors": [
-    {
-     "who": "cha",
-     "at": [
-      -0.72,
-      0.2
-     ],
-     "face": 22,
-     "mood": "tender",
-     "do": "idle",
-     "look": "em_ngheo"
-    },
-    {
-     "who": "em_ngheo",
-     "at": [
-      0.72,
-      -0.05
-     ],
-     "face": -24,
-     "mood": "sad",
-     "do": "idle",
-     "look": "cha"
-    }
-   ],
-   "props": [
-    {
-     "type": "stone-house",
-     "at": [
-      -1.8,
-      -2.6
-     ],
-     "w": 3,
-     "h": 2.7,
-     "v": 1
-    },
-    {
-     "type": "tree",
-     "at": [
-      2.2,
-      -2.1
-     ],
-     "scale": 0.8
-    },
-    {
-     "type": "jar",
-     "at": [
-      -1.5,
-      -0.6
-     ]
-    }
-   ],
-   "vo": " | Ông ôm lấy con và hôn con.",
-   "shots": [
-    {
-     "camera": {
-      "size": "full",
-      "on": [
-       "cha",
-       "em_ngheo"
-      ],
-      "move": "push",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "cha",
-       "do": "walk",
-       "to": [
-        -0.37,
-        0.2
-       ],
-       "in": 1.1
-      },
-      {
-       "who": "em_ngheo",
-       "do": "walk",
-       "to": [
-        0.37,
-        -0.05
-       ],
-       "in": 1.1
-      },
-      {
-       "who": "cha",
-       "do": "hug",
-       "mood": "tender",
-       "at": 0.65
-      },
-      {
-       "who": "em_ngheo",
-       "do": "hug",
-       "mood": "cry",
-       "at": 0.75
-      }
-     ],
-     "sfx": [
-      "cloth"
-     ],
-     "hush": true,
-     "dur": 2
-    },
-    {
-     "camera": {
-      "size": "medium",
-      "on": [
-       "cha",
-       "em_ngheo"
-      ],
-      "move": "push",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "cha",
-       "do": "hug",
-       "mood": "tender",
-       "at": 0.45
-      },
-      {
-       "who": "em_ngheo",
-       "mood": "sad",
-       "at": 0.5
-      }
-     ],
-     "sfx": [
-      "harp"
-     ]
-    }
-   ]
-  },
-  {
-   "transition": "cut",
-   "musicGain": 0.6,
-   "id": "loi",
-   "set": "nazareth",
-   "seed": 12,
-   "time": "day",
-   "weather": "none",
-   "music": "am-ap",
-   "actors": [
-    {
-     "who": "em_ngheo",
-     "at": [
-      -0.72,
-      0.35
-     ],
-     "face": 16,
-     "mood": "sad",
-     "do": "idle",
-     "look": "cha"
-    },
-    {
-     "who": "cha",
-     "at": [
-      0.72,
-      -0.05
-     ],
-     "face": -14,
-     "mood": "tender",
-     "do": "idle",
-     "look": "em_ngheo"
-    }
-   ],
-   "props": [
-    {
-     "type": "stone-house",
-     "at": [
-      -1.8,
-      -2.6
-     ],
-     "w": 3,
-     "h": 2.7,
-     "v": 1
-    },
-    {
-     "type": "tree",
-     "at": [
-      2.2,
-      -2.1
-     ],
-     "scale": 0.8
-    },
-    {
-     "type": "jar",
-     "at": [
-      -1.5,
-      -0.6
-     ]
-    }
-   ],
-   "vo": "[em_ngheo] Cha ơi, con đã có lỗi với trời và cha. | [em_ngheo] Con không còn xứng đáng làm con cha. | Nhưng người cha gọi ngay những gia nhân.",
-   "shots": [
-    {
-     "camera": {
-      "size": "medium",
-      "on": "em_ngheo",
-      "move": "push"
-     },
-     "act": [
-      {
-       "who": "em_ngheo",
-       "do": "hand-heart",
-       "mood": "sad",
-       "at": 0.4
-      }
-     ],
-     "sfx": [
-      "sigh"
-     ]
-    },
-    {
-     "camera": {
-      "size": "close",
-      "on": "em_ngheo",
-      "move": "push",
-      "side": 6
-     },
-     "act": [
-      {
-       "who": "em_ngheo",
-       "mood": "sad",
-       "at": 0.4,
-       "look": "cha"
-      }
-     ]
-    },
-    {
-     "camera": {
-      "size": "full",
-      "on": [
-       "cha",
-       "em_ngheo"
-      ],
-      "move": "pull",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "cha",
-       "do": "wave",
-       "mood": "joy",
-       "at": 0.45
-      }
-     ],
-     "sfx": [
-      "harp"
-     ]
-    }
-   ]
-  },
-  {
-   "musicGain": 0.9,
-   "id": "don",
-   "set": "stone-home",
-   "seed": 7,
-   "time": "day",
-   "weather": "none",
-   "music": "am-ap",
-   "actors": [
-    {
-     "who": "em_ngheo",
-     "at": [
-      -0.72,
-      0.35
-     ],
-     "face": 16,
-     "mood": "surprised",
-     "do": "idle",
-     "look": "gia"
-    },
-    {
-     "who": "gia",
-     "at": [
-      0.72,
-      -0.05
-     ],
-     "face": -14,
-     "mood": "happy",
-     "do": "idle",
-     "hold": "cloak",
-     "look": "em_ngheo"
-    },
-    {
-     "who": "cha",
-     "at": [
-      0.0,
-      -1.2
-     ],
-     "face": 2,
-     "mood": "tender",
-     "do": "idle",
-     "look": "em_ngheo"
-    }
-   ],
-   "props": [
-    {
-     "type": "table",
-     "at": [
-      0.0,
-      -1.1
-     ],
-     "scale": 0.8
-    },
-    {
-     "type": "jar",
-     "at": [
-      -1.25,
-      -1.5
-     ]
-    },
-    {
-     "type": "basket",
-     "at": [
-      1.45,
-      -1.45
-     ]
-    },
-    {
-     "type": "sandals",
-     "at": [
-      1.25,
-      0.6
-     ],
-     "id": "dep"
-    },
-    {
-     "type": "build",
-     "parts": [
-      {
-       "shape": "ring",
-       "size": [
-        0.09,
-        0.023
-       ],
-       "color": "#cda453",
-       "at": [
-        0,
-        0.11,
-        0
-       ],
-       "fuzz": 180
-      }
-     ],
-     "at": [
-      0.38,
-      -1.1
-     ],
-     "y": 0.76,
-     "id": "nhan"
-    }
-   ],
-   "vo": "[cha] Mau mang chiếc áo đẹp nhất đến cho con ta. | [cha] Đeo nhẫn cho con, mang dép cho con. |  |  | Gia nhân vội làm theo.",
-   "shots": [
-    {
-     "camera": {
-      "size": "medium",
-      "on": "cha",
-      "move": "push"
-     },
-     "act": [
-      {
-       "who": "em_ngheo",
-       "place": [
-        -3.4,
-        -3
-       ],
-       "snap": true
-      },
-      {
-       "who": "gia",
-       "place": [
-        3.4,
-        -3
-       ],
-       "snap": true
-      },
-      {
-       "who": "cha",
-       "do": "point",
-       "mood": "tender",
-       "at": 0.4
-      }
-     ],
-     "sfx": [
-      "cloth"
-     ]
-    },
-    {
-     "camera": {
-      "size": "close",
-      "on": "cha",
-      "move": "push",
-      "side": 10
-     },
-     "act": [
-      {
-       "who": "cha",
-       "do": "give",
-       "mood": "tender",
-       "at": 0.5
-      }
-     ],
-     "sfx": [
-      "harp"
-     ]
-    },
-    {
-     "camera": {
-      "size": "extreme",
-      "on": "nhan",
-      "angle": "high",
-      "move": "push",
-      "fit": false
-     },
-     "dur": 1.8,
-     "sfx": [
-      "shimmer"
-     ]
-    },
-    {
-     "camera": {
-      "size": "extreme",
-      "on": "dep",
-      "angle": "high",
-      "move": "push",
-      "fit": false
-     },
-     "dur": 1.8,
-     "sfx": [
-      "cloth"
-     ]
-    },
-    {
-     "camera": {
-      "size": "full",
-      "on": [
-       "em_ngheo",
-       "gia"
-      ],
-      "move": "push",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "em_ngheo",
-       "place": [
-        -0.72,
-        0.35
-       ],
-       "snap": true
-      },
-      {
-       "who": "gia",
-       "place": [
-        0.72,
-        -0.05
-       ],
-       "snap": true
-      },
-      {
-       "who": "cha",
-       "place": [
-        3.4,
-        -3
-       ],
-       "snap": true
-      },
-      {
-       "who": "gia",
-       "do": "give",
-       "hold": "cloak"
-      },
-      {
-       "who": "em_ngheo",
-       "do": "give",
-       "hold": "cloak",
-       "at": 0.5
-      }
-     ],
-     "sfx": [
-      "cloth"
-     ]
-    }
-   ]
-  },
-  {
-   "musicGain": 1.05,
-   "id": "tiec",
-   "set": "nazareth",
-   "seed": 12,
-   "time": "day",
-   "weather": "none",
-   "music": "vui",
-   "actors": [
-    {
-     "who": "cha",
-     "at": [
-      -0.72,
-      0.35
-     ],
-     "face": 16,
-     "mood": "tender",
-     "do": "idle",
-     "look": "em"
-    },
-    {
-     "who": "em",
-     "at": [
-      0.72,
-      -0.05
-     ],
-     "face": -14,
-     "mood": "happy",
-     "do": "idle",
-     "look": "cha"
-    },
-    {
-     "who": "gia",
-     "at": [
-      0.05,
-      0.95
-     ],
-     "face": 2,
-     "mood": "joy",
-     "do": "idle"
-    }
-   ],
-   "props": [
-    {
-     "type": "stone-house",
-     "at": [
-      -1.8,
-      -2.6
-     ],
-     "w": 3,
-     "h": 2.7,
-     "v": 1
-    },
-    {
-     "type": "tree",
-     "at": [
-      2.2,
-      -2.1
-     ],
-     "scale": 0.8
-    },
-    {
-     "type": "jar",
-     "at": [
-      -1.5,
-      -0.6
-     ]
-    },
-    {
-     "type": "table",
-     "at": [
-      0,
-      -1.1
-     ]
-    },
-    {
-     "type": "bread",
-     "at": [
-      0,
-      -1.1
-     ],
-     "y": 0.76
-    },
-    {
-     "type": "cup",
-     "at": [
-      0.45,
-      -1.1
-     ],
-     "y": 0.76
-    }
-   ],
-   "vo": "[cha] Hãy làm tiệc với con bê béo! | Cả nhà vui mừng vì người con đã trở về. | Tiếng ca múa vang lên khắp sân.",
-   "shots": [
-    {
-     "camera": {
-      "size": "medium",
-      "on": "cha",
-      "move": "push"
-     },
-     "act": [
-      {
-       "who": "cha",
-       "do": "point",
-       "mood": "determined",
-       "at": 0.45
-      }
-     ],
-     "sfx": [
-      "clap"
-     ]
-    },
-    {
-     "camera": {
-      "size": "full",
-      "on": [
-       "cha",
-       "em",
-       "gia"
-      ],
-      "move": "rise",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "cha",
-       "do": "clap",
-       "mood": "joy",
-       "at": 0.3
-      },
-      {
-       "who": "em",
-       "do": "clap",
-       "mood": "joy",
-       "at": 0.4
-      },
-      {
-       "who": "gia",
-       "do": "dance"
-      }
-     ],
-     "sfx": [
-      "drum",
-      "clap"
-     ]
-    },
-    {
-     "camera": {
-      "size": "wide",
-      "on": [
-       "cha",
-       "em",
-       "gia"
-      ],
-      "move": "pull",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "cha",
-       "do": "clap"
-      },
-      {
-       "who": "em",
-       "do": "dance"
-      }
-     ],
-     "sfx": [
-      "laugh"
-     ]
-    }
-   ]
-  },
-  {
-   "transition": "cut",
-   "musicGain": 0.6,
-   "id": "anh-ca",
-   "set": "hill",
-   "seed": 71,
-   "time": "day",
-   "weather": "none",
-   "music": "am-ap",
-   "actors": [
-    {
-     "who": "anh",
-     "at": [
-      -0.72,
-      0.35
-     ],
-     "face": 16,
-     "mood": "tired",
-     "do": "idle",
-     "look": "gia"
-    },
-    {
-     "who": "gia",
-     "at": [
-      0.72,
-      -0.05
-     ],
-     "face": -14,
-     "mood": "happy",
-     "do": "idle",
-     "look": "anh"
-    }
-   ],
-   "props": [],
-   "vo": "Trong khi ấy, người anh từ ngoài đồng trở về. | Nghe tiếng nhạc, anh gọi một gia nhân hỏi chuyện. | [gia] Em cậu đã về. Cha mở tiệc mừng em bình an.",
-   "shots": [
-    {
-     "camera": {
-      "size": "full",
-      "on": "anh",
-      "move": "follow",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "anh",
-       "do": "walk",
-       "to": [
-        -0.55,
-        0.6
-       ],
-       "in": 2.6
-      }
-     ],
-     "sfx": [
-      "footstep"
-     ]
-    },
-    {
-     "camera": {
-      "size": "medium",
-      "on": "anh",
-      "move": "push"
-     },
-     "act": [
-      {
-       "who": "anh",
-       "do": "point",
-       "mood": "surprised",
-       "at": 0.45
-      }
-     ],
-     "sfx": [
-      "drum"
-     ]
-    },
-    {
-     "camera": {
-      "size": "close",
-      "on": "gia",
-      "move": "push",
-      "side": -6
-     },
-     "act": [
-      {
-       "who": "gia",
-       "do": "hand-heart",
-       "mood": "joy",
-       "at": 0.4
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "transition": "cut",
-   "musicGain": 0.6,
-   "id": "gian",
-   "set": "nazareth",
-   "seed": 12,
-   "time": "day",
-   "weather": "none",
-   "music": "buon",
-   "actors": [
-    {
-     "who": "anh",
-     "at": [
-      -0.72,
-      0.35
-     ],
-     "face": 16,
-     "mood": "angry",
-     "do": "idle",
-     "look": "cha"
-    },
-    {
-     "who": "cha",
-     "at": [
-      0.72,
-      -0.05
-     ],
-     "face": -14,
-     "mood": "worried",
-     "do": "idle",
-     "look": "anh"
-    }
-   ],
-   "props": [
-    {
-     "type": "stone-house",
-     "at": [
-      -1.8,
-      -2.6
-     ],
-     "w": 3,
-     "h": 2.7,
-     "v": 1
-    },
-    {
-     "type": "tree",
-     "at": [
-      2.2,
-      -2.1
-     ],
-     "scale": 0.8
-    },
-    {
-     "type": "jar",
-     "at": [
-      -1.5,
-      -0.6
-     ]
-    }
-   ],
-   "vo": "Nhưng anh nổi giận, không chịu bước vào nhà. | Người cha lại ra ngoài, lần này để dỗ dành con cả.",
-   "shots": [
-    {
-     "camera": {
-      "size": "close",
-      "on": "anh",
-      "move": "push"
-     },
-     "act": [
-      {
-       "who": "anh",
-       "do": "refuse",
-       "mood": "angry",
-       "at": 0.4
-      }
-     ],
-     "sfx": [
-      "sigh"
-     ]
-    },
-    {
-     "camera": {
-      "size": "full",
-      "on": [
-       "cha",
-       "anh"
-      ],
-      "move": "push",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "cha",
-       "do": "walk",
-       "to": [
-        0.45,
-        0.05
-       ],
-       "in": 1.8
-      },
-      {
-       "who": "cha",
-       "mood": "tender",
-       "at": 0.65
-      }
-     ],
-     "sfx": [
-      "footstep"
-     ]
-    }
-   ]
-  },
-  {
-   "transition": "cut",
-   "musicGain": 0.6,
-   "id": "trach",
-   "set": "nazareth",
-   "seed": 12,
-   "time": "day",
-   "weather": "none",
-   "music": "buon",
-   "actors": [
-    {
-     "who": "anh",
-     "at": [
-      -0.72,
-      0.35
-     ],
-     "face": 16,
-     "mood": "angry",
-     "do": "idle",
-     "look": "cha"
-    },
-    {
-     "who": "cha",
-     "at": [
-      0.72,
-      -0.05
-     ],
-     "face": -14,
-     "mood": "tender",
-     "do": "idle",
-     "look": "anh"
-    }
-   ],
-   "props": [
-    {
-     "type": "stone-house",
-     "at": [
-      -1.8,
-      -2.6
-     ],
-     "w": 3,
-     "h": 2.7,
-     "v": 1
-    },
-    {
-     "type": "tree",
-     "at": [
-      2.2,
-      -2.1
-     ],
-     "scale": 0.8
-    },
-    {
-     "type": "jar",
-     "at": [
-      -1.5,
-      -0.6
-     ]
-    }
-   ],
-   "vo": "[anh] Bao năm con làm việc, chưa hề trái lời cha. | [anh] Cha chưa cho con một con dê để mừng với bạn. | [anh] Vậy mà em phung phí hết, cha lại mở tiệc!",
-   "shots": [
-    {
-     "camera": {
-      "size": "medium",
-      "on": "anh",
-      "move": "push",
-      "side": 7
-     },
-     "act": [
-      {
-       "who": "anh",
-       "do": "hand-heart",
-       "mood": "sad",
-       "at": 0.4
-      }
-     ],
-     "sfx": [
-      "sigh"
-     ]
-    },
-    {
-     "camera": {
-      "size": "close",
-      "on": "anh",
-      "move": "push",
-      "side": 10
-     },
-     "act": [
-      {
-       "who": "anh",
-       "do": "point",
-       "mood": "angry",
-       "at": 0.4
-      }
-     ]
-    },
-    {
-     "camera": {
-      "size": "medium",
-      "on": "anh",
-      "move": "push",
-      "side": -5
-     },
-     "act": [
-      {
-       "who": "anh",
-       "do": "hands-hips",
-       "mood": "sad",
-       "at": 0.5
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "musicGain": 1.15,
-   "id": "ket",
-   "set": "doorway",
-   "seed": 12,
-   "time": "day",
-   "weather": "none",
-   "music": "am-ap",
-   "actors": [
-    {
-     "who": "anh",
-     "at": [
-      -0.72,
-      0.35
-     ],
-     "face": 16,
-     "mood": "sad",
-     "do": "idle",
-     "look": "cha"
-    },
-    {
-     "who": "cha",
-     "at": [
-      0.72,
-      -0.05
-     ],
-     "face": -14,
-     "mood": "tender",
-     "do": "idle",
-     "look": "anh"
-    }
-   ],
-   "props": [],
-   "vo": "[cha] Con à, con vẫn luôn ở bên cha. | [cha] Mọi thứ của cha đều thuộc về con. | [cha] Hãy vui vì em con đã mất mà nay tìm lại được. | Cánh cửa nhà vẫn mở.",
-   "shots": [
-    {
-     "camera": {
-      "size": "medium",
-      "on": "cha",
-      "move": "push",
-      "side": -6
-     },
-     "act": [
-      {
-       "who": "cha",
-       "do": "hand-heart",
-       "mood": "tender",
-       "at": 0.45
-      }
-     ],
-     "sfx": [
-      "harp"
-     ]
-    },
-    {
-     "camera": {
-      "size": "close",
-      "on": "cha",
-      "move": "push",
-      "side": -10
-     },
-     "act": [
-      {
-       "who": "cha",
-       "mood": "tender",
-       "at": 0.4
-      }
-     ]
-    },
-    {
-     "camera": {
-      "size": "full",
-      "on": [
-       "cha",
-       "anh"
-      ],
-      "move": "pull",
-      "fg": false
-     },
-     "act": [
-      {
-       "who": "cha",
-       "do": "comfort",
-       "look": "anh"
-      },
-      {
-       "who": "anh",
-       "mood": "worried",
-       "at": 0.6
-      }
-     ],
-     "sfx": [
-      "harp"
-     ]
-    },
-    {
-     "camera": {
-      "size": "wide",
-      "on": [
-       "cha",
-       "anh"
-      ],
-      "move": "pull",
-      "fg": false
-     },
-     "sfx": [
-      "bell"
-     ]
-    }
-   ],
-   "open": true
-  }
- ],
- "y-tuong": "Dụ ngôn người cha nhân hậu (Lu-ca 15:11–32), theo góc nhìn người cha và hai con."
+  "y-tuong": "Dụ ngôn người cha nhân hậu (Lu-ca 15:11–32), theo góc nhìn người cha và hai con."
 }
