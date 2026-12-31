@@ -3,7 +3,7 @@ import { THREE, PI, V, G, at, reseed, hash } from './felt.js';
 import { makeActor, swaddle } from './cast.js';
 import { makeProp } from './props.js';
 import { makeSet } from './sets.js';
-import { pose, ACTIONS, HOLD } from './actions.js';
+import { pose, ACTIONS, HOLD, hugSpacing } from './actions.js';
 
 const FREE = ['cradle', 'hug', 'pray', 'bow', 'hold', 'drink', 'eat', 'chop', 'dig', 'reach', 'pour', 'saw', 'plane', 'hammer', 'wipe', 'scoop', 'untie', 'cheer', 'wave', 'sweep', 'play', 'read', 'give', 'stir', 'point-up', 'point'];   // động tác tự lo tay, không cần thế cầm đồ
 const DEG = PI / 180, clamp = (x, a, b) => Math.min(b, Math.max(a, x)), sm = x => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); }, wrap = a => Math.atan2(Math.sin(a), Math.cos(a));
@@ -43,7 +43,7 @@ export function build(sc, film, scene, tl, aspect) {
     place[w] = t => { const q = A.where(t); return { ...q, y: q.y + (A.a.on ? 0 : S.floor(q.x, q.z)) }; };
     if (A.a.ride) { const R = acts[A.a.ride]; A.ride = R; place[w] = t => { const q = place[A.a.ride](t); return { ...q, y: q.y + (R.H * .5) - .28 * A.h, H: A.H, W: A.W }; }; }
     // đồ cầm tay
-    const mk = v => { if (!v || v == 'none') return null; const o = typeof v == 'string' ? { type: v } : v, g = o.type == 'baby' ? swaddle() : makeProp(o), two = o.two ?? !ONE.includes(o.type), k = (o.scale ?? 1) * (g.S ?? .85); g.scale.setScalar(k); if (g.tick) ticks.push(g.tick); if (two && A.r.kind == 'doll') { if (o.type == 'baby') { g.position.set(0, .6 * A.r.bh, .34 + .1 * A.r.bw); g.scale.setScalar(o.scale ?? 1); } else if (o.type == 'lamb') g.scale.setScalar(o.scale ?? 1); else if (o.type == 'flute') { g.position.set(.16, 1.27, .56); g.rotation.z = PI / 2 - .15; } else g.position.set(0, .56 * A.r.bh, .3 + .22 * A.r.bw); A.r.body.add(g); } else if (A.r.kind == 'doll') { g.position.y = -(g.top ?? g.grip ?? 0) * k; A.r.arms[0].userData.hand.add(g); } else { g.position.set(0, -.18, .42); g.scale.multiplyScalar(.6); A.r.head.add(g); } return { g, two, up: ['lantern', 'paper-lantern', 'candle', 'wand', 'umbrella', 'balloon', 'kite'].includes(o.type) }; };
+    const mk = v => { if (!v || v == 'none') return null; const o = typeof v == 'string' ? { type: v } : v, g = o.type == 'baby' ? swaddle() : makeProp(o), two = o.two ?? !ONE.includes(o.type), k = (o.scale ?? 1) * (g.S ?? .85); g.scale.setScalar(k); if (g.tick) ticks.push(g.tick); if (two && A.r.kind == 'doll') { if (o.type == 'baby') { g.position.set(0, .6 * A.r.bh, .34 + .1 * A.r.bw); g.scale.setScalar(o.scale ?? 1); } else if (o.type == 'lamb') g.scale.setScalar(o.scale ?? 1); else if (o.type == 'flute') { g.position.set(.16, 1.27, .56); g.rotation.z = PI / 2 - .15; } else g.position.set(0, .56 * A.r.bh, .3 + .22 * A.r.bw); A.r.body.add(g); } else if (A.r.kind == 'doll') { g.position.y = -(g.top ?? g.grip ?? 0) * k; g.position.z = .075; A.r.arms[0].userData.hand.add(g); } else { g.position.set(0, -.18, .42); g.scale.multiplyScalar(.6); A.r.head.add(g); } return { g, two, up: ['lantern', 'paper-lantern', 'candle', 'wand', 'umbrella', 'balloon', 'kite'].includes(o.type) }; };
     A.H0 = [{ t: -9, h: mk(A.a.hold) }, ...A.hold.sort((a, b) => a.t - b.t).map(x => ({ t: x.t, h: mk(x.v) }))];
   }
   const cur = (L, t) => { let i = 0; while (L[i + 1] && L[i + 1].t <= t) i++; return i; };
@@ -77,7 +77,36 @@ export function build(sc, film, scene, tl, aspect) {
       const li = cur(A.LK, t), py = { ...p, yaw }, l1 = aim(A.LK[li].v, t, py, A), l0 = li ? aim(A.LK[li - 1].v, t, py, A) : l1, lk = sm((t - A.LK[li].t) / .4), le = sm((t - A.LK[li].t) / .16), mx = (i, k) => l0[i] + (l1[i] - l0[i]) * k; P.look += mx(0, lk); P.nod += mx(1, lk);   // mắt đi trước, đầu theo sau
       const dn = Math.floor((t + k * .7) / 1.15), idle = !A.LK[li].v; const du = sm(((t + k * .7) % 1.15) / .1), dart = m => hash((dn - 1) * m + k) * (1 - du) + hash(dn * m + k) * du - .5; A.r.gaze(mx(2, le) + dart(7) * (idle ? .9 : .3), mx(3, le) + dart(13) * (idle ? .5 : .2));   // liếc trong 0,1 giây, không nhảy tức thì
       const R = A.r.root; R.rotation.set(0, yaw, 0); R.position.set(p.x + P.dx, p.y + P.y * A.h, p.z); if (P.roll) { if (A.r.kind == 'doll') { R.rotation.set(-PI / 2 * P.roll, yaw, 0, 'YXZ'); R.position.y += .36 * A.h * P.roll; } else R.position.y -= 0; }
-      const mi = cur(A.M, t); A.r.mood(A.M[mi].v, A.M[mi - 1]?.v, sm((t - A.M[mi].t) / .3)); if (A.r.kind != 'doll') P.y -= .3 * P.floor + .26 * P.kneel; else if (P.floor || P.kneel) R.position.y = p.y + P.y * A.h; if (h?.two) P.elbow = P.elbow.map(e => e * .3); A.r.face(t, talk, P.close, k, P.nod + P.lean); A.r.apply(P, t, k); if (h && !h.two && A.r.kind == 'doll') { const H = A.r.arms[0]; H.userData.hand.quaternion.copy(H.quaternion).invert(); }
+      const mi = cur(A.M, t); A.r.mood(A.M[mi].v, A.M[mi - 1]?.v, sm((t - A.M[mi].t) / .3)); if (A.r.kind != 'doll') P.y -= .3 * P.floor + .26 * P.kneel; else if (P.floor || P.kneel) R.position.y = p.y + P.y * A.h; if (h?.two) P.elbow = P.elbow.map(e => e * .3); A.hug = A.r.kind === 'doll' && !h && !P.floor && !P.kneel && !P.roll ? P.hug : 0; A.r.face(t, talk, P.close, k, P.nod + P.lean); A.r.apply(P, t, k); if (A.r.kind === 'doll') { const H = A.r.arms[0]; H.userData.hand.quaternion.identity(); if (h && !h.two) H.userData.hand.quaternion.copy(H.quaternion).invert(); }
+    }
+    // Ôm kiểu đứng sát vai: ghép cặp gần nhất, mỗi người chỉ đưa tay phía bạn diễn lên vai.
+    // Mỗi khung dựng lại từ P, không tích lũy biến đổi theo thứ tự dựng.
+    const hugging = Object.values(acts).filter(A => A.hug > 0), paired = new Set();
+    for (const A of hugging) {
+      if (paired.has(A)) continue;
+      const B = hugging.filter(B => B !== A && !paired.has(B)).sort((B,C) => A.r.root.position.distanceToSquared(B.r.root.position) - A.r.root.position.distanceToSquared(C.r.root.position))[0];
+      if (!B) continue;
+      const weight = Math.min(A.hug, B.hug), a = A.r.root.position, b = B.r.root.position;
+      const spacing = hugSpacing(a, b, (A.W + B.W) * .5 + .08, weight);
+      if (!spacing) continue;
+      a.x -= spacing.x; a.z -= spacing.z; b.x += spacing.x; b.z += spacing.z;
+      sc.updateMatrixWorld(true);
+      for (const [from,to] of [[A,B],[B,A]]) {
+        const body = from.r.body, other = to.r.body;
+        const local = body.worldToLocal(to.r.root.getWorldPosition(V()));
+        const i = local.x >= 0 ? 1 : 0;
+        const arm = from.r.arms[i];
+        const otherSide = other.worldToLocal(from.r.root.getWorldPosition(V())).x >= 0 ? 1 : -1;
+        const shoulder = other.localToWorld(V(otherSide * .35 * to.r.bw, 1.0 * to.r.bh, .14));
+        const dir = body.worldToLocal(shoulder).sub(arm.position);
+        if (dir.lengthSq() < .0001) continue;
+        // Gập vừa phải để không cắm tay xuyên thân khi khoảng cách ngắn.
+        const bend = clamp((.5 - dir.length()) / .15, 0, 1) * weight;
+        arm.userData.elbow(bend);
+        const rest = arm.userData.hand.position.clone().normalize();
+        arm.quaternion.slerp(new THREE.Quaternion().setFromUnitVectors(rest, dir.normalize()), weight);
+      }
+      paired.add(A); paired.add(B);
     }
     const si = shotAt(t); FG.forEach(f => f.g.visible = f.only ? f.only.includes(si + 1) : f.i == si); S.tick(t); ticks.forEach(f => f(t));
   }

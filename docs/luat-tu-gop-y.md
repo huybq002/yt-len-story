@@ -43,3 +43,5 @@ Bước 7 của skill (`tools/soi.sh` + `duyet.md`) bắt soi từng cảnh theo
 2. Phóng to nửa dưới khung ở từng cảnh ngoài trời: chân người, cỏ, đá, thú có chạm đất không? có mảng đất trống bất thường không?
 3. Phóng to mặt ở từng cú cận: mắt, miệng, tay, có gì che không?
 4. Cho máy nghe lại lời thoại (`.claude/skills/phim-kinh-thanh/scripts/nghe-lai.sh <slug>`), xem đỉnh và độ to trong báo cáo của `mux.py`.
+
+| Tay mất khi cầm đồ; hai nhân vật đè hình lúc ôm (Người cha vẫn đợi con) | Giữ vai/tay ngoài thân, điểm cầm đồ phía trước lòng bàn tay, reset mọi khung. Khi ôm, đứng cạnh nhau, chỉ tay phía đối phương hướng tới vai; không ép mặt/thân chồng nhau | `node --test tools/pose-regression.test.mjs` + soi ảnh thật ở mở phim, cảnh cầm đồ và cảnh ôm trước khi duyệt |

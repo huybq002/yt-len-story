@@ -84,7 +84,7 @@ export function doll(o = {}) {
   const feet = [-1, 1].map(s => at(ball(.13, o.shoe ?? (sp ? skin : '#5a3822'), { s: [1, .75, 1.35], fuzz: 500 }), s * .19, .09, .1)); root.add(...feet);
   const arms = [-1, 1].map(s => {
     const a = G(lathe([[0, .06], [.1, .03], [.115, -.12], [.135, -.33], [.13, -.42], [0, -.42]].reverse().reverse(), o.sleeve ?? o.coat ?? robe, { fuzz: 1300 }), at(ball(.092, o.gloves ?? skin, { fuzz: 450, len: .02 + fr * .015 }), 0, -.475, 0), at(ball(.04, o.gloves ?? skin, { s: [.8, 1.25, .8], fuzz: 120, len: .016 }), -s * .072, -.44, .05, .25, 0, s * .5));
-    a.position.set(s * .29 * bw, 1.0 * bh, .02); a.userData.hand = at(G(), 0, -.5, .03); a.add(a.userData.hand); a.userData.elbow = elbowRig(a); body.add(a); return a;
+    a.position.set(s * .35 * bw, 1.0 * bh, .065); a.userData.hand = at(G(), 0, -.5, .03); a.add(a.userData.hand); a.userData.elbow = elbowRig(a); body.add(a); return a;
   });
   // ---- đầu, mặt
   head.position.y = 1.02 * bh; body.add(head); const H = at(G(), 0, .46 * hh * hs2, 0); H.scale.set(hw * hs2, hh * hs2, hw * hs2); head.add(H);
